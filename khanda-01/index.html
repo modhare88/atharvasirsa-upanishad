@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khaṇḍa 1 — &#x27;Who Are You?&#x27;: The Devas&#x27; Question and Rudra&#x27;s Self-Declaration — Atharvaśīrṣa Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Atharvaśīrṣa Upaniṣad Study</span><span class="bl-mr lang-mr">अथर्वशीर्ष उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Atharvaśīrṣa</span><span class="bl-mr lang-mr">अथर्वशीर्ष</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Khaṇḍa 1 — &#x27;Who Are You?&#x27;: The Devas&#x27; Question and Rudra&#x27;s Self-Declaration</span><span class="bl-mr lang-mr">खंड 1 — 'तू कोण?': देवांचा प्रश्न आणि रुद्राची आत्मघोषणा</span></span>
+</div>
+<h1><span class="bl-en lang-en">Khaṇḍa 1 — &#x27;Who Are You?&#x27;: The Devas&#x27; Question and Rudra&#x27;s Self-Declaration</span><span class="bl-mr lang-mr">खंड 1 — 'तू कोण?': देवांचा प्रश्न आणि रुद्राची आत्मघोषणा</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">प्रथमः खण्डः — को भवान् इति प्रश्नो रुद्रस्यात्मघोषणा च</div>
+<p class="meta"><span class="bl-en lang-en">The frame of the whole Upaniṣad: the gods go to the heavenly world and ask Rudra 'Who are you?' — and his answer, expressly prefaced 'he said', is the great self-declaration: I alone was in the beginning, I am now, I shall be; there is no one else besides me · 6 sentences · The devas ask Rudra · 1 khaṇḍa</span><span class="bl-mr lang-mr">संपूर्ण उपनिषदाची चौकट: देव स्वर्गलोकात जाऊन रुद्राला विचारतात 'तू कोण?' — आणि 'तो म्हणाला' अशी स्पष्ट प्रस्तावना असलेले त्याचे उत्तर म्हणजे महान आत्मघोषणा: आरंभी मीच होतो, आता आहे, पुढेही असेन; माझ्याशिवाय दुसरा कोणी नाही · 6 वाक्ये · देव रुद्राला विचारतात · 1 खंड</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The frame is set once, at the head of this khaṇḍa, and never renewed. &#x27;Om. The gods, indeed, went to the heavenly world; they asked Rudra: &quot;Who are you?&quot;&#x27; His answer is expressly prefaced — so &#x27;bravīt, &#x27;he said&#x27; — and it is not a description but a self-declaration: &#x27;I alone was in the beginning; I exist now and I shall exist in the future; there is no one else besides me.&#x27; He entered the interior from the interior, and the interior of the quarters too. Then the long &#x27;I am&#x27; series sweeps up every category by which the world is sorted and predicates each of the one Self: the eternal and the non-eternal, the manifest and the unmanifest, brahman and not-brahman; east and west, south and north, below and above, the quarters and the spaces between them; man, not-man and woman; the Gāyatrī, the Sāvitrī, the Triṣṭubh, the Jagatī and the Anuṣṭubh, metre itself; the Gārhapatya, Dakṣiṇāgni and Āhavanīya fires; truth; the cow; Gaurī; the Ṛg, the Yajus, the Sāma and the Atharvāṅgirasa; the eldest, the most excellent, the highest; the waters, splendour, the secret, the forest, the imperishable and the perishable, the lotus, the purifying; the fierce, the middle and the outside, and the light in front — &#x27;I alone am all this.&#x27; The declaration closes with its own fruit and its own worship: &#x27;Know me alone; all are equal. Who knows me knows all the gods; he knows also all the Vedas together with their limbs. I satisfy brahman with the brāhmaṇas, the cow with cows, the brāhmaṇas with brahminhood, the oblation with oblation, life with life, truth with truth, dharma with dharma — by my own splendour.&#x27; The khaṇḍa then returns to narration: the gods asked further; they saw Rudra; they meditated on him; and with uplifted arms they praise him — the bridge into the salutations of khaṇḍa 2.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चौकट एकदाच, या खंडाच्या आरंभी, मांडली जाते आणि पुन्हा कधीच नव्याने येत नाही. &#x27;ओं. देव खरोखर स्वर्गलोकात गेले; त्यांनी रुद्राला विचारले: &quot;तुम्ही कोण?&quot;&#x27; त्याचे उत्तर स्पष्ट प्रस्तावनेसह येते — so &#x27;bravīt, &#x27;तो म्हणाला&#x27; — आणि ते वर्णन नव्हे, तर आत्मघोषणा आहे: &#x27;मीच आरंभी होतो; मी आता आहे आणि मी पुढे असेन; माझ्याशिवाय दुसरा कोणीही नाही.&#x27; तो अंतरातून अंतरात शिरला, आणि दिशांच्या अंतरातही. मग दीर्घ &#x27;मी आहे&#x27; मालिका जगाची विभागणी करणारी प्रत्येक वर्गवारी गोळा करते व प्रत्येक एकाच आत्म्याला लावते: नित्य व अनित्य, व्यक्त व अव्यक्त, ब्रह्म व अब्रह्म; पूर्व व पश्चिम, दक्षिण व उत्तर, खाली व वर, दिशा व त्यांमधील अंतर; पुरुष, अपुरुष व स्त्री; गायत्री, सावित्री, त्रिष्टुभ्, जगती व अनुष्टुभ्, स्वतः छंद; गार्हपत्य, दक्षिणाग्नी व आहवनीय अग्नी; सत्य; गाय; गौरी; ऋग्, यजुस्, साम व अथर्वाङ्गिरस; ज्येष्ठ, श्रेष्ठ, वरिष्ठ; आप, तेज, गुह्य, वन, अक्षर व क्षर, पद्म, पावन; उग्र, मध्य व बाह्य, आणि समोरील ज्योती — &#x27;हे सर्व मीच आहे.&#x27; घोषणा तिच्या स्वतःच्या फळाने व उपासनेने संपते: &#x27;मलाच जाणा; सर्व समान आहेत. जो मला जाणतो तो सर्व देवांना जाणतो; तो अंगांसह सर्व वेदांनाही जाणतो. मी ब्रह्माला ब्राह्मणांनी, गाईला गाईंनी, ब्राह्मणांना ब्राह्मण्याने, हविला हवीने, आयुष्याला आयुष्याने, सत्याला सत्याने, धर्माला धर्माने तृप्त करतो — माझ्याच तेजाने.&#x27; मग खंड कथनाकडे परततो: देवांनी पुढे विचारले; त्यांनी रुद्राला पाहिले; त्यांनी त्याचे ध्यान केले; आणि उचललेल्या बाहूंनी ते त्याची स्तुती करतात — खंड 2 च्या स्तुतीकडे जाणारा पूल.</p></div>
+<ul class="themes lang-en"><li>The frame: the devas go to the heavenly world and ask Rudra, &#x27;Who are you?&#x27; (ko bhavān) (1.1)</li><li>Rudra&#x27;s answer: &#x27;I alone was in the beginning; I exist now and I shall exist in the future; there is no one else besides me&#x27; (1.2)</li><li>The &#x27;I am&#x27; series: eternal and non-eternal, manifest and unmanifest, brahman and not-brahman, the quarters and what lies between, man, not-man and woman (1.3)</li><li>The metres, the three fires, truth, the cow, Gaurī, and the four Vedas — Ṛg, Yajus, Sāma and Atharvāṅgirasa — all predicated of the one Self (1.3)</li><li>&#x27;Know me alone; all are equal&#x27;: who knows him knows all the gods and all the Vedas together with their limbs (1.3)</li><li>The &#x27;I satisfy&#x27; series: each thing gladdened by its own kind, by his own splendour; the devas see him, meditate on him, and praise him with uplifted arms (1.3–6)</li></ul><ul class="themes lang-mr"><li>चौकट: देव स्वर्गलोकात जातात व रुद्राला विचारतात, &#x27;तुम्ही कोण?&#x27; (ko bhavān) (1.1)</li><li>रुद्राचे उत्तर: &#x27;मीच आरंभी होतो; मी आता आहे आणि मी पुढे असेन; माझ्याशिवाय दुसरा कोणीही नाही&#x27; (1.2)</li><li>&#x27;मी आहे&#x27; मालिका: नित्य व अनित्य, व्यक्त व अव्यक्त, ब्रह्म व अब्रह्म, दिशा व त्यांमधील अंतर, पुरुष, अपुरुष व स्त्री (1.3)</li><li>छंद, तीन अग्नी, सत्य, गाय, गौरी, आणि चार वेद — ऋग्, यजुस्, साम व अथर्वाङ्गिरस — सर्व एकाच आत्म्याला लावलेले (1.3)</li><li>&#x27;मलाच जाणा; सर्व समान आहेत&#x27;: जो त्याला जाणतो तो सर्व देवांना व अंगांसह सर्व वेदांना जाणतो (1.3)</li><li>&#x27;मी तृप्त करतो&#x27; मालिका: प्रत्येक गोष्ट तिच्याच जातीने, त्याच्याच तेजाने, तृप्त; देव त्याला पाहतात, त्याचे ध्यान करतात, व उचललेल्या बाहूंनी स्तुती करतात (1.3–6)</li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Form in this khaṇḍa</span><span class="bl-mr lang-mr">या खंडातील गद्य</span></h2><ul><li><a href="khanda-1.html"><span class="deva">गद्य</span> &middot; Prose (gadya) &middot; 1 khaṇḍa &middot; 6 sentences</a></li></ul><p class="meta"><a href="../chandas.html"><span class="bl-en lang-en">All forms in the Atharvaśīrṣa Upaniṣad →</span><span class="bl-mr lang-mr">अथर्वशीर्ष उपनिषदातील सर्व रूपे →</span></a></p></div>
+<h2><span class="bl-en lang-en">Khaṇḍas</span><span class="bl-mr lang-mr">खण्ड</span></h2>
+
+<a class="verse-link" href="khanda-1.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 1</span><span class="bl-mr lang-mr">खण्ड 1</span></span>
+  <span><span class="deva verse-first">ओं देवा ह वै स्वर्गं लोकमायंस्ते रुद्रमपृच्छन्को भवानिति । सोऽब्रवीदहमेकः प्रथममासं वर्तामि च भविश्यामि च नान्यः कश्चिन्मत्तो व्यतिरिक्त इति । सोऽन्तरादन्तरं प्राविशत् दिशश्चान्तरं प्राविशत् सोऽहं नित्यानित्योऽहं व्यक्ताव्यक्तो ब्रह्माब्रह्माहं प्राञ्चः प्रत्यञ्चोऽहं दक्षिणाञ्च उदञ्चोहं अधश्चोर्ध्वं चाहं दिशश्च प्रतिदिशश्चाहं पुमानपुमान् स्त्रियश्चाहं गायत्र्यहं सावित्र्यहं त्रिष्टुब्जगत्यनुष्टुप् चाहं छन्दोऽहं गार्हपत्यो दक्षिणाग्निराहवनीयोऽहं सत्योऽहं गौरहं गौर्यहमृगहं यजुरहं सामाहमथर्वाङ्गिरसोऽहं ज्येष्ठोऽहं श्रेष्ठोऽहं वरिष्ठोऽहमापोऽहं तेजोऽहं गुह्योहंअरण्योऽहमक्षरमहं क्षरमहं पुष्करमहं पवित्रमहमुग्रं च मध्यं च बहिश्च पुरस्ताज्ज्योतिरित्यहमेव सर्वेभ्यो मामेव स सर्वः समां यो मां वेद स सर्वान्देवान्वेद सर्वांश्च वेदान्साङ्गानपि ब्रह्म ब्राह्मणैश्च गां गोभिर्ब्राह्माणान्ब्राह्मणेन हविर्हविषा आयुरायुषा सत्येन सत्यं धर्मेण धर्मं तर्पयामि स्वेन तेजसा । ततो ह वै ते देवा रुद्रमपृच्छन् । ते देवा रुद्रमपश्यन् । ते देवा रुद्रमध्यायन् ततो देवा ऊर्ध्वबाहवो रुद्रं स्तुवन्ति ॥</span><br><span class="meta">6 sentences</span></span>
+</a>
+<div class="pagenav"><a href="../index.html"><div class="lbl"><span class="bl-en lang-en">← Back</span><span class="bl-mr lang-mr">← मागे</span></div><div><span class="bl-en lang-en">Atharvaśīrṣa library</span><span class="bl-mr lang-mr">अथर्वशीर्ष उपनिषद ग्रंथालय</span></div></a><a class="next" href="../khanda-02/index.html"><div class="lbl"><span class="bl-en lang-en">Next khaṇḍa →</span><span class="bl-mr lang-mr">पुढील खण्ड →</span></div><div><span class="bl-en lang-en">Khaṇḍa 2 — The Thirty-Two Salutations: 'Who Indeed Is Rudra — He Is the Bhagavān'</span><span class="bl-mr lang-mr">खंड 2 — बत्तीस नमस्कार: 'जो रुद्र तोच भगवान'</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Atharvaśīrṣa Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">अथर्वशीर्ष उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'atharvasirsa-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atharvaśīrṣa Upaniṣad — Khaṇḍa by Khaṇḍa</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Atharvaśīrṣa Upaniṣad Study</span><span class="bl-mr lang-mr">अथर्वशीर्ष उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<h1>अथर्वशिरोपनिषत्</h1>
+<h2 class="catch" style="margin-top:0;border:0;padding:0"><span class="bl-en lang-en">Atharvaśīrṣa Upaniṣad — Khaṇḍa by Khaṇḍa</span><span class="bl-mr lang-mr">अथर्वशीर्ष उपनिषद — खण्डानुसार</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The Atharvaśīrṣa begins with a question asked in heaven. The gods go to the heavenly world and ask Rudra: &#x27;Who are you?&#x27; His answer is the great self-declaration that organises everything the text says: &#x27;I alone was in the beginning; I exist now and I shall exist in the future; there is no one else besides me&#x27; — and then the long &#x27;I am&#x27; series, sweeping up the eternal and the perishable, the directions and the sexes, the metres, the sacred fires, the four Vedas, the eldest and the least, and predicating each of the one Self, who gladdens every thing by its own kind with his own splendour. The gods, unable to behold him as he showed himself, meditate — and then praise him with uplifted arms, in thirty-two salutations of one unvarying shape: who indeed is Rudra is the Bhagavān, and Brahmā is he, and Viṣṇu is he, and time and death and deathlessness and truth and &#x27;all&#x27; are he. The hymn then gathers him into a body and a heart — the worlds his beginning, middle and head; the graspable swallowed by the ungraspable; the chain of names climbing in the heart from Oṅkāra to Maheśvara — and the exposition takes the chain apart, name by name, grounding each in an act: why Oṅkāra, why Praṇava, why the All-pervading, the Endless, the Carrier-across. Last come the practice and the cosmos: the surrender of the net of causes, the measures of Om in their stations, the vow that touches the limbs with the ashes of all that burns away; the prayer for oneness with the Rudra who is in the fire and the waters; the birth of this very text from Atharvan&#x27;s worshipped head; and the unfolding of all things from the Imperishable, through Time, the egg and Brahmā, to Om itself and the worlds. The text seals its teaching with its fruit, spoken by Bhagavān Atharvaśiras: the one who studies it is purified, his line is purified to the seventh generation, and the third recitation ends where the declaration began — in the one reality, named three times: Om — Truth.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अथर्वशीर्षाची सुरुवात स्वर्गात विचारलेल्या प्रश्नाने होते. देव स्वर्गलोकात जातात व रुद्राला विचारतात: &#x27;तुम्ही कोण?&#x27; त्याचे उत्तर म्हणजे ग्रंथ जे काही सांगतो ते सर्व मांडणारी महान आत्मघोषणा: &#x27;मीच आरंभी होतो; मी आता आहे आणि मी पुढे असेन; माझ्याशिवाय दुसरा कोणीही नाही&#x27; — आणि मग दीर्घ &#x27;मी आहे&#x27; मालिका, नित्य व क्षर, दिशा व लिंगे, छंद, पवित्र अग्नी, चार वेद, ज्येष्ठ व कनिष्ठ गोळा करत, आणि प्रत्येक एकाच आत्म्याला लावत, जो प्रत्येक गोष्टीला तिच्याच जातीने आपल्या तेजाने तृप्त करतो. देव, तो दिसला तसा त्याला पाहू न शकल्याने, ध्यान करतात — आणि मग उचललेल्या बाहूंनी त्याची स्तुती करतात, एकाच अपरिवर्ती आकाराच्या बत्तीस स्तुतींत: जो खरोखर रुद्र आहे तो भगवान आहे, आणि ब्रह्मा तोच आहे, आणि विष्णू तोच आहे, आणि काळ व मृत्यू व अमृतत्व व सत्य व &#x27;सर्व&#x27; तोच आहे. मग स्तोत्र त्याला शरीरात व हृदयात गोळा करते — लोक त्याचा आरंभ, मध्य व शिर; ग्राह्य अग्राह्याने गिळलेले; नावांची साखळी हृदयात ओंकारापासून महेश्वरापर्यंत चढणारी — आणि विवेचन ती साखळी नावागणिक उलगडते, प्रत्येक एका कृतीवर आधारत: ओंकार का, प्रणव का, सर्वव्यापी, अनंत, तार का. शेवटी साधना व विश्व येते: कारणजालाचे समर्पण, ओंच्या मात्रा त्यांच्या स्थानांत, जे काही जळून जाते त्याच्या भस्माने अवयवांना स्पर्श करणारे व्रत; अग्नीत व जलात असलेल्या रुद्राशी ऐक्याची प्रार्थना; अथर्वणाच्या पूजलेल्या शिरातून स्वतः याच ग्रंथाचा जन्म; आणि अक्षरापासून, काळ, अंडे व ब्रह्मा यांतून, स्वतः ओं व लोकांपर्यंत सर्व गोष्टींचा उलगडा. ग्रंथ त्याच्या उपदेशाला त्याच्या फळाने शिक्का मारतो, भगवान अथर्वशिरसाने सांगितलेल्या: जो त्याचा अभ्यास करतो तो शुद्ध होतो, त्याची परंपरा सातव्या पिढीपर्यंत शुद्ध होते, आणि तिसरा जप घोषणा सुरू झाली तिथेच संपतो — एकाच वास्तवात, तीनदा नाव घेतलेल्या: ओं — सत्य.</p></div>
+<div class="verse-block">
+  <div class="trans-label">Śānti-mantra · शान्तिमन्त्रः</div>
+  <div class="deva verse-deva" style="font-size:1.25rem;line-height:2">ओं भद्रं कर्णेभिः शृणुयाम देवा भद्रं पश्येमाक्षभिर्यजत्राः । स्थिरैरङ्गैस्तुष्टुवांसस्तनूभि र्व्यशेम देवहितं यदायुः ॥ स्वस्ति न इन्द्रो वॄद्धश्रवाः स्वस्ति नः पूषा विश्ववेदाः । स्वस्ति नस्तार्क्ष्यो अरिष्टनेमिः स्वस्ति नो बृहस्पतिर्दधातु ॥ ओं शान्तिः शान्तिः शान्तिः ॥</div>
+  <div class="verse-iast">oṃ bhadraṃ karṇebhiḥ śṛṇuyāma devā bhadraṃ paśyemākṣabhiryajatrāḥ | sthirairaṅgaistuṣṭuvāṃsastanūbhi rvyaśema devahitaṃ yadāyuḥ || svasti na indro vṝddhaśravāḥ svasti naḥ pūṣā viśvavedāḥ | svasti nastārkṣyo ariṣṭanemiḥ svasti no bṛhaspatirdadhātu || oṃ śāntiḥ śāntiḥ śāntiḥ ||</div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Om. May we hear with our ears what is auspicious, O gods; may we see with our eyes what is auspicious, O worshipful ones. With firm limbs and bodies, praising, may we reach the life-span that the gods have ordained. May Indra of great fame be well-being for us; may Pūṣan, the knower of all, be well-being for us; may Tārkṣya of the unbroken wheel be well-being for us; may Bṛhaspati bestow well-being on us. Om, peace, peace, peace.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ओं. देवांनो, आम्ही कानांनी शुभ ऐकावे; यज्ञार्हांनो, आम्ही डोळ्यांनी शुभ पाहावे. दृढ अवयव व शरीर यांनी स्तुती करत आम्ही देवांनी ठरवलेले आयुष्य गाठावे. महायशस्वी इंद्र आमच्यासाठी स्वस्ति असो; सर्वज्ञ पूषा आमच्यासाठी स्वस्ति असो; अभंग-चक्र तार्क्ष्य आमच्यासाठी स्वस्ति असो; बृहस्पती आम्हाला स्वस्ति देवो. ओं, शांती, शांती, शांती.</p></div></div>
+  <p class="meta" style="text-align:left;margin-top:.8rem"><span class="lang-en">The śānti of the text as the witnesses carry it: witness A gives the full bhadraṃ karṇebhiḥ — the Atharvaveda śānti — at the head, followed by &#x27;oṃ śāntiḥ śāntiḥ śāntiḥ&#x27;, but at the tail gives it by pratīka only (&#x27;oṃ bhadraṃ karṇebhir iti śāntiḥ&#x27;), unlike the Atharvaśikhā, whose witness A carries it in full at both ends; the home page therefore takes the śānti from A&#x27;s head. The Adyar edition gives it by pratīka only, and the 1872 text carries none. Witness A additionally prefixes the commentator&#x27;s maṅgala verse at its head; in the Adyar edition that verse stands after the first mūla segment — it is presented, in its corrected form, on the overview page, where A&#x27;s received reading (anarthaproca-) and the ruling on it are recorded.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>साक्षीदार वाहतात तसा ग्रंथाचा शांतिपाठ: साक्षीदार A संपूर्ण भद्रं कर्णेभिः — अथर्ववेद-शांतिपाठ — आरंभी देतो, &#x27;ओं शान्तिः शान्तिः शान्तिः&#x27; सह, पण शेवटी तो केवळ प्रतीकाने देतो (&#x27;oṃ bhadraṃ karṇebhir iti śāntiḥ&#x27;), अथर्वशिखेपेक्षा वेगळे, जिचा साक्षीदार A तो दोन्ही टोकांना संपूर्ण वाहतो; म्हणून मुखपृष्ठ शांतिपाठ A च्या आरंभापासून घेते. अडयार आवृत्ती तो केवळ प्रतीकाने देते, आणि 1872 पाठ कोणताही वाहत नाही. साक्षीदार A अधिक म्हणून आपल्या आरंभी टीकाकाराचा मंगलश्लोक जोडतो; अडयार आवृत्तीत तो श्लोक पहिल्या मूल-विभागानंतर उभा आहे — तो त्याच्या दुरुस्त रूपात विहंगमदर्शन (overview) पानावर सादर केला आहे, जिथे A चा प्राप्त पाठ (anarthaproca-) व त्यावरील निर्णय नोंदवले आहेत.</span></p>
+</div>
+<a class="about-card" href="overview.html">
+  <h3><span class="bl-en lang-en">About this Upaniṣad →</span><span class="bl-mr lang-mr">या उपनिषदाविषयी →</span></h3>
+  <p style="margin:0"><span class="lang-en">The whole text at a glance: where the Atharvaśīrṣa stands in the Atharvaveda — unanimously, in every witness — among the Śaiva Upaniṣads and in the Muktikā canon (no. 22), its frame of the devas questioning Rudra, its teaching from the self-declaration through the salutations, the niruktis and the Pāśupata vow to the cosmogony and the fruit of study, its three mūla witnesses and the four corrections ruled between them (one an importation of extent), the divergent Adyar recension and the gaps it leaves in the primary commentary, the sources of this edition, and its two classical commentaries, Upaniṣadbrahmayogin&#x27;s Vyākhyā and Nārāyaṇabhaṭṭa&#x27;s Dīpikā (there is no bhāṣya of Śaṅkara on this Upaniṣad).</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>संपूर्ण ग्रंथ एका दृष्टिक्षेपात: अथर्वशीर्ष अथर्ववेदात कुठे बसते — एकमताने, प्रत्येक साक्षीदारात — शैव उपनिषदांमध्ये व मुक्तिका-सूचीत (क्र. 22), देवांनी रुद्राला विचारलेली त्याची चौकट, आत्मघोषणेपासून स्तुती, निरुक्ती व पाशुपत व्रतातून सृष्टिक्रम व अध्ययनाच्या फळापर्यंतचा त्याचा उपदेश, त्याचे तीन मूलपाठ-साक्षीदार व त्यांच्यात ठरवलेल्या चार दुरुस्त्या (एक व्याप्ती-आयात), भिन्न अडयार परंपरा व ती प्रधान टीकेत सोडते त्या पोकळ्या, या आवृत्तीचे स्रोत, आणि त्याच्या दोन शास्त्रीय टीका, उपनिषद्ब्रह्मयोगींची व्याख्या व नारायणभट्टांची दीपिका (या उपनिषदावर शंकराचार्यांचे भाष्य नाही).</span></p>
+</a>
+
+<a class="ch-card" href="chandas.html">
+  <h3><span class="bl-en lang-en">Metres in this Atharvaśīrṣa Upaniṣad →</span><span class="bl-mr lang-mr">अथर्वशीर्ष उपनिषदातील छंद →</span></h3>
+  <div class="deva">छंद</div>
+  <p class="meta"><span class="bl-en lang-en">7 of 7 khaṇḍas carry a verified form · Prose (gadya)</span><span class="bl-mr lang-mr">7 खंडांपैकी 7 साठी पडताळलेले गद्य/पद्य रूप आहे · गद्य</span></p>
+</a>
+<div class="glance"><h3><span class="bl-en lang-en">At a glance</span><span class="bl-mr lang-mr">एका दृष्टिक्षेपात</span></h3><ul><li><span class="bl-en lang-en">7 sections and 7 pages, one for each khaṇḍa. The longest section is Khaṇḍa 1 (1 pages).</span><span class="bl-mr lang-mr">7 विभाग आणि 7 पाने. सर्वांत मोठा विभाग: खंड 1 (1 पाने).</span></li></ul></div>
+<div class="glance"><h3><span class="bl-en lang-en">Where to start</span><span class="bl-mr lang-mr">कुठून सुरुवात करावी</span></h3><ul><li><a href="overview.html"><span class="bl-en lang-en">Overview</span><span class="bl-mr lang-mr">विहंगावलोकन</span></a>: <span class="bl-en lang-en">the text, its place in the Veda, its commentaries and how to read this library.</span><span class="bl-mr lang-mr">ग्रंथ, वेदातील त्याचे स्थान, भाष्ये आणि हे ग्रंथालय कसे वाचावे.</span></li><li><a href="khanda-01/index.html"><span class="bl-en lang-en">First section</span><span class="bl-mr lang-mr">पहिला विभाग</span></a>: <span class="bl-en lang-en">Khaṇḍa 1 — &#x27;Who Are You?&#x27;: The Devas&#x27; Question and Rudra&#x27;s Self-Declaration</span><span class="bl-mr lang-mr">खंड 1 — 'तू कोण?': देवांचा प्रश्न आणि रुद्राची आत्मघोषणा</span></li></ul></div>
+<h2 class="catch"><span class="bl-en lang-en">The seven khaṇḍas — the text's own sections</span><span class="bl-mr lang-mr">सात खंड — ग्रंथाचे स्वतःचे विभाग</span></h2>
+
+<a class="ch-card" href="khanda-01/index.html">
+  <h3><span class="bl-en lang-en">Khaṇḍa 1 — &#x27;Who Are You?&#x27;: The Devas&#x27; Question and Rudra&#x27;s Self-Declaration</span><span class="bl-mr lang-mr">खंड 1 — 'तू कोण?': देवांचा प्रश्न आणि रुद्राची आत्मघोषणा</span></h3>
+  <p><span class="lang-en">The gods go to the heavenly world and ask Rudra, &#x27;Who are you?&#x27; — and his answer is the great self-declaration: I alone was in the beginning, I am now, I shall be; the metres, the fires, the four Vedas, all that can be named, are I.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>देव स्वर्गलोकात जातात व रुद्राला विचारतात, &#x27;तुम्ही कोण?&#x27; — आणि त्याचे उत्तर म्हणजे महान आत्मघोषणा: मीच आरंभी होतो, मी आता आहे, मी पुढे असेन; छंद, अग्नी, चार वेद, नाव घेता येणारे सर्व, मी आहे.</span></p>
+</a>
+<a class="ch-card" href="khanda-02/index.html">
+  <h3><span class="bl-en lang-en">Khaṇḍa 2 — The Thirty-Two Salutations: &#x27;Who Indeed Is Rudra — He Is the Bhagavān&#x27;</span><span class="bl-mr lang-mr">खंड 2 — बत्तीस नमस्कार: 'जो रुद्र तोच भगवान'</span></h3>
+  <p><span class="lang-en">The devas&#x27; praise: thirty-two salutations of one unvarying shape — &#x27;Who indeed is Rudra? He is the Bhagavān; and who is X — to him homage and homage again&#x27; — from Brahmā and Viṣṇu to death, deathlessness, truth and &#x27;all&#x27;.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>देवांची स्तुती: एकाच अपरिवर्ती आकाराच्या बत्तीस स्तुती — &#x27;जो खरोखर रुद्र आहे, तो भगवान आहे; आणि जो X आहे — त्याला पुन्हा पुन्हा नमस्कार&#x27; — ब्रह्मा व विष्णूपासून मृत्यू, अमृतत्व, सत्य व &#x27;सर्व&#x27; पर्यंत.</span></p>
+</a>
+<a class="ch-card" href="khanda-03/index.html">
+  <h3><span class="bl-en lang-en">Khaṇḍa 3 — The Universal Form, the Heart, and the Chain of Names</span><span class="bl-mr lang-mr">खंड 3 — विश्वरूप, हृदय आणि नामांची साखळी</span></h3>
+  <p><span class="lang-en">The hymn gathers Rudra into a body and a heart: the worlds are his beginning, middle and head; the Great Swallower reabsorbs the graspable; and the chain of names climbs in the heart from Oṅkāra to Maheśvara.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>स्तोत्र रुद्राला शरीरात व हृदयात गोळा करते: लोक म्हणजे त्याचा आरंभ, मध्य व शिर; महाग्रास ग्राह्याला पुन्हा शोषतो; आणि नावांची साखळी हृदयात ओंकारापासून महेश्वरापर्यंत चढते.</span></p>
+</a>
+<a class="ch-card" href="khanda-04/index.html">
+  <h3><span class="bl-en lang-en">Khaṇḍa 4 — The Niruktis: Oṅkāra, Praṇava, and the Names of the One</span><span class="bl-mr lang-mr">खंड 4 — निरुक्ती: ओंकार, प्रणव आणि एकाची नामे</span></h3>
+  <p><span class="lang-en">&#x27;Now, why is it called…?&#x27; — thirteen names of the syllable and the god, each grounded in an act: Oṅkāra, Praṇava, the All-pervading, the Endless, the Tāra, and on to Bhagavān Maheśvara. &#x27;This is the story of Rudra.&#x27;</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>&#x27;आता, त्याला असे का म्हणतात…?&#x27; — अक्षराची व देवाची तेरा नावे, प्रत्येक एका कृतीवर आधारलेले: ओंकार, प्रणव, सर्वव्यापी, अनंत, तार, आणि पुढे भगवान महेश्वरापर्यंत. &#x27;हे रुद्राचे चरित्र.&#x27;</span></p>
+</a>
+<a class="ch-card" href="khanda-05/index.html">
+  <h3><span class="bl-en lang-en">Khaṇḍa 5 — The One God, the Measures of Om, and the Pāśupata Vow</span><span class="bl-mr lang-mr">खंड 5 — एकच देव, ओम्‌च्या मात्रा आणि पाशुपत व्रत</span></h3>
+  <p><span class="lang-en">One God, no second — then the practice: surrender of the net of causes, the measures of Om and their stations, the hair-tip God in the heart, and the Pāśupata vow of ashes, for the release of the beast from its bond.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>एक देव, दुसरा नाही — मग साधना: कारणजालाचे समर्पण, ओंच्या मात्रा व त्यांची स्थाने, हृदयातील केशाग्र-प्रमाण देव, आणि पशूला त्याच्या पाशातून सोडवण्यासाठी भस्माचे पाशुपत व्रत.</span></p>
+</a>
+<a class="ch-card" href="khanda-06/index.html">
+  <h3><span class="bl-en lang-en">Khaṇḍa 6 — The Indwelling Rudra, the Head-Born Text, and the Cosmogony</span><span class="bl-mr lang-mr">खंड 6 — अंतर्यामी रुद्र, शिरोग्रंथ आणि सृष्टिक्रम</span></h3>
+  <p><span class="lang-en">The prayer for oneness with the indwelling Rudra; the birth of the text itself from Atharvan&#x27;s worshipped head; and the cosmogony — from the Imperishable, Time, down the chain to the worlds.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>अंतर्यामी रुद्राशी ऐक्याची प्रार्थना; अथर्वणाच्या पूजलेल्या शिरातून स्वतः ग्रंथाचा जन्म; आणि सृष्टिक्रम — अक्षरापासून काळ, साखळीने खाली लोकांपर्यंत.</span></p>
+</a>
+<a class="ch-card" href="khanda-07/index.html">
+  <h3><span class="bl-en lang-en">Khaṇḍa 7 — The Phalaśruti: The Fruit of Studying This Atharvaśiras</span><span class="bl-mr lang-mr">खंड 7 — फलश्रुती: या अथर्वशिरसाच्या अध्ययनाचे फळ</span></h3>
+  <p><span class="lang-en">The fruit of study, spoken by Bhagavān Atharvaśiras: purification by fire, wind, sun, moon and truth, the great recitations reckoned as done, the line purified to the seventh generation — Om, Truth, three times.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>अध्ययनाचे फळ, भगवान अथर्वशिरसाने सांगितलेले: अग्नी, वायू, सूर्य, चंद्र व सत्य यांनी शुद्धी, महान जप झालेले गणलेले, सातव्या पिढीपर्यंत शुद्ध परंपरा — ओं, सत्य, तीन वेळा.</span></p>
+</a>
+<h2 class="catch"><span class="bl-en lang-en">The 7 khaṇḍas — map of the whole text</span><span class="bl-mr lang-mr">7 खंड — संपूर्ण ग्रंथाचा नकाशा</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The 7 khaṇḍas of the whole text, each its own section — 109 numbered sentences in all. The arc runs from the devas&#x27; question and Rudra&#x27;s self-declaration (khaṇḍa 1) and their thirty-two salutations (khaṇḍa 2), through the heart and the chain of names (khaṇḍa 3) and the niruktis (khaṇḍa 4), to the measures of Om and the Pāśupata vow (khaṇḍa 5), the cosmogony (khaṇḍa 6), and the fruit of study (khaṇḍa 7).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>संपूर्ण ग्रंथाचे 7 खंड, प्रत्येक स्वतःचा विभाग — एकूण 109 क्रमांकित वाक्ये. वळण देवांच्या प्रश्न व रुद्राच्या आत्मघोषणेपासून (खंड 1) व त्यांच्या बत्तीस स्तुतींपासून (खंड 2), हृदय व नामपरंपरेतून (खंड 3) व निरुक्तींतून (खंड 4), ओंच्या मात्रा व पाशुपत व्रताकडे (खंड 5), सृष्टिक्रमाकडे (खंड 6), आणि अध्ययनाच्या फळाकडे (खंड 7) जाते.</p></div>
+<table class="tbl"><tr><th>Khaṇḍa</th><th>First line</th><th>Section</th></tr><tr><td><a href="khanda-01/khanda-1.html"><span class="bl-en lang-en">Khaṇḍa 1</span><span class="bl-mr lang-mr">खण्ड 1</span></a></td><td><span class="deva">ओं देवा ह वै स्वर्गं लोकमायंस्ते रुद्रमपृच्छन्को भवानिति । सोऽब्रवीदहमेकः प्रथममासं वर्तामि च भविश्यामि च नान्यः कश्चिन्मत्तो व्यतिरिक्त इति । सोऽन्तरादन्तरं प्राविशत् दिशश्चान्तरं प्राविशत् सोऽहं नित्यानित्योऽहं व्यक्ताव्यक्तो ब्रह्माब्रह्माहं प्राञ्चः प्रत्यञ्चोऽहं दक्षिणाञ्च उदञ्चोहं अधश्चोर्ध्वं चाहं दिशश्च प्रतिदिशश्चाहं पुमानपुमान् स्त्रियश्चाहं गायत्र्यहं सावित्र्यहं त्रिष्टुब्जगत्यनुष्टुप् चाहं छन्दोऽहं गार्हपत्यो दक्षिणाग्निराहवनीयोऽहं सत्योऽहं गौरहं गौर्यहमृगहं यजुरहं सामाहमथर्वाङ्गिरसोऽहं ज्येष्ठोऽहं श्रेष्ठोऽहं वरिष्ठोऽहमापोऽहं तेजोऽहं गुह्योहंअरण्योऽहमक्षरमहं क्षरमहं पुष्करमहं पवित्रमहमुग्रं च मध्यं च बहिश्च पुरस्ताज्ज्योतिरित्यहमेव सर्वेभ्यो मामेव स सर्वः समां यो मां वेद स सर्वान्देवान्वेद सर्वांश्च वेदान्साङ्गानपि ब्रह्म ब्राह्मणैश्च गां गोभिर्ब्राह्माणान्ब्राह्मणेन हविर्हविषा आयुरायुषा सत्येन सत्यं धर्मेण धर्मं तर्पयामि स्वेन तेजसा । ततो ह वै ते देवा रुद्रमपृच्छन् । ते देवा रुद्रमपश्यन् । ते देवा रुद्रमध्यायन् ततो देवा ऊर्ध्वबाहवो रुद्रं स्तुवन्ति ॥</span></td><td><span class="bl-en lang-en">Khaṇḍa 1 — 'Who Are You?': The Devas' Question and Rudra's Self-Declaration</span><span class="bl-mr lang-mr">खंड 1 — 'तू कोण?': देवांचा प्रश्न आणि रुद्राची आत्मघोषणा</span></td></tr><tr><td><a href="khanda-02/khanda-2.html"><span class="bl-en lang-en">Khaṇḍa 2</span><span class="bl-mr lang-mr">खण्ड 2</span></a></td><td><span class="deva">ओं यो वै रुद्रः स भगवान्यश्च ब्रह्मा तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान् यश्च विष्णुस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यश्च स्कन्दस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यश्चेन्द्रस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यश्चाग्निस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यश्च वायुस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यश्च सूर्यस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यश्च सोमस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्ये चाष्टौ ग्रहास्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्ये चाष्टौ प्रतिग्रहास्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यच्च भूस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यच्च भुवस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यच्च स्वस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यच्च महस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्या च पृथिवी तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यच्चान्तरिक्षं तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्या च द्यौस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्याश्चापस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यच्च तेजस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यश्च कालस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यश्च यमस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यश्च मृत्युस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यच्चामृतं तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यच्चाकाशं तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यच्च विश्वं तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्याच्च स्थूलं तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यच्च सूक्ष्मं तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यच्च शुक्लं तस्मै नमोनमः ॥ यो वै रुद्रः स भगवान्यच्च कृष्णं तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यच्च कृत्स्नं तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यच्च सत्यं तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यच्च सर्वं तस्मै वै नमोनमः ॥</span></td><td><span class="bl-en lang-en">Khaṇḍa 2 — The Thirty-Two Salutations: 'Who Indeed Is Rudra — He Is the Bhagavān'</span><span class="bl-mr lang-mr">खंड 2 — बत्तीस नमस्कार: 'जो रुद्र तोच भगवान'</span></td></tr><tr><td><a href="khanda-03/khanda-3.html"><span class="bl-en lang-en">Khaṇḍa 3</span><span class="bl-mr lang-mr">खण्ड 3</span></a></td><td><span class="deva">भूस्ते आदिर्मध्यं भुवः स्वस्ते शीर्षं विश्वरूपोऽसि ब्रह्मैकस्त्वं द्विधा त्रिधा वृद्धिस्त्वं शान्तिस्त्वं पुष्टिस्त्वं हुतमहुतं दत्तमदत्तं सर्वमसर्वं विश्वमविश्वं कृतमकृतं परमपरं परायणं च त्वम् । अपाम सोमममृता अभूमागन्म ज्योतिरविदाम देवान् । किं नूनमस्मान्कृणवदरातिः किमु धूर्तिरमृतं मार्त्यस्य । सोमसूर्यपुरस्तात् सूक्ष्मः पुरुषः । सर्वं जगद्धितं वा एतदक्षरं प्राजापत्यं सूक्ष्मं सौम्यं पुरुषं ग्राह्यमग्राह्येण भावं भावेन सौम्यं सौम्येन सूक्ष्मं सूक्ष्मेण वायव्यं वायव्येन ग्रसति स्वेन तेजसा तस्मादुपसंहर्त्रे महाग्रासाय वै नमो नमः । हृदिस्था देवताः सर्वा हृदि प्राणाः प्रतिष्ठिताः । हृदि त्वमसि यो नित्यं तिस्रो मात्राः परस्तु सः । तस्योत्तरतः शिरो दक्षिणतः पादौ य उत्तरतः स ओङ्कारः य ओङ्कारः स प्रणवः यः प्रणवः स सर्वव्यापी यः सर्वव्यापी सोऽनन्तः योऽनन्तस्तत्तारं यत्तारं तत्सूक्ष्मं तच्छुक्लं यच्छुक्लं तद्वैद्युतं यद्वैद्युतं तत्परं ब्रह्म यत्परं ब्रह्म स एकः य एकः स रुद्रः य रुद्रः यो रुद्रः स ईशानः य ईशानः स भगवान् महेश्वरः ॥</span></td><td><span class="bl-en lang-en">Khaṇḍa 3 — The Universal Form, the Heart, and the Chain of Names</span><span class="bl-mr lang-mr">खंड 3 — विश्वरूप, हृदय आणि नामांची साखळी</span></td></tr><tr><td><a href="khanda-04/khanda-4.html"><span class="bl-en lang-en">Khaṇḍa 4</span><span class="bl-mr lang-mr">खण्ड 4</span></a></td><td><span class="deva">अथ कस्मादुच्यत ओङ्कारो यस्मादुच्चार्यमाण एव प्राणानूर्ध्वमुत्क्रामयति तस्मादुच्यते ओङ्कारः । अथ कस्मादुच्यते प्रणवः यस्मादुच्चार्यमाण एव ऋग्यजुःसामाथर्वाङ्गिरसं ब्रह्म ब्राह्मणेभ्यः प्रणामयति नामयति च तस्मादुच्यते प्रणवः । अथ कस्मादुच्यते सर्वव्यापी यस्मादुच्चार्यमाण एव सर्वांलोकान्व्याप्नोति स्नेहो यथा पललपिण्डमिव शान्तरूपमोतप्रोतमनुप्राप्तो व्यतिषक्तश्च तस्मादुच्यते सर्वव्यापी । अथ कस्मादुच्यतेऽनन्तो यस्मादुच्चार्यमाण एव तिर्यगूर्ध्वमधस्ताच्चास्यान्तो नोपलभ्यते तस्मादुच्यतेऽनन्तः । अथ कस्मादुच्यते तारं यस्मादुच्चारमाण एव गर्भजन्मव्याधिजरामरणसंसारमहाभयात्तारयति त्रायते च तस्मादुच्यते तारम् । अथ कस्मादुच्यते शुक्लं यस्मादुच्चार्यमाण एव क्लन्दते क्लामयति च तस्मादुच्यते शुक्लम् । अथ कस्मादुच्यते सूक्ष्मं यस्मादुच्चार्यमाण एव सूक्ष्मो भूत्वा शरीराण्यधितिष्ठति सर्वाणि चाङ्गान्यमिमृशति तस्मादुच्यते सूक्ष्मम् । अथ कस्मादुच्यते वैद्युतं यस्मादुच्चार्यमाण एव व्यक्ते महति तमसि द्योतयति तस्मादुच्यते वैद्युतम् । अथ कस्मादुच्यते परं ब्रह्म यस्मात्परमपरं परायणं च बृहद्बृहत्या बृंहयति तस्मादुच्यते परं ब्रह्म । अथ कस्मादुच्यते एकः यः सर्वान्प्राणान्संभक्ष्य संभक्षणेनाजः संसृजति विसृजति तीर्थमेके व्रजन्ति तीर्थमेके दक्षिणाः प्रत्यञ्च उदञ्चः प्राञ्चोऽभिव्रजन्त्येके तेषां सर्वेषामिह सद्गतिः । साकं स एको भूतश्चरति प्रजानां तस्मादुच्यत एकः । अथ कस्मादुच्यते रुद्रः यस्मादृषिभिर्नान्यैर्भक्तैर्द्रुतमस्य रूपमुपलभ्यते तस्मादुच्यते रुद्रः । अथ कस्मादुच्यते ईशानः यः सर्वान्देवानीशते ईशानीभिर्जननीभिश्च परमशक्तिभिः । अभि त्वा शूर णो नुमो दुग्धा इव धेनवः । ईशानमस्य जगतः स्वर्दृशमीशानमिन्द्र तस्थुष इति तस्मादुच्यते ईशानः । अथ कस्मादुच्यते भगवान्महेश्वरः यस्माद्भक्ता ज्ञानेन भजन्त्यनुगृह्णाति च वाचं संसृजति विसृजति च सर्वान्भावान्परित्यज्यात्मज्ञानेन योगेश्वैर्येण महति महीयते तस्मादुच्यते भगवान्महेश्वरः । तदेतद्रुद्रचरितम् ॥</span></td><td><span class="bl-en lang-en">Khaṇḍa 4 — The Niruktis: Oṅkāra, Praṇava, and the Names of the One</span><span class="bl-mr lang-mr">खंड 4 — निरुक्ती: ओंकार, प्रणव आणि एकाची नामे</span></td></tr><tr><td><a href="khanda-05/khanda-5.html"><span class="bl-en lang-en">Khaṇḍa 5</span><span class="bl-mr lang-mr">खण्ड 5</span></a></td><td><span class="deva">एको ह देवः प्रदिशो नु सर्वाः पूर्वो ह जातः स उ गर्भे अन्तः । स एव जातः जनिष्यमाणः प्रत्यङ्जनास्तिष्ठति सर्वतोमुखः । एको रुद्रो न द्वितीयाय तस्मै य इमांल्लोकानीशत ईशनीभिः । प्रत्यङ्जनास्तिष्ठति संचुकोचान्तकाले संसृज्य विश्वा भुवनानि गोप्ता । यो योनिं योनिमधितिष्ठतित्येको येनेदं सर्वं विचरति सर्वम् । तमीशानं पुरुषं देवमीड्यं निचाय्येमां शान्तिमत्यन्तमेति । क्षमां हित्वा हेतुजालास्य मूलं बुद्ध्या सञ्चितं स्थापयित्वा तु रुद्रे । रुद्रमेकत्वमाहुः शाश्वतं वै पुराणमिषमूर्जेण पशवोऽनुनामयन्तं मृत्युपाशान् । तदेतेनात्मन्नेतेनार्धचतुर्थेन मात्रेण शान्तिं संसृजन्ति पशुपाशविमोक्षणम् । या सा प्रथमा मात्रा ब्रह्मदेवत्या रक्ता वर्णेन यस्तां ध्यायते नित्यं स गच्छेत्ब्रह्मपदम् । या सा द्वितीया मात्रा विष्णुदेवत्या कृष्णा वर्णेन यस्तां ध्यायते नित्यं स गच्छेद्वैष्णवं पदम् । या सा तृतीया मात्रा ईशानदेवत्या कपिला वर्णेन यस्तां ध्यायते नित्यं स गच्छेदैशानं पदम् । या सार्धचतुर्थी मात्रा सर्वदेवत्याऽव्यक्तीभूता खं विचरति शुद्धा स्फटिकसन्निभा वर्णेन यस्तां ध्यायते नित्यं स गच्छेत्पदमनामयम् । तदेतदुपासीत मुनयो वाग्वदन्ति न तस्य ग्रहणमयं पन्था विहित उत्तरेण येन देवा यान्ति येन पितरो येन ऋषयः परमपरं परायणं चेति । वालाग्रमात्रं हृदयस्य मध्ये विश्वं देवं जातरूपं वरेण्यम् । तमात्मस्थं येनु पश्यन्ति धीरास्तेषां शान्तिर्भवति नेतरेषाम् । यस्मिन्क्रोधं यां च तृष्णां क्षमां चाक्षमां हित्वा हेतुजालस्य मूलम् । बुद्ध्या संचितं स्थापयित्वा तु रुद्रे रुद्रमेकत्वमाहुः । रुद्रो हि शाश्वतेन वै पुराणेनेषमूर्जेण तपसा नियन्ता । अग्निरिति भस्म वायुरिति भस्म जलमिति भस्म स्थलमिति भस्म व्योमेति भस्म सर्वंह वा इदं भस्म मन एतानि चक्षूंषि यस्माद्व्रतमिदं पाशुपतं यद्भस्म नाङ्गानि संस्पृशेत्तस्माद्ब्रह्म तदेतत्पाशुपतं पशुपाश विमोक्षणाय ॥</span></td><td><span class="bl-en lang-en">Khaṇḍa 5 — The One God, the Measures of Om, and the Pāśupata Vow</span><span class="bl-mr lang-mr">खंड 5 — एकच देव, ओम्‌च्या मात्रा आणि पाशुपत व्रत</span></td></tr><tr><td><a href="khanda-06/khanda-6.html"><span class="bl-en lang-en">Khaṇḍa 6</span><span class="bl-mr lang-mr">खण्ड 6</span></a></td><td><span class="deva">योऽग्नौ रुद्रो योऽप्स्वन्तर्य ओषधीर्वीरुध आविवेश । य इमा विश्वा भुवनानि चक्लृपे तस्मै रुद्राय नमोऽस्त्वग्नये । यो रुद्रोऽग्नौ यो रुद्रोऽप्स्वन्तर्यो ओषधीर्वीरुध आविवेश । यो रुद्र इमा विश्वा भुवनानि चक्लृपे तस्मै रुद्राय नमोनमः । यो रुद्रोऽप्सु यो रुद्र ओषधीषु यो रुद्रो वनस्पतिषु । येन रुद्रेण जगदूर्ध्वंधारितं पृथिवी द्विधा त्रिधा धर्ता धारिता नागा येऽन्तरिक्षे तस्मै रुद्राय वै नमोनमः । मूर्धानमस्य संसेव्याप्यथर्वा हृदयं च यत् । मस्तिष्कादूर्ध्वं प्रेरयत्यवमानोऽधिशीर्षतः । तद्वा अथर्वणः शिरो देवकोशः समुज्झितः । तत्प्राणोऽभिरक्षति शिरोऽन्तमथो मनः । न च दिवो देवजनेन गुप्ता न चान्तरिक्षाणि न च भूम इमाः । यस्मिन्निदं सर्वमोतप्रोतं तस्मादन्यन्न परं किञ्चनास्ति । न तस्मात्पूर्वं न परं तदस्ति न भूतं नोत भव्यं यदासीत् । सहस्रपादेकमूर्ध्ना व्याप्तं स एवेदमावरीवर्ति भूतम् । अक्षरात्संजायते कालः कालाद्व्यापक उच्यते । व्यापको हि भगवान्रुद्रो भोगायमनो यदा शेते रुद्रस्तदा संहार्यते प्रजाः । उच्छ्वासिते तमो भवति तमस आपोऽप्स्वङ्गुल्या मथिते मथितं शिशिरे शिशिरं मथ्यमानं फेनं भवति फेनादण्डं भवत्यण्डाद्ब्रह्मा भवति ब्रह्मणो वायुः वायोरोङ्कारः ओंकारात्सावित्री सावित्र्या गायत्री गायत्र्या लोका भवन्ति । अर्चयन्ति तपः सत्यं मधु क्षरन्ति यद्भुवम् । एतद्धि परमं तपः । आपोऽज्योती रसोऽमृतं ब्रह्म भूर्भुवः स्वरो नम इति ॥</span></td><td><span class="bl-en lang-en">Khaṇḍa 6 — The Indwelling Rudra, the Head-Born Text, and the Cosmogony</span><span class="bl-mr lang-mr">खंड 6 — अंतर्यामी रुद्र, शिरोग्रंथ आणि सृष्टिक्रम</span></td></tr><tr><td><a href="khanda-07/khanda-7.html"><span class="bl-en lang-en">Khaṇḍa 7</span><span class="bl-mr lang-mr">खण्ड 7</span></a></td><td><span class="deva">य इदमथर्वशिरो ब्राह्मणोऽधीते अश्रोत्रियः श्रोत्रियो भवति अनुपनीत उपनीतो भवति सोऽग्निपूतो भवति स वायुपूतो भवति स सूर्यपूतो भवति स सोमपूतो भवति स सत्यपूतो भवति स सर्वेर्देवैर्ज्ञातो भवति स सर्वैर्वेदैरनुध्यातो भवति स सर्वेषु तीर्थेषु स्नातो भवति तेन सर्वैः क्रतुभिरिष्टं भवति गायत्र्याः षष्टिसहस्राणि जप्तानि भवन्ति इतिहासपुराणानां रुद्राणां शतसहस्राणि जप्तानि भवन्ति । प्रणवानामयुतं जप्तं भवति । स चक्षुषः पङ्क्तिं पुनाति । आ सप्तमात्पुरुषयुगान्पुनातीत्याह भगवानथर्वशिरः सकृज्जप्त्वैव शुचिः स पूतः कर्मण्यो भवति । द्वितीयं जप्त्वा गणाधिपत्यमवाप्नोति । तृतीयं जप्त्वैवमेवानुप्रविशत्यों सत्यमों सत्यमों सत्यम् ॥</span></td><td><span class="bl-en lang-en">Khaṇḍa 7 — The Phalaśruti: The Fruit of Studying This Atharvaśiras</span><span class="bl-mr lang-mr">खंड 7 — फलश्रुती: या अथर्वशिरसाच्या अध्ययनाचे फळ</span></td></tr></table>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Atharvaśīrṣa Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">अथर्वशीर्ष उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'atharvasirsa-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

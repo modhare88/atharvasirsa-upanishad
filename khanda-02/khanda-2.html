@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Khaṇḍa 2 — Atharvaśīrṣa Upaniṣad: “ओं यो वै रुद्रः स भगवान्यश्च ब्रह्मा तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान् यश्च विष्णुस्तस्मै वै…” — English and Marathi translation, word-by-word analysis and commentary. Atharvaśīrṣa Upaniṣad Study.">
+<title>Khaṇḍa 2 — Atharvaśīrṣa Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Atharvaśīrṣa Upaniṣad Study</span><span class="bl-mr lang-mr">अथर्वशीर्ष उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Atharvaśīrṣa</span><span class="bl-mr lang-mr">अथर्वशीर्ष</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html"><span class="bl-en lang-en">Khaṇḍa 2 — The Thirty-Two Salutations: 'Who Indeed Is Rudra — He Is the Bhagavān'</span><span class="bl-mr lang-mr">खंड 2 — बत्तीस नमस्कार: 'जो रुद्र तोच भगवान'</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Khaṇḍa 2</span><span class="bl-mr lang-mr">खण्ड 2</span></span>
+</div>
+<h1><span class="bl-en lang-en">Khaṇḍa 2</span><span class="bl-mr lang-mr">खण्ड 2</span></h1>
+<p class="meta"><span class="bl-en lang-en">द्वितीयः खण्डः — द्वात्रिंशत् स्तुतिपर्यायाः यो वै रुद्र इति · Khaṇḍa 2 of 7</span><span class="bl-mr lang-mr">द्वितीयः खण्डः — द्वात्रिंशत् स्तुतिपर्यायाः यो वै रुद्र इति · खण्ड 2 / 7</span></p>
+<div class="pillrow"><span class="speaker"><span class="lang-mr"><span class="deva">देवाः</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">The devas (praising Rudra)</span></span><span class="chandas"><span class="lang-mr">गद्य &mdash; 32 वाक्ये</span><span class="lang-sep"> &middot; </span><span class="lang-en">Form &middot; gadya (prose) &mdash; 32 sentences</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">ओं यो वै रुद्रः स भगवान्यश्च ब्रह्मा तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान् यश्च विष्णुस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यश्च स्कन्दस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यश्चेन्द्रस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यश्चाग्निस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यश्च वायुस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यश्च सूर्यस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यश्च सोमस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्ये चाष्टौ ग्रहास्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्ये चाष्टौ प्रतिग्रहास्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यच्च भूस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यच्च भुवस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यच्च स्वस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यच्च महस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्या च पृथिवी तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यच्चान्तरिक्षं तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्या च द्यौस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्याश्चापस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यच्च तेजस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यश्च कालस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यश्च यमस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यश्च मृत्युस्तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यच्चामृतं तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यच्चाकाशं तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यच्च विश्वं तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्याच्च स्थूलं तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यच्च सूक्ष्मं तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यच्च शुक्लं तस्मै नमोनमः ॥ यो वै रुद्रः स भगवान्यच्च कृष्णं तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यच्च कृत्स्नं तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यच्च सत्यं तस्मै वै नमोनमः ॥ यो वै रुद्रः स भगवान्यच्च सर्वं तस्मै वै नमोनमः ॥</div>
+  <div class="verse-iast">oṃ yo vai rudraḥ sa bhagavānyaśca brahmā tasmai vai namonamaḥ || yo vai rudraḥ sa bhagavān yaśca viṣṇustasmai vai namonamaḥ || yo vai rudraḥ sa bhagavānyaśca skandastasmai vai namonamaḥ || yo vai rudraḥ sa bhagavānyaścendrastasmai vai namonamaḥ || yo vai rudraḥ sa bhagavānyaścāgnistasmai vai namonamaḥ || yo vai rudraḥ sa bhagavānyaśca vāyustasmai vai namonamaḥ || yo vai rudraḥ sa bhagavānyaśca sūryastasmai vai namonamaḥ || yo vai rudraḥ sa bhagavānyaśca somastasmai vai namonamaḥ || yo vai rudraḥ sa bhagavānye cāṣṭau grahāstasmai vai namonamaḥ || yo vai rudraḥ sa bhagavānye cāṣṭau pratigrahāstasmai vai namonamaḥ || yo vai rudraḥ sa bhagavānyacca bhūstasmai vai namonamaḥ || yo vai rudraḥ sa bhagavānyacca bhuvastasmai vai namonamaḥ || yo vai rudraḥ sa bhagavānyacca svastasmai vai namonamaḥ || yo vai rudraḥ sa bhagavānyacca mahastasmai vai namonamaḥ || yo vai rudraḥ sa bhagavānyā ca pṛthivī tasmai vai namonamaḥ || yo vai rudraḥ sa bhagavānyaccāntarikṣaṃ tasmai vai namonamaḥ || yo vai rudraḥ sa bhagavānyā ca dyaustasmai vai namonamaḥ || yo vai rudraḥ sa bhagavānyāścāpastasmai vai namonamaḥ || yo vai rudraḥ sa bhagavānyacca tejastasmai vai namonamaḥ || yo vai rudraḥ sa bhagavānyaśca kālastasmai vai namonamaḥ || yo vai rudraḥ sa bhagavānyaśca yamastasmai vai namonamaḥ || yo vai rudraḥ sa bhagavānyaśca mṛtyustasmai vai namonamaḥ || yo vai rudraḥ sa bhagavānyaccāmṛtaṃ tasmai vai namonamaḥ || yo vai rudraḥ sa bhagavānyaccākāśaṃ tasmai vai namonamaḥ || yo vai rudraḥ sa bhagavānyacca viśvaṃ tasmai vai namonamaḥ || yo vai rudraḥ sa bhagavānyācca sthūlaṃ tasmai vai namonamaḥ || yo vai rudraḥ sa bhagavānyacca sūkṣmaṃ tasmai vai namonamaḥ || yo vai rudraḥ sa bhagavānyacca śuklaṃ tasmai namonamaḥ || yo vai rudraḥ sa bhagavānyacca kṛṣṇaṃ tasmai vai namonamaḥ || yo vai rudraḥ sa bhagavānyacca kṛtsnaṃ tasmai vai namonamaḥ || yo vai rudraḥ sa bhagavānyacca satyaṃ tasmai vai namonamaḥ || yo vai rudraḥ sa bhagavānyacca sarvaṃ tasmai vai namonamaḥ ||</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">2.1 ओं यः वै रुद्रः सः भगवान् यः च ब्रह्मा तस्मै वै नमः नमः ॥ 2.2 यः वै रुद्रः सः भगवान् यः च विष्णुः तस्मै वै नमः नमः ॥ 2.3 यः वै रुद्रः सः भगवान् यः च स्कन्दः तस्मै वै नमः नमः ॥ 2.4 यः वै रुद्रः सः भगवान् यः च इन्द्रः तस्मै वै नमः नमः ॥ 2.5 यः वै रुद्रः सः भगवान् यः च अग्निः तस्मै वै नमः नमः ॥ 2.6 यः वै रुद्रः सः भगवान् यः च वायुः तस्मै वै नमः नमः ॥ 2.7 यः वै रुद्रः सः भगवान् यः च सूर्यः तस्मै वै नमः नमः ॥ 2.8 यः वै रुद्रः सः भगवान् यः च सोमः तस्मै वै नमः नमः ॥ 2.9 यः वै रुद्रः सः भगवान् ये च अष्टौ ग्रहाः तस्मै वै नमः नमः ॥ 2.10 यः वै रुद्रः सः भगवान् ये च अष्टौ प्रतिग्रहाः तस्मै वै नमः नमः ॥ 2.11 यः वै रुद्रः सः भगवान् यत् च भूः तस्मै वै नमः नमः ॥ 2.12 यः वै रुद्रः सः भगवान् यत् च भुवः तस्मै वै नमः नमः ॥ 2.13 यः वै रुद्रः सः भगवान् यत् च स्वः तस्मै वै नमः नमः ॥ 2.14 यः वै रुद्रः सः भगवान् यत् च महः तस्मै वै नमः नमः ॥ 2.15 यः वै रुद्रः सः भगवान् या च पृथिवी तस्मै वै नमः नमः ॥ 2.16 यः वै रुद्रः सः भगवान् यत् च अन्तरिक्षम् तस्मै वै नमः नमः ॥ 2.17 यः वै रुद्रः सः भगवान् या च द्यौः तस्मै वै नमः नमः ॥ 2.18 यः वै रुद्रः सः भगवान् याः च आपः तस्मै वै नमः नमः ॥ 2.19 यः वै रुद्रः सः भगवान् यत् च तेजः तस्मै वै नमः नमः ॥ 2.20 यः वै रुद्रः सः भगवान् यः च कालः तस्मै वै नमः नमः ॥ 2.21 यः वै रुद्रः सः भगवान् यः च यमः तस्मै वै नमः नमः ॥ 2.22 यः वै रुद्रः सः भगवान् यः च मृत्युः तस्मै वै नमः नमः ॥ 2.23 यः वै रुद्रः सः भगवान् यत् च अमृतम् तस्मै वै नमः नमः ॥ 2.24 यः वै रुद्रः सः भगवान् यत् च आकाशम् तस्मै वै नमः नमः ॥ 2.25 यः वै रुद्रः सः भगवान् यत् च विश्वम् तस्मै वै नमः नमः ॥ 2.26 यः वै रुद्रः सः भगवान् यत् च स्थूलम् तस्मै वै नमः नमः ॥ 2.27 यः वै रुद्रः सः भगवान् यत् च सूक्ष्मम् तस्मै वै नमः नमः ॥ 2.28 यः वै रुद्रः सः भगवान् यत् च शुक्लम् तस्मै नमः नमः ॥ 2.29 यः वै रुद्रः सः भगवान् यत् च कृष्णम् तस्मै वै नमः नमः ॥ 2.30 यः वै रुद्रः सः भगवान् यत् च कृत्स्नम् तस्मै वै नमः नमः ॥ 2.31 यः वै रुद्रः सः भगवान् यत् च सत्यम् तस्मै वै नमः नमः ॥ 2.32 यः वै रुद्रः सः भगवान् यत् च सर्वम् तस्मै वै नमः नमः ॥</div><div class="vig-iast">2.1 oṃ yaḥ vai rudraḥ saḥ bhagavān yaḥ ca brahmā tasmai vai namaḥ namaḥ || 2.2 yaḥ vai rudraḥ saḥ bhagavān yaḥ ca viṣṇuḥ tasmai vai namaḥ namaḥ || 2.3 yaḥ vai rudraḥ saḥ bhagavān yaḥ ca skandaḥ tasmai vai namaḥ namaḥ || 2.4 yaḥ vai rudraḥ saḥ bhagavān yaḥ ca indraḥ tasmai vai namaḥ namaḥ || 2.5 yaḥ vai rudraḥ saḥ bhagavān yaḥ ca agniḥ tasmai vai namaḥ namaḥ || 2.6 yaḥ vai rudraḥ saḥ bhagavān yaḥ ca vāyuḥ tasmai vai namaḥ namaḥ || 2.7 yaḥ vai rudraḥ saḥ bhagavān yaḥ ca sūryaḥ tasmai vai namaḥ namaḥ || 2.8 yaḥ vai rudraḥ saḥ bhagavān yaḥ ca somaḥ tasmai vai namaḥ namaḥ || 2.9 yaḥ vai rudraḥ saḥ bhagavān ye ca aṣṭau grahāḥ tasmai vai namaḥ namaḥ || 2.10 yaḥ vai rudraḥ saḥ bhagavān ye ca aṣṭau pratigrahāḥ tasmai vai namaḥ namaḥ || 2.11 yaḥ vai rudraḥ saḥ bhagavān yat ca bhūḥ tasmai vai namaḥ namaḥ || 2.12 yaḥ vai rudraḥ saḥ bhagavān yat ca bhuvaḥ tasmai vai namaḥ namaḥ || 2.13 yaḥ vai rudraḥ saḥ bhagavān yat ca svaḥ tasmai vai namaḥ namaḥ || 2.14 yaḥ vai rudraḥ saḥ bhagavān yat ca mahaḥ tasmai vai namaḥ namaḥ || 2.15 yaḥ vai rudraḥ saḥ bhagavān yā ca pṛthivī tasmai vai namaḥ namaḥ || 2.16 yaḥ vai rudraḥ saḥ bhagavān yat ca antarikṣam tasmai vai namaḥ namaḥ || 2.17 yaḥ vai rudraḥ saḥ bhagavān yā ca dyauḥ tasmai vai namaḥ namaḥ || 2.18 yaḥ vai rudraḥ saḥ bhagavān yāḥ ca āpaḥ tasmai vai namaḥ namaḥ || 2.19 yaḥ vai rudraḥ saḥ bhagavān yat ca tejaḥ tasmai vai namaḥ namaḥ || 2.20 yaḥ vai rudraḥ saḥ bhagavān yaḥ ca kālaḥ tasmai vai namaḥ namaḥ || 2.21 yaḥ vai rudraḥ saḥ bhagavān yaḥ ca yamaḥ tasmai vai namaḥ namaḥ || 2.22 yaḥ vai rudraḥ saḥ bhagavān yaḥ ca mṛtyuḥ tasmai vai namaḥ namaḥ || 2.23 yaḥ vai rudraḥ saḥ bhagavān yat ca amṛtam tasmai vai namaḥ namaḥ || 2.24 yaḥ vai rudraḥ saḥ bhagavān yat ca ākāśam tasmai vai namaḥ namaḥ || 2.25 yaḥ vai rudraḥ saḥ bhagavān yat ca viśvam tasmai vai namaḥ namaḥ || 2.26 yaḥ vai rudraḥ saḥ bhagavān yat ca sthūlam tasmai vai namaḥ namaḥ || 2.27 yaḥ vai rudraḥ saḥ bhagavān yat ca sūkṣmam tasmai vai namaḥ namaḥ || 2.28 yaḥ vai rudraḥ saḥ bhagavān yat ca śuklam tasmai namaḥ namaḥ || 2.29 yaḥ vai rudraḥ saḥ bhagavān yat ca kṛṣṇam tasmai vai namaḥ namaḥ || 2.30 yaḥ vai rudraḥ saḥ bhagavān yat ca kṛtsnam tasmai vai namaḥ namaḥ || 2.31 yaḥ vai rudraḥ saḥ bhagavān yat ca satyam tasmai vai namaḥ namaḥ || 2.32 yaḥ vai rudraḥ saḥ bhagavān yat ca sarvam tasmai vai namaḥ namaḥ ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">ओं यः वै रुद्रः सः भगवान् यः च ब्रह्मा (अस्ति) । तस्मै वै नमः नमः । यः वै रुद्रः सः भगवान् यः च विष्णुः (अस्ति) । तस्मै वै नमः नमः । यः वै रुद्रः सः भगवान् यः च स्कन्दः (अस्ति) । तस्मै वै नमः नमः । यः वै रुद्रः सः भगवान् यः च इन्द्रः (अस्ति) । तस्मै वै नमः नमः । यः वै रुद्रः सः भगवान् यः च अग्निः (अस्ति) । तस्मै वै नमः नमः । यः वै रुद्रः सः भगवान् यः च वायुः (अस्ति) । तस्मै वै नमः नमः । यः वै रुद्रः सः भगवान् यः च सूर्यः (अस्ति) । तस्मै वै नमः नमः । यः वै रुद्रः सः भगवान् यः च सोमः (अस्ति) । तस्मै वै नमः नमः । यः वै रुद्रः सः भगवान् ये च अष्टौ ग्रहाः (अस्ति) । तस्मै वै नमः नमः । यः वै रुद्रः सः भगवान् ये च अष्टौ प्रतिग्रहाः (अस्ति) । तस्मै वै नमः नमः । यः वै रुद्रः सः भगवान् यत् च भूः (अस्ति) । तस्मै वै नमः नमः । यः वै रुद्रः सः भगवान् यत् च भुवः (अस्ति) । तस्मै वै नमः नमः । यः वै रुद्रः सः भगवान् यत् च स्वः (अस्ति) । तस्मै वै नमः नमः । यः वै रुद्रः सः भगवान् यत् च महः (अस्ति) । तस्मै वै नमः नमः । यः वै रुद्रः सः भगवान् या च पृथिवी (अस्ति) । तस्मै वै नमः नमः । यः वै रुद्रः सः भगवान् यत् च अन्तरिक्षम् (अस्ति) । तस्मै वै नमः नमः । यः वै रुद्रः सः भगवान् या च द्यौः (अस्ति) । तस्मै वै नमः नमः । यः वै रुद्रः सः भगवान् याः च आपः (अस्ति) । तस्मै वै नमः नमः । यः वै रुद्रः सः भगवान् यत् च तेजः (अस्ति) । तस्मै वै नमः नमः । यः वै रुद्रः सः भगवान् यः च कालः (अस्ति) । तस्मै वै नमः नमः । यः वै रुद्रः सः भगवान् यः च यमः (अस्ति) । तस्मै वै नमः नमः । यः वै रुद्रः सः भगवान् यः च मृत्युः (अस्ति) । तस्मै वै नमः नमः । यः वै रुद्रः सः भगवान् यत् च अमृतम् (अस्ति) । तस्मै वै नमः नमः । यः वै रुद्रः सः भगवान् यत् च आकाशम् (अस्ति) । तस्मै वै नमः नमः । यः वै रुद्रः सः भगवान् यत् च विश्वम् (अस्ति) । तस्मै वै नमः नमः । यः वै रुद्रः सः भगवान् यत् च स्थूलम् (अस्ति) । तस्मै वै नमः नमः । यः वै रुद्रः सः भगवान् यत् च सूक्ष्मम् (अस्ति) । तस्मै वै नमः नमः । यः वै रुद्रः सः भगवान् यत् च शुक्लम् (अस्ति) । तस्मै नमः नमः । यः वै रुद्रः सः भगवान् यत् च कृष्णम् (अस्ति) । तस्मै वै नमः नमः । यः वै रुद्रः सः भगवान् यत् च कृत्स्नम् (अस्ति) । तस्मै वै नमः नमः । यः वै रुद्रः सः भगवान् यत् च सत्यम् (अस्ति) । तस्मै वै नमः नमः । यः वै रुद्रः सः भगवान् यत् च सर्वम् (अस्ति) । तस्मै वै नमः नमः ।</div><div class="vig-iast">oṃ yaḥ vai rudraḥ saḥ bhagavān yaḥ ca brahmā (asti) | tasmai vai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān yaḥ ca viṣṇuḥ (asti) | tasmai vai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān yaḥ ca skandaḥ (asti) | tasmai vai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān yaḥ ca indraḥ (asti) | tasmai vai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān yaḥ ca agniḥ (asti) | tasmai vai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān yaḥ ca vāyuḥ (asti) | tasmai vai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān yaḥ ca sūryaḥ (asti) | tasmai vai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān yaḥ ca somaḥ (asti) | tasmai vai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān ye ca aṣṭau grahāḥ (asti) | tasmai vai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān ye ca aṣṭau pratigrahāḥ (asti) | tasmai vai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān yat ca bhūḥ (asti) | tasmai vai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān yat ca bhuvaḥ (asti) | tasmai vai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān yat ca svaḥ (asti) | tasmai vai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān yat ca mahaḥ (asti) | tasmai vai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān yā ca pṛthivī (asti) | tasmai vai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān yat ca antarikṣam (asti) | tasmai vai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān yā ca dyauḥ (asti) | tasmai vai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān yāḥ ca āpaḥ (asti) | tasmai vai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān yat ca tejaḥ (asti) | tasmai vai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān yaḥ ca kālaḥ (asti) | tasmai vai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān yaḥ ca yamaḥ (asti) | tasmai vai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān yaḥ ca mṛtyuḥ (asti) | tasmai vai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān yat ca amṛtam (asti) | tasmai vai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān yat ca ākāśam (asti) | tasmai vai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān yat ca viśvam (asti) | tasmai vai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān yat ca sthūlam (asti) | tasmai vai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān yat ca sūkṣmam (asti) | tasmai vai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān yat ca śuklam (asti) | tasmai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān yat ca kṛṣṇam (asti) | tasmai vai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān yat ca kṛtsnam (asti) | tasmai vai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān yat ca satyam (asti) | tasmai vai namaḥ namaḥ | yaḥ vai rudraḥ saḥ bhagavān yat ca sarvam (asti) | tasmai vai namaḥ namaḥ |</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Om. Who indeed is Rudra — he is the Bhagavān; and who is Brahmā — to him indeed homage and homage again. Who indeed is Rudra — he is the Bhagavān; and who is Viṣṇu — to him indeed homage and homage again. Who indeed is Rudra — he is the Bhagavān; and who is Skanda — to him indeed homage and homage again. Who indeed is Rudra — he is the Bhagavān; and who is Indra — to him indeed homage and homage again. Who indeed is Rudra — he is the Bhagavān; and who is Agni — to him indeed homage and homage again. Who indeed is Rudra — he is the Bhagavān; and who is Vāyu — to him indeed homage and homage again. Who indeed is Rudra — he is the Bhagavān; and who is Sūrya — to him indeed homage and homage again. Who indeed is Rudra — he is the Bhagavān; and who is Soma — to him indeed homage and homage again. Who indeed is Rudra — he is the Bhagavān; and who are the eight grahas — to him indeed homage and homage again. Who indeed is Rudra — he is the Bhagavān; and who are the eight pratigrahas — to him indeed homage and homage again. Who indeed is Rudra — he is the Bhagavān; and what is Bhūḥ — to him indeed homage and homage again. Who indeed is Rudra — he is the Bhagavān; and what is Bhuvaḥ — to him indeed homage and homage again. Who indeed is Rudra — he is the Bhagavān; and what is Svaḥ — to him indeed homage and homage again. Who indeed is Rudra — he is the Bhagavān; and what is Mahaḥ — to him indeed homage and homage again. Who indeed is Rudra — he is the Bhagavān; and who is the Earth — to him indeed homage and homage again. Who indeed is Rudra — he is the Bhagavān; and what is the Mid-space — to him indeed homage and homage again. Who indeed is Rudra — he is the Bhagavān; and who is Heaven — to him indeed homage and homage again. Who indeed is Rudra — he is the Bhagavān; and who are the Waters — to him indeed homage and homage again. Who indeed is Rudra — he is the Bhagavān; and what is Splendour — to him indeed homage and homage again. Who indeed is Rudra — he is the Bhagavān; and who is Time — to him indeed homage and homage again. Who indeed is Rudra — he is the Bhagavān; and who is Yama — to him indeed homage and homage again. Who indeed is Rudra — he is the Bhagavān; and who is Death — to him indeed homage and homage again. Who indeed is Rudra — he is the Bhagavān; and what is Deathlessness — to him indeed homage and homage again. Who indeed is Rudra — he is the Bhagavān; and what is Space — to him indeed homage and homage again. Who indeed is Rudra — he is the Bhagavān; and what is the All — to him indeed homage and homage again. Who indeed is Rudra — he is the Bhagavān; and what is the Gross — to him indeed homage and homage again. Who indeed is Rudra — he is the Bhagavān; and what is the Subtle — to him indeed homage and homage again. Who indeed is Rudra — he is the Bhagavān; and what is the White — to him homage and homage again. Who indeed is Rudra — he is the Bhagavān; and what is the Black — to him indeed homage and homage again. Who indeed is Rudra — he is the Bhagavān; and what is the Whole — to him indeed homage and homage again. Who indeed is Rudra — he is the Bhagavān; and what is Truth — to him indeed homage and homage again. Who indeed is Rudra — he is the Bhagavān; and what is All — to him indeed homage and homage again.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ओं. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जो ब्रह्मा आहे — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जो विष्णू आहे — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जो स्कंद आहे — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जो इंद्र आहे — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जो अग्नी आहे — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जो वायू आहे — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जो सूर्य आहे — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जो सोम आहे — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जे आठ ग्रह आहेत — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जे आठ प्रतिग्रह आहेत — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जे भूः आहे — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जे भुवः आहे — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जे स्वः आहे — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जे महः आहे — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जी पृथ्वी आहे — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जे अंतरिक्ष आहे — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जी द्यौः आहे — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि ज्या आप (पाणी) आहेत — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जे तेज आहे — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जो काळ आहे — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जो यम आहे — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जो मृत्यू आहे — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जे अमृत आहे — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जे आकाश आहे — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जे विश्व आहे — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जे स्थूल आहे — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जे सूक्ष्म आहे — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जे शुक्ल आहे — त्याला नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जे कृष्ण आहे — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जे कृत्स्न आहे — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जे सत्य आहे — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार. जो खरोखर रुद्र आहे — तोच भगवान आहे; आणि जे सर्व आहे — त्याला खरोखर नमस्कार आणि पुन्हा नमस्कार.</p></div></div>
+</div>
+
+<h2>उपनिषद्ब्रह्मयोगिव्याख्या &middot; Upaniṣadbrahmayogin's Vyākhyā</h2>
+<div class="bhashya">
+  <div class="bhashya-label"><span class="bl-en lang-en">मूलम् · the commentary in Sanskrit</span><span class="bl-mr lang-mr">मूलम् · संस्कृत भाष्य</span></div>
+  <div class="deva"><p>देवकृतस्तुतिः ततो देवा रुद्रं नापश्यन् ते देवा रुद्रं ध्यायन्ति ततो देवा ऊर्ध्वबाहवः स्तुवन्ति — ॐ यो ह वै रुद्रः स भगवान् यश्च ब्रह्मा भूर्भुवः सुवः तस्मै वै नमो नमः शीर्षे चन्द्रो विश्वरूपोऽसि ॥ ६ ॥ यश्च विष्णुः ... ॥ ७ ॥ यश्च महेश्वरः ... ॥ ८ ॥ या चोमा ... ॥ ९ ॥ यश्च विनायकः ... ॥ १० ॥ यश्च स्कन्दः ... ॥ ११ ॥ यश्चेन्द्रः ... ॥ १२ ॥ यश्चाग्निः ... ॥ १३ ॥ या चमूः ... ॥ १४ ॥ यश्च भुवः ... ॥ १५ ॥ यश्च सुवः ... ॥ १६ ॥ यच्च महः ... ॥ १७ ॥ यश्च जनः ... ॥ १८ ॥ यच्च तपः ... ॥ १९ ॥ यच्च सत्यम् ... ॥ २० ॥ या च पृथिवी ... ॥ २१ ॥ याश्चापः ... ॥ २२ ॥ यच्च तेजः ... ॥ २३ ॥ यश्च वायुः ... ॥ २४ ॥ यच्चाकाशम् ... ॥ २५ ॥ यश्च सूर्यः ... ॥ २६ ॥ यश्च सोमः ... ॥ २७ ॥ यानि च नक्षत्राणि ... ॥ २८ ॥ ये चाष्टौ ग्रहाः ... ॥ २९ ॥ यश्च प्राणः ... ॥ ३० ॥ यश्च कालः ... ॥ ३१ ॥ यश्च यमः ... ॥ ३२ ॥ यश्च मृत्युः ... ॥ ३३ ॥ यच्चामृतम् ... ॥ ३४ ॥ यच्च भूतं भव्यं भविष्यत् ... ॥ ३५ ॥ यच्च विश्वम् ... ॥ ३६ ॥ यच्च कृत्स्नम् ... ॥ ३७ ॥ यच्च सर्वम् ... ॥ ३८ ॥ यच्च सत्यम् ... ॥ ३९ ॥ इत्थं रुद्रप्रकाशात्मना विश्वरूपं दर्शयन्तं देवा द्रष्टुमशक्ताः सन्तस्तं ध्यायन्ति चतुर्विधैर्मन्त्रैः स्तुवन्ति चेत्याह — स्वेनेति । देवा यैर्मन्त्रैः स्तुवन्ति तान् मन्त्रानुदाहरति — ओमित्यादिना । ओमादौ मध्ये भूर्भुवःसुवरन्ते शीर्षे चन्द्रो विश्वरूपोऽसि इति यथा प्रथममन्त्रोक्तादिमध्यान्तविन्यासः सर्वमन्त्रेषु समान इति वेदितव्यः । एतैर्मन्त्रैः स्तुतो रुद्रः प्रीतो भूत्वा देवानां स्वात्मानं दर्शयतीत्यर्थः ॥ ६–३९ ॥</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>The Praise Offered by the Gods</p><p>“Then the gods did not see Rudra. Those gods meditate on Rudra. Then the gods, with arms raised, praise [him]: — Om. Who indeed is Rudra, he is Bhagavān; and who is Brahmā — Bhūr, Bhuvaḥ, Suvaḥ — to him indeed salutation, salutation! On the head the moon; you are of universal form. ॥ 6 ॥ And who is Viṣṇu … ॥ 7 ॥ And who is Maheśvara … ॥ 8 ॥ And who is Umā … ॥ 9 ॥ And who is Vināyaka … ॥ 10 ॥ And who is Skanda … ॥ 11 ॥ And who is Indra … ॥ 12 ॥ And who is Agni … ॥ 13 ॥ And who is Camū … ॥ 14 ॥ And who is Bhuvaḥ … ॥ 15 ॥ And who is Suvaḥ … ॥ 16 ॥ And what is Mahaḥ … ॥ 17 ॥ And who is Janaḥ … ॥ 18 ॥ And what is Tapaḥ … ॥ 19 ॥ And what is Satya … ॥ 20 ॥ And who is Pṛthivī … ॥ 21 ॥ And who are the Waters … ॥ 22 ॥ And what is Tejas … ॥ 23 ॥ And who is Vāyu … ॥ 24 ॥ And what is Ākāśa … ॥ 25 ॥ And who is Sūrya … ॥ 26 ॥ And who is Soma … ॥ 27 ॥ And what are the Nakṣatras … ॥ 28 ॥ And who are the eight Grahas … ॥ 29 ॥ And who is Prāṇa … ॥ 30 ॥ And who is Kāla … ॥ 31 ॥ And who is Yama … ॥ 32 ॥ And who is Mṛtyu … ॥ 33 ॥ And what is Amṛta … ॥ 34 ॥ And what is the past, the present and the future … ॥ 35 ॥ And what is the Viśva … ॥ 36 ॥ And what is the Kṛtsna … ॥ 37 ॥ And what is Sarva … ॥ 38 ॥ And what is Satya … ॥ 39 ॥”</p><p>The gods, unable to see him who shows the universal form as the light of Rudra, meditate on him and praise him with the fourfold mantras — this he states — “svena” (“by his own”): the mantras with which the gods praise [him], those mantras he cites — beginning with “Om”. The arrangement in the first mantra — Om at the beginning, Bhūr, Bhuvaḥ, Suvaḥ in the middle, and at the end “on the head the moon; you are of universal form” — is to be known as the same in all the mantras. Praised with these mantras, Rudra, pleased, shows the gods his own Self — this is the sense. ॥ 6–39 ॥</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>देवांनी केलेली स्तुती</p><p>“नंतर देवांना रुद्र दिसला नाही. ते देव रुद्राचे ध्यान करतात. नंतर देव हात वर करून स्तुती करतात: — ॐ. जो खरोखर रुद्र आहे, तो भगवान आहे; आणि जो ब्रह्मा आहे — भूर्, भुवः, सुवः — त्याला खरोखर नमस्कार, नमस्कार! शिरावर चंद्र; तू विश्वरूप आहेस. ॥ ६ ॥ आणि जो विष्णु आहे … ॥ ७ ॥ आणि जो महेश्वर आहे … ॥ ८ ॥ आणि जी उमा आहे … ॥ ९ ॥ आणि जो विनायक आहे … ॥ १० ॥ आणि जो स्कन्द आहे … ॥ ११ ॥ आणि जो इन्द्र आहे … ॥ १२ ॥ आणि जो अग्नि आहे … ॥ १३ ॥ आणि जी चमू आहे … ॥ १४ ॥ आणि जो भुवः आहे … ॥ १५ ॥ आणि जो सुवः आहे … ॥ १६ ॥ आणि जे महः आहे … ॥ १७ ॥ आणि जो जनः आहे … ॥ १८ ॥ आणि जे तपः आहे … ॥ १९ ॥ आणि जे सत्य आहे … ॥ २० ॥ आणि जी पृथिवी आहे … ॥ २१ ॥ आणि ज्या आपः आहेत … ॥ २२ ॥ आणि जे तेज आहे … ॥ २३ ॥ आणि जो वायु आहे … ॥ २४ ॥ आणि जे आकाश आहे … ॥ २५ ॥ आणि जो सूर्य आहे … ॥ २६ ॥ आणि जो सोम आहे … ॥ २७ ॥ आणि जी नक्षत्रे आहेत … ॥ २८ ॥ आणि जे आठ ग्रह आहेत … ॥ २९ ॥ आणि जो प्राण आहे … ॥ ३० ॥ आणि जो काल आहे … ॥ ३१ ॥ आणि जो यम आहे … ॥ ३२ ॥ आणि जो मृत्यु आहे … ॥ ३३ ॥ आणि जे अमृत आहे … ॥ ३४ ॥ आणि जे भूत, वर्तमान व भविष्य आहे … ॥ ३५ ॥ आणि जे विश्व आहे … ॥ ३६ ॥ आणि जे कृत्स्न आहे … ॥ ३७ ॥ आणि जे सर्व आहे … ॥ ३८ ॥ आणि जे सत्य आहे … ॥ ३९ ॥”</p><p>रुद्राच्या ज्योतीच्या रूपाने विश्वरूप दाखवणाऱ्या त्याला पाहण्यास असमर्थ असलेले देव त्याचे ध्यान करतात व चतुर्विध मंत्रांनी त्याची स्तुती करतात — असे तो सांगतो — “स्वेन” (“स्वतःच्या”): देव ज्या मंत्रांनी स्तुती करतात, ते मंत्र तो उद्धृत करतो — “ॐ” पासून सुरू होणारे. पहिल्या मंत्रातील विन्यास — सुरुवातीला ॐ, मध्ये भूर्, भुवः, सुवः, आणि शेवटी “शिरावर चंद्र; तू विश्वरूप आहेस” — सर्व मंत्रांत तसाच जाणावा. या मंत्रांनी स्तुती केलेला रुद्र प्रसन्न होऊन देवांना स्वतःचा आत्मा दाखवतो — असा अर्थ आहे. ॥ ६–३९ ॥</p></div></div>
+</div>
+<h2>नारायणभट्टदीपिका &middot; Nārāyaṇabhaṭṭa's Dīpikā</h2>
+<div class="bhashya">
+  <div class="bhashya-label"><span class="bl-en lang-en">मूलम् · the Dīpikā in Sanskrit</span><span class="bl-mr lang-mr">मूलम् · संस्कृत दीपिका</span></div>
+  <div class="deva"><p>&#x27;रुद्रमपृच्छन्&#x27;(२पृ०) तात्पर्येण पारमार्थिकं रूपं पुनरपृच्छन् &#x27;अपश्यन्&#x27; यथाभूतं ज्ञातवन्तः, ततो ध्यातवन्तः, तत उच्चैः स्तुवन्ति स्म । ततो ब्रह्म-विष्णु-स्कन्देन्द्राग्नि-वायु-सूर्य्य-सोमाष्टग्रहाष्ट-प्रतिग्रह-भूर्भुवः-स्वः-पृथिव्यन्तरिक्ष-दिवप्-तेज-आकाश-काल-यम-मृत्युमृत-विश्व-स्थूल-सूक्ष्म-शुक्ल-कृष्ण-कृत्स्न-सत्य-सर्व्वरूपै-रेकत्रिंशत्पर्य्यायैः अस्तुवन्(१) अत्र यमपर्य्यायानन्तरमन्तक-पर्य्यायोऽपि पठनीयः, तेन त्र्यम्बक-मन्त्राक्षर-सङ्ख्यया द्वात्रिंशत् पर्य्याया भवन्ति । ब्रह्मरूपेणैकत्वं ;</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>“Rudram apṛcchan” (“they asked Rudra”) (p. 2) — in purport, they asked again after his absolute form. “Apaśyan” — they knew [him] as he truly is; then they meditated; then they praise aloud. Then with the thirty-one designations — Brahmā, Viṣṇu, Skanda, Indra, Agni, Vāyu, Sūrya, Soma, the eight Grahas and the eight Pratigrahas, Bhūr, Bhuvaḥ, Svaḥ, Pṛthivī, Antarikṣa, Div, Tejas, Ākāśa, Kāla, Yama, Mṛtyu, Amṛta, Viśva, Sthūla, Sūkṣma, Śukla, Kṛṣṇa, Kṛtsna, Satya, Sarva — they praised [him] (1). Here, after the Yama-designation, the Antaka-designation too is to be read; thereby the designations become thirty-two, by the number of syllables of the Tryambaka mantra. Oneness in the form of Brahmā;</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>“रुद्रमपृच्छन्” (“त्यांनी रुद्राला विचारले”) (पृ. 2) — तात्पर्याने, त्याच्या पारमार्थिक रूपाविषयी त्यांनी पुन्हा विचारले. “अपश्यन्” — त्यांनी [त्याला] तो जसा आहे तसा जाणले; नंतर त्यांनी ध्यान केले; नंतर ते मोठ्याने स्तुती करतात. नंतर एकतीस पर्यायांनी — ब्रह्मा, विष्णु, स्कन्द, इन्द्र, अग्नि, वायु, सूर्य, सोम, आठ ग्रह व आठ प्रतिग्रह, भूर्, भुवः, स्वः, पृथिवी, अन्तरिक्ष, दिव्, तेज, आकाश, काल, यम, मृत्यु, अमृत, विश्व, स्थूल, सूक्ष्म, शुक्ल, कृष्ण, कृत्स्न, सत्य, सर्व — त्यांनी स्तुती केली (1). येथे यम-पर्यायानंतर अन्तक-पर्यायही वाचावा; त्यामुळे त्र्यम्बक मंत्राच्या अक्षरांच्या संख्येने पर्याय बत्तीस होतात. ब्रह्मरूपाने एकत्व;</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ओं</span>
+    <span class="word-iast">oṃ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indecl., the sacred syllable</span><span class="bl-mr lang-mr">अव्यय, पवित्र अक्षर</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: oṃ</span><span class="bl-mr lang-mr">या खण्डात: oṃ</span></div>
+  <p class="word-meaning lang-en">Om — heads the first salutation; in the Vyākhyā&#x27;s recension every mantra of the series opens with oṃ</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ओं</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यः</span>
+    <span class="word-iast">yaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m. of yad, relative</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी yad चे, संबंधी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: yo</span><span class="bl-mr lang-mr">या खण्डात: yo</span></div>
+  <p class="word-meaning lang-en">who — &#x27;who indeed is Rudra&#x27;</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वै</span>
+    <span class="word-iast">vai</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indecl., emphatic particle</span><span class="bl-mr lang-mr">अव्यय, भारवाचक निपात</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: vai</span><span class="bl-mr lang-mr">या खण्डात: vai</span></div>
+  <p class="word-meaning lang-en">indeed, verily — absent, as received, from the śuklam salutation (2.28) alone</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नक्की, खरोखर</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रुद्रः</span>
+    <span class="word-iast">rudraḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m. of rudra</span><span class="bl-mr lang-mr">rudra चे प्रथमा एकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: rudraḥ</span><span class="bl-mr lang-mr">या खण्डात: rudraḥ</span></div>
+  <p class="word-meaning lang-en">Rudra</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रुद्र</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सः</span>
+    <span class="word-iast">saḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m. of tad</span><span class="bl-mr lang-mr">tad चे प्रथमा एकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: sa</span><span class="bl-mr lang-mr">या खण्डात: sa</span></div>
+  <p class="word-meaning lang-en">he</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भगवान्</span>
+    <span class="word-iast">bhagavān</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m. of bhagavat</span><span class="bl-mr lang-mr">bhagavat चे प्रथमा एकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: bhagavānyaśca</span><span class="bl-mr lang-mr">या खण्डात: bhagavānyaśca</span></div>
+  <p class="word-meaning lang-en">the Bhagavān, the Lord — possessed of lordship and the rest</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भगवान, प्रभू</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indecl., conjunction</span><span class="bl-mr lang-mr">अव्यय, उभयान्वयी अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: bhagavānyaśca</span><span class="bl-mr lang-mr">या खण्डात: bhagavānyaśca</span></div>
+  <p class="word-meaning lang-en">and — &#x27;and who is X&#x27;: each name is predicated of Rudra in turn</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्मा</span>
+    <span class="word-iast">brahmā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m. of brahman (the god)</span><span class="bl-mr lang-mr">brahman ('देव') चे प्रथमा एकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: brahmā</span><span class="bl-mr lang-mr">या खण्डात: brahmā</span></div>
+  <p class="word-meaning lang-en">Brahmā, the creator god — first of the series</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मा — सृष्टिकर्ता देव</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तस्मै</span>
+    <span class="word-iast">tasmai</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">dat. sg. m. of tad</span><span class="bl-mr lang-mr">tad चे चतुर्थी एकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: tasmai</span><span class="bl-mr lang-mr">या खण्डात: tasmai</span></div>
+  <p class="word-meaning lang-en">to him</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नमः</span>
+    <span class="word-iast">namaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. of namas, used as salutation</span><span class="bl-mr lang-mr">प्रथमा एकवचन नपुंसकलिंगी namas चे, वापरलेले म्हणून अभिवादन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: namonamaḥ</span><span class="bl-mr lang-mr">या खण्डात: namonamaḥ</span></div>
+  <p class="word-meaning lang-en">homage, salutation — doubled: homage and homage again</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नमस्कार</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विष्णुः</span>
+    <span class="word-iast">viṣṇuḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m.</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: viṣṇustasmai</span><span class="bl-mr lang-mr">या खण्डात: viṣṇustasmai</span></div>
+  <p class="word-meaning lang-en">Viṣṇu, the preserver god</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विष्णू</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्कन्दः</span>
+    <span class="word-iast">skandaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m.</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: skandastasmai</span><span class="bl-mr lang-mr">या खण्डात: skandastasmai</span></div>
+  <p class="word-meaning lang-en">Skanda, Kārttikeya</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्कंद, कार्तिकेय</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इन्द्रः</span>
+    <span class="word-iast">indraḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m.</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: indrastasmai</span><span class="bl-mr lang-mr">या खण्डात: indrastasmai</span></div>
+  <p class="word-meaning lang-en">Indra, king of the gods</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्र</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अग्निः</span>
+    <span class="word-iast">agniḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m.</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: agnistasmai</span><span class="bl-mr lang-mr">या खण्डात: agnistasmai</span></div>
+  <p class="word-meaning lang-en">Agni, fire and the fire-god</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अग्नी</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वायुः</span>
+    <span class="word-iast">vāyuḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m.</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: vāyustasmai</span><span class="bl-mr lang-mr">या खण्डात: vāyustasmai</span></div>
+  <p class="word-meaning lang-en">Vāyu, wind and the wind-god</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वायू</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सूर्यः</span>
+    <span class="word-iast">sūryaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m.</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: sūryastasmai</span><span class="bl-mr lang-mr">या खण्डात: sūryastasmai</span></div>
+  <p class="word-meaning lang-en">Sūrya, the sun</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सूर्य</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सोमः</span>
+    <span class="word-iast">somaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m.</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: somastasmai</span><span class="bl-mr lang-mr">या खण्डात: somastasmai</span></div>
+  <p class="word-meaning lang-en">Soma, the moon</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सोम, चंद्र</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ये</span>
+    <span class="word-iast">ye</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. pl. m. of yad, relative</span><span class="bl-mr lang-mr">प्रथमा अनेकवचन पुल्लिंगी yad चे, संबंधी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: ye</span><span class="bl-mr lang-mr">या खण्डात: ye</span></div>
+  <p class="word-meaning lang-en">who (plural) — for the two plural salutations</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जे (अनेकवचन)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अष्टौ</span>
+    <span class="word-iast">aṣṭau</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. pl. of aṣṭan, numeral</span><span class="bl-mr lang-mr">प्रथमा अनेकवचन aṣṭan चे, संख्यावाचक</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: cāṣṭau</span><span class="bl-mr lang-mr">या खण्डात: cāṣṭau</span></div>
+  <p class="word-meaning lang-en">eight</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आठ</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ग्रहाः</span>
+    <span class="word-iast">grahāḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. pl. m. of graha</span><span class="bl-mr lang-mr">graha चे प्रथमा अनेकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: grahāstasmai</span><span class="bl-mr lang-mr">या खण्डात: grahāstasmai</span></div>
+  <p class="word-meaning lang-en">the planets, the &#x27;seizers&#x27;</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ग्रह</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रतिग्रहाः</span>
+    <span class="word-iast">pratigrahāḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. pl. m. of pratigraha</span><span class="bl-mr lang-mr">pratigraha चे प्रथमा अनेकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: pratigrahāstasmai</span><span class="bl-mr lang-mr">या खण्डात: pratigrahāstasmai</span></div>
+  <p class="word-meaning lang-en">the counter-planets, the eight pratigrahas of the jyotiṣa reckoning</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रतिग्रह</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यत्</span>
+    <span class="word-iast">yat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. of yad, relative</span><span class="bl-mr lang-mr">प्रथमा एकवचन नपुंसकलिंगी yad चे, संबंधी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: yacca</span><span class="bl-mr lang-mr">या खण्डात: yacca</span></div>
+  <p class="word-meaning lang-en">which, what (neuter) — used through the neuter and vyāhṛti salutations</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जे (नपुंसक)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भूः</span>
+    <span class="word-iast">bhūḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. f. of bhū</span><span class="bl-mr lang-mr">bhū चे प्रथमा एकवचन स्त्रीलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: bhūstasmai</span><span class="bl-mr lang-mr">या खण्डात: bhūstasmai</span></div>
+  <p class="word-meaning lang-en">Bhūḥ — the earth-world, first of the vyāhṛtis</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भूः — पृथ्वीलोक, पहिली व्याहृती</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भुवः</span>
+    <span class="word-iast">bhuvaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. of bhuvas</span><span class="bl-mr lang-mr">bhuvas चे प्रथमा एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: bhuvastasmai</span><span class="bl-mr lang-mr">या खण्डात: bhuvastasmai</span></div>
+  <p class="word-meaning lang-en">Bhuvaḥ — the mid-world, second vyāhṛti</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भुवः — अंतरिक्षलोक, दुसरी व्याहृती</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वः</span>
+    <span class="word-iast">svaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. of svar</span><span class="bl-mr lang-mr">svar चे प्रथमा एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: svastasmai</span><span class="bl-mr lang-mr">या खण्डात: svastasmai</span></div>
+  <p class="word-meaning lang-en">Svaḥ — the heaven-world, third vyāhṛti</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वः — स्वर्गलोक, तिसरी व्याहृती</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">महः</span>
+    <span class="word-iast">mahaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. of mahas</span><span class="bl-mr lang-mr">mahas चे प्रथमा एकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: mahastasmai</span><span class="bl-mr lang-mr">या खण्डात: mahastasmai</span></div>
+  <p class="word-meaning lang-en">Mahaḥ — the fourth vyāhṛti, the world of greatness</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महः — चौथी व्याहृती</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">या</span>
+    <span class="word-iast">yā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. f. of yad, relative</span><span class="bl-mr lang-mr">प्रथमा एकवचन स्त्रीलिंगी yad चे, संबंधी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: yā</span><span class="bl-mr lang-mr">या खण्डात: yā</span></div>
+  <p class="word-meaning lang-en">who/which (feminine)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जी (स्त्रीलिंग)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पृथिवी</span>
+    <span class="word-iast">pṛthivī</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. f.</span><span class="bl-mr lang-mr">प्रथमा एकवचन स्त्रीलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: pṛthivī</span><span class="bl-mr lang-mr">या खण्डात: pṛthivī</span></div>
+  <p class="word-meaning lang-en">the earth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पृथ्वी</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्तरिक्षम्</span>
+    <span class="word-iast">antarikṣam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. of antarikṣa</span><span class="bl-mr lang-mr">antarikṣa चे प्रथमा एकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: āntarikṣaṃ</span><span class="bl-mr lang-mr">या खण्डात: āntarikṣaṃ</span></div>
+  <p class="word-meaning lang-en">the mid-space, the atmosphere between earth and heaven</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंतरिक्ष</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">द्यौः</span>
+    <span class="word-iast">dyauḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. f. of div</span><span class="bl-mr lang-mr">div चे प्रथमा एकवचन स्त्रीलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: dyaustasmai</span><span class="bl-mr lang-mr">या खण्डात: dyaustasmai</span></div>
+  <p class="word-meaning lang-en">heaven, the sky</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>द्यौः — आकाश, स्वर्ग</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">याः</span>
+    <span class="word-iast">yāḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. pl. f. of yad, relative</span><span class="bl-mr lang-mr">प्रथमा अनेकवचन स्त्रीलिंगी yad चे, संबंधी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: yāścāpastasmai</span><span class="bl-mr lang-mr">या खण्डात: yāścāpastasmai</span></div>
+  <p class="word-meaning lang-en">who (feminine plural) — for the waters</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्या (स्त्रीलिंग अनेकवचन)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आपः</span>
+    <span class="word-iast">āpaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. pl. f. of ap</span><span class="bl-mr lang-mr">ap चे प्रथमा अनेकवचन स्त्रीलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: āpastasmai</span><span class="bl-mr lang-mr">या खण्डात: āpastasmai</span></div>
+  <p class="word-meaning lang-en">the waters</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आप — पाणी</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तेजः</span>
+    <span class="word-iast">tejaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. of tejas</span><span class="bl-mr lang-mr">tejas चे प्रथमा एकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: tejastasmai</span><span class="bl-mr lang-mr">या खण्डात: tejastasmai</span></div>
+  <p class="word-meaning lang-en">splendour, fiery light</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तेज</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कालः</span>
+    <span class="word-iast">kālaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m. of kāla</span><span class="bl-mr lang-mr">kāla चे प्रथमा एकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: kālastasmai</span><span class="bl-mr lang-mr">या खण्डात: kālastasmai</span></div>
+  <p class="word-meaning lang-en">Time</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काळ</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यमः</span>
+    <span class="word-iast">yamaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m.</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: yamastasmai</span><span class="bl-mr lang-mr">या खण्डात: yamastasmai</span></div>
+  <p class="word-meaning lang-en">Yama, god of death and law</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यम</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मृत्युः</span>
+    <span class="word-iast">mṛtyuḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m. of mṛtyu</span><span class="bl-mr lang-mr">mṛtyu चे प्रथमा एकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: mṛtyustasmai</span><span class="bl-mr lang-mr">या खण्डात: mṛtyustasmai</span></div>
+  <p class="word-meaning lang-en">Death</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मृत्यू</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अमृतम्</span>
+    <span class="word-iast">amṛtam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. of amṛta</span><span class="bl-mr lang-mr">amṛta चे प्रथमा एकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: amṛtaṃ</span><span class="bl-mr lang-mr">या खण्डात: amṛtaṃ</span></div>
+  <p class="word-meaning lang-en">deathlessness, the immortal; the nectar of immortality</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अमृत — अमरत्व</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आकाशम्</span>
+    <span class="word-iast">ākāśam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. of ākāśa</span><span class="bl-mr lang-mr">ākāśa चे प्रथमा एकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: ākāśaṃ</span><span class="bl-mr lang-mr">या खण्डात: ākāśaṃ</span></div>
+  <p class="word-meaning lang-en">space, ether</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आकाश</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विश्वम्</span>
+    <span class="word-iast">viśvam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. of viśva</span><span class="bl-mr lang-mr">viśva चे प्रथमा एकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: viśvaṃ</span><span class="bl-mr lang-mr">या खण्डात: viśvaṃ</span></div>
+  <p class="word-meaning lang-en">the all, the universe</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विश्व — सर्व विश्व</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्थूलम्</span>
+    <span class="word-iast">sthūlam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. of sthūla</span><span class="bl-mr lang-mr">sthūla चे प्रथमा एकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: sthūlaṃ</span><span class="bl-mr lang-mr">या खण्डात: sthūlaṃ</span></div>
+  <p class="word-meaning lang-en">the gross</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थूल</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सूक्ष्मम्</span>
+    <span class="word-iast">sūkṣmam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. of sūkṣma</span><span class="bl-mr lang-mr">sūkṣma चे प्रथमा एकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: sūkṣmaṃ</span><span class="bl-mr lang-mr">या खण्डात: sūkṣmaṃ</span></div>
+  <p class="word-meaning lang-en">the subtle</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सूक्ष्म</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शुक्लम्</span>
+    <span class="word-iast">śuklam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. of śukla</span><span class="bl-mr lang-mr">śukla चे प्रथमा एकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: śuklaṃ</span><span class="bl-mr lang-mr">या खण्डात: śuklaṃ</span></div>
+  <p class="word-meaning lang-en">the white, the bright — this salutation alone lacks the vai of the series, as received</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शुक्ल — पांढरे; या एकाच नमस्कारात &#x27;वै&#x27; नाही, जसे प्राप्त झाले</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कृष्णम्</span>
+    <span class="word-iast">kṛṣṇam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. of kṛṣṇa</span><span class="bl-mr lang-mr">kṛṣṇa चे प्रथमा एकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: kṛṣṇaṃ</span><span class="bl-mr lang-mr">या खण्डात: kṛṣṇaṃ</span></div>
+  <p class="word-meaning lang-en">the black, the dark</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कृष्ण — काळे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कृत्स्नम्</span>
+    <span class="word-iast">kṛtsnam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. of kṛtsna</span><span class="bl-mr lang-mr">kṛtsna चे प्रथमा एकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: kṛtsnaṃ</span><span class="bl-mr lang-mr">या खण्डात: kṛtsnaṃ</span></div>
+  <p class="word-meaning lang-en">the whole, the entire</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कृत्स्न — संपूर्ण</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सत्यम्</span>
+    <span class="word-iast">satyam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. of satya</span><span class="bl-mr lang-mr">satya चे प्रथमा एकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: satyaṃ</span><span class="bl-mr lang-mr">या खण्डात: satyaṃ</span></div>
+  <p class="word-meaning lang-en">truth, the real</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्य</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वम्</span>
+    <span class="word-iast">sarvam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. of sarva</span><span class="bl-mr lang-mr">sarva चे प्रथमा एकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: sarvaṃ</span><span class="bl-mr lang-mr">या खण्डात: sarvaṃ</span></div>
+  <p class="word-meaning lang-en">all, everything — the series&#x27; last word: nothing is left outside</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व — सर्वकाही</p>
+
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The gods asked “Who are you?” and received an answer too large to see: the Vyākhyā says they could not behold him as he showed himself in the form of the universe, so they meditated, and then praised him with uplifted arms. The praise is not flattery but recognition, name by name. It begins with the great gods — Brahmā, Viṣṇu, Skanda, Indra, Agni, Vāyu, Sūrya, Soma — descends through the planets and their counter-planets, the worlds named by the vyāhṛtis, earth, mid-space, heaven and the waters, and then leaves persons behind altogether: splendour, time, Yama, death — and, immediately after death, deathlessness; space, the all, the gross and the subtle, white and black, the whole, truth, and finally “all”, after which nothing remains to name. The Dīpikā counts the forms: thirty-one as the text stands, with Antaka to be read after Yama — thirty-two in all, the very number of syllables in the Tryambaka mantra, so that the stuti is itself a mantra-body. Each clause has the same grammar: Rudra is the Lord, and whoever the name names is he. Worship here is the progressive surrender of every category to the one it was borrowed from.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>देवांनी “तुम्ही कोण आहात?” असे विचारले आणि पाहण्यास अशक्य एवढे मोठे उत्तर मिळाले: व्याख्या म्हणते, विश्वरूपाने स्वतःला दाखवणाऱ्या त्याला ते पाहू शकले नाहीत, म्हणून त्यांनी ध्यान केले आणि मग हात वर करून स्तुती केली. ही स्तुती खुशामत नसून नावानावाने केलेली ओळख आहे. ती मोठ्या देवांपासून — ब्रह्मा, विष्णू, स्कंद, इंद्र, अग्नी, वायू, सूर्य, सोम — सुरू होते, ग्रह आणि प्रतिग्रह, व्याहृतींनी नाव दिलेले लोक, पृथ्वी, अंतरिक्ष, द्यौ आणि आप यांच्यामधून उतरते, आणि मग व्यक्तींनाच मागे टाकते: तेज, काळ, यम, मृत्यू — आणि मृत्यूनंतर लगेच अमृत; आकाश, विश्व, स्थूल आणि सूक्ष्म, शुक्ल आणि कृष्ण, कृत्स्न, सत्य, आणि शेवटी “सर्व”, ज्यानंतर नाव देण्यास काहीच उरत नाही. दीपिका रूपे मोजते: मजकुराप्रमाणे एकतीस, आणि यमानंतर अंतक वाचायचा — एकूण बत्तीस, त्र्यंबक मंत्राच्या अक्षरांचीच संख्या, त्यामुळे ही स्तुती स्वतः एक मंत्रशरीर आहे. प्रत्येक वाक्याचे व्याकरण एकच आहे: रुद्र हाच भगवान आहे, आणि नाव जे नाव घेते तो तोच आहे. येथील उपासना म्हणजे प्रत्येक वर्गाचे, ज्या एकाकडून तो उसना घेतला होता, त्याकडे होणारे क्रमिक समर्पण.</p></div>
+
+
+<div class="recnote"><b><span class="bl-en lang-en">Textual note.</span><span class="bl-mr lang-mr">पाठविषयक टीप.</span></b> The 32 salutations are the devas&#x27; praise: khaṇḍa 1 closes tato devā ūrdhvabāhavo rudraṃ stuvanti, “then the devas, with uplifted arms, praise Rudra”, and the Adyar topic heading agrees (devakṛta-rudrastutiḥ). They are prose salutation formulas, not verse: each is a single clause whose length varies with the name in the slot, with no pāda structure and nothing that scans; B&#x27;s TEI likewise marks each unit as a prose paragraph, reserving verse markup for passages of khaṇḍas 3, 5 and 6. A and B agree on the 32 salutations and their order. C transmits a divergent recension of the stuti — about 39 entries in a different order, adding maheśvara, vināyaka, candra, jana, tapaḥ, nakṣatrāṇi, prāṇa and bhūta-bhavya-bhaviṣyat among others — recorded here, not imported; the text follows A with B. — In the Vyākhyā, segment 6 (the first salutation, in an expanded form) is printed in full and segments 7–39 are printed as pratīkas with suspension dots, glossed once wholesale — the gloss, closed ॥ ६–३९ ॥, states that segment 6&#x27;s expansion is the template; the element is stored exactly as the edition prints it. The Dīpikā expounds the series collectively in a single short paragraph — the 31 named paryāyas, with the remark that an antaka-paryāya after yama makes 32 — not lemma by lemma. — Points: at #7 B writes bhagavan with short a for A&#x27;s bhagavān (its e-text&#x27;s or the print&#x27;s slip); at #26 A writes yāc ca, against its own yac ca in every other neuter salutation and B&#x27;s yac ca — kept as received and noted; at #28 A closes tasmai namo namaḥ without vai, where B reads tasmai vai namo namaḥ — A stands, noted. — The 1872 editor&#x27;s footnotes on this khaṇḍa&#x27;s Dīpikā pages (pp. 44) record manuscript variants (sigla क ख ग as printed): p. 44 — (1) क, सुवन् । ख, सुवं ।</div>
+
+<div class="pagenav"><a href="../khanda-01/khanda-1.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Khaṇḍa 1</span><span class="bl-mr lang-mr">खण्ड 1</span></div></a><a class="next" href="../khanda-03/khanda-3.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Khaṇḍa 3</span><span class="bl-mr lang-mr">खण्ड 3</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Atharvaśīrṣa Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">अथर्वशीर्ष उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'atharvasirsa-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

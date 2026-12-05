@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khaṇḍa 7 — The Phalaśruti: The Fruit of Studying This Atharvaśiras — Atharvaśīrṣa Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Atharvaśīrṣa Upaniṣad Study</span><span class="bl-mr lang-mr">अथर्वशीर्ष उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Atharvaśīrṣa</span><span class="bl-mr lang-mr">अथर्वशीर्ष</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Khaṇḍa 7 — The Phalaśruti: The Fruit of Studying This Atharvaśiras</span><span class="bl-mr lang-mr">खंड 7 — फलश्रुती: या अथर्वशिरसाच्या अध्ययनाचे फळ</span></span>
+</div>
+<h1><span class="bl-en lang-en">Khaṇḍa 7 — The Phalaśruti: The Fruit of Studying This Atharvaśiras</span><span class="bl-mr lang-mr">खंड 7 — फलश्रुती: या अथर्वशिरसाच्या अध्ययनाचे फळ</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">सप्तमः खण्डः — अध्ययनफलश्रुतिः</div>
+<p class="meta"><span class="bl-en lang-en">The fruit-declaration, spoken by Bhagavān Atharvaśiras himself: the student of this text becomes learned and initiated, is purified by fire, wind, sun, moon and truth, is reckoned to have recited the Gāyatrī sixty thousand times and the Rudras a hundred thousand, purifies his line to the seventh generation — and the triple recitation ends in the triple word, Om, Truth · 6 sentences · Bhagavān Atharvaśiras speaks · 1 khaṇḍa</span><span class="bl-mr lang-mr">फलघोषणा, स्वतः भगवान अथर्वशिरस् यांनी सांगितलेली: या ग्रंथाचा अभ्यासक विद्वान आणि दीक्षित होतो, अग्नी, वायू, सूर्य, चंद्र आणि सत्य यांनी पवित्र होतो, त्याने साठ हजार वेळा गायत्री आणि एक लाख वेळा रुद्र जपल्यासारखे गणले जाते, तो सातव्या पिढीपर्यंत कुळ पवित्र करतो — आणि त्रिवार पठण तीन वेळच्या ओम् सत्य या शब्दांनी संपते · 6 वाक्ये · भगवान अथर्वशिरस् सांगतात · 1 खंड</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The last khaṇḍa is the fruit-declaration, and it carries its own attribution: midway through, the text names its speaker — &#x27;&quot;Up to the seventh generation of men he purifies&quot; — so says Bhagavān Atharvaśiras&#x27; (ity āha bhagavān atharvaśiraḥ) — the seer of the text&#x27;s name, the only speaker named inside a khaṇḍa since Rudra himself. The promises are the tradition&#x27;s standard measure of a great text. The brāhmaṇa who studies this Atharvaśiras — if unlearned in the Veda, becomes learned; if uninitiated, becomes initiated. He is purified by fire, purified by wind, purified by the sun, purified by the moon, purified by truth — the series as this library prints it restoring two clauses, &#x27;purified by the moon&#x27; and &#x27;purified by truth&#x27;, that the primary witness drops and both printed recensions carry, the build&#x27;s one importation of extent, declared on the page. He becomes known by all the gods, meditated on by all the Vedas, one who has bathed in all the sacred fords; by him offering has been made with all the sacrifices; sixty thousand recitations of the Gāyatrī stand recited, a hundred thousand of the Rudras among the Itihāsas and Purāṇas, ten thousand of the Praṇavas. He purifies the row of those within his sight, and his line to the seventh generation. Then the ladder of recitation, the text&#x27;s own summary of itself: having recited it once, he becomes pure, purified, fit for sacred action; a second time, he gains the lordship of the hosts; a third time, he enters in just so — and the Upaniṣad seals itself with the triple word: &#x27;Om — Truth. Om — Truth. Om — Truth.&#x27; The Dīpikā is careful about the means: study means study up to understanding the sense, for mere recitation is blamed by śruti; and the power of the thing itself is not to be argued with.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शेवटचा खंड म्हणजे फल-घोषणा, आणि ती तिचा स्वतःचा आरोप वाहते: मध्येच ग्रंथ त्याचा वक्ता नावाने सांगतो — &#x27;&quot;सातव्या पिढीपर्यंत तो पुरुषांना शुद्ध करतो&quot; — असे भगवान अथर्वशिराः म्हणतो&#x27; (ity āha bhagavān atharvaśiraḥ) — ग्रंथाच्या नावाचा द्रष्टा, स्वतः रुद्रानंतर खंडात नावाने आलेला एकमेव वक्ता. आश्वासने म्हणजे महान ग्रंथाचे परंपरेचे प्रमाण माप. जो ब्राह्मण या अथर्वशिरसाचा अभ्यास करतो — वेदात अविद्वान असेल तर विद्वान बनतो; अदीक्षित असेल तर दीक्षित बनतो. तो अग्नीने पवित्र होतो, वायूने पवित्र होतो, सूर्याने पवित्र होतो, चंद्राने पवित्र होतो, सत्याने पवित्र होतो — ही मालिका हे ग्रंथागार छापते तशी दोन वाक्यांश परत आणते, &#x27;चंद्राने पवित्र होतो&#x27; व &#x27;सत्याने पवित्र होतो&#x27;, जे प्रधान साक्षीदार टाकतो व दोन्ही छापील परंपरा वाहतात, बांधणीचे एकमेव व्याप्ती-आयात, पानावर सांगितलेले. तो सर्व देवांना ज्ञात होतो, सर्व वेदांनी ध्यात होतो, सर्व तीर्थांत स्नान केलेला होतो; त्याने सर्व यज्ञांनी आहुती दिलेली असते; गायत्रीचे साठ हजार जप झालेले उभे राहतात, इतिहास-पुराणांतील रुद्रांचे एक लक्ष, प्रणवांचे दहा हजार. तो आपल्या दृष्टीतील रांग शुद्ध करतो, आणि आपली परंपरा सातव्या पिढीपर्यंत. मग जपाची चढण, ग्रंथाचा स्वतःबद्दलचा स्वतःचा सारांश: एकदा जप केल्यावर तो शुद्ध, पवित्र, सत्कर्मास पात्र होतो; दुसऱ्यांदा, तो गणांचे आधिपत्य मिळवतो; तिसऱ्यांदा, तो तसाच आत प्रवेश करतो — आणि उपनिषद स्वतःला त्रिवार शब्दाने शिक्का मारते: &#x27;ओं — सत्य. ओं — सत्य. ओं — सत्य.&#x27; दीपिका साधनाबद्दल काळजी घेते: अभ्यास म्हणजे अर्थ समजेपर्यंतचा अभ्यास, कारण केवळ जपाला श्रुती निंदते; आणि वस्तूच्या स्वतःच्या शक्तीबद्दल वाद घालायचा नाही.</p></div>
+<ul class="themes lang-en"><li>The study&#x27;s transformation: the unlearned becomes learned in the Veda, the uninitiated initiated (7.1)</li><li>The purification series: by fire, by wind, by the sun, by the moon, by truth — two clauses restored from both printed recensions against the primary witness&#x27;s omission (7.1)</li><li>Known by all the gods, meditated on by all the Vedas, bathed in all the sacred fords; all sacrifices offered; the Gāyatrī&#x27;s sixty thousand, the Rudras&#x27; hundred thousand, the Praṇavas&#x27; ten thousand recitations reckoned as done (7.1–2)</li><li>He purifies the row within his sight, and his line to the seventh generation — &#x27;so says Bhagavān Atharvaśiras&#x27;, the khaṇḍa&#x27;s own named speaker (7.3–4)</li><li>The ladder: once — purity and fitness for sacred action; twice — the lordship of the hosts; thrice — entry, &#x27;just so&#x27; (7.5)</li><li>The seal: &#x27;Om — Truth&#x27;, three times (7.6)</li></ul><ul class="themes lang-mr"><li>अभ्यासाचे रूपांतर: अविद्वान वेदात विद्वान बनतो, अदीक्षित दीक्षित (7.1)</li><li>शुद्धी-मालिका: अग्नीने, वायूने, सूर्याने, चंद्राने, सत्याने — प्रधान साक्षीदाराच्या गहाळाविरुद्ध दोन्ही छापील परंपरांकडून परत आणलेले दोन वाक्यांश (7.1)</li><li>सर्व देवांना ज्ञात, सर्व वेदांनी ध्यात, सर्व तीर्थांत स्नात; सर्व यज्ञ दिलेले; गायत्रीचे साठ हजार, रुद्रांचे एक लक्ष, प्रणवांचे दहा हजार जप झालेले गणलेले (7.1–2)</li><li>तो आपल्या दृष्टीतील रांग शुद्ध करतो, आणि आपली परंपरा सातव्या पिढीपर्यंत — &#x27;असे भगवान अथर्वशिराः म्हणतो&#x27;, खंडाचा स्वतःचा नावाने आलेला वक्ता (7.3–4)</li><li>चढण: एकदा — शुद्धी व सत्कर्मास पात्रता; दोनदा — गणांचे आधिपत्य; तीनदा — प्रवेश, &#x27;तसाच&#x27; (7.5)</li><li>शिक्का: &#x27;ओं — सत्य&#x27;, तीन वेळा (7.6)</li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Form in this khaṇḍa</span><span class="bl-mr lang-mr">या खंडातील गद्य</span></h2><ul><li><a href="khanda-7.html"><span class="deva">गद्य</span> &middot; Prose (gadya) &middot; 1 khaṇḍa &middot; 6 sentences</a></li></ul><p class="meta"><a href="../chandas.html"><span class="bl-en lang-en">All forms in the Atharvaśīrṣa Upaniṣad →</span><span class="bl-mr lang-mr">अथर्वशीर्ष उपनिषदातील सर्व रूपे →</span></a></p></div>
+<h2><span class="bl-en lang-en">Khaṇḍas</span><span class="bl-mr lang-mr">खण्ड</span></h2>
+
+<a class="verse-link" href="khanda-7.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 7</span><span class="bl-mr lang-mr">खण्ड 7</span></span>
+  <span><span class="deva verse-first">य इदमथर्वशिरो ब्राह्मणोऽधीते अश्रोत्रियः श्रोत्रियो भवति अनुपनीत उपनीतो भवति सोऽग्निपूतो भवति स वायुपूतो भवति स सूर्यपूतो भवति स सोमपूतो भवति स सत्यपूतो भवति स सर्वेर्देवैर्ज्ञातो भवति स सर्वैर्वेदैरनुध्यातो भवति स सर्वेषु तीर्थेषु स्नातो भवति तेन सर्वैः क्रतुभिरिष्टं भवति गायत्र्याः षष्टिसहस्राणि जप्तानि भवन्ति इतिहासपुराणानां रुद्राणां शतसहस्राणि जप्तानि भवन्ति । प्रणवानामयुतं जप्तं भवति । स चक्षुषः पङ्क्तिं पुनाति । आ सप्तमात्पुरुषयुगान्पुनातीत्याह भगवानथर्वशिरः सकृज्जप्त्वैव शुचिः स पूतः कर्मण्यो भवति । द्वितीयं जप्त्वा गणाधिपत्यमवाप्नोति । तृतीयं जप्त्वैवमेवानुप्रविशत्यों सत्यमों सत्यमों सत्यम् ॥</span><br><span class="meta">6 sentences</span></span>
+</a>
+<div class="pagenav"><a href="../khanda-06/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous khaṇḍa</span><span class="bl-mr lang-mr">← मागील खण्ड</span></div><div><span class="bl-en lang-en">Khaṇḍa 6 — The Indwelling Rudra, the Head-Born Text, and the Cosmogony</span><span class="bl-mr lang-mr">खंड 6 — अंतर्यामी रुद्र, शिरोग्रंथ आणि सृष्टिक्रम</span></div></a><a class="next" href="../index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Atharvaśīrṣa library</span><span class="bl-mr lang-mr">अथर्वशीर्ष उपनिषद ग्रंथालय</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Atharvaśīrṣa Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">अथर्वशीर्ष उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'atharvasirsa-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

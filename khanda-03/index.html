@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khaṇḍa 3 — The Universal Form, the Heart, and the Chain of Names — Atharvaśīrṣa Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Atharvaśīrṣa Upaniṣad Study</span><span class="bl-mr lang-mr">अथर्वशीर्ष उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Atharvaśīrṣa</span><span class="bl-mr lang-mr">अथर्वशीर्ष</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Khaṇḍa 3 — The Universal Form, the Heart, and the Chain of Names</span><span class="bl-mr lang-mr">खंड 3 — विश्वरूप, हृदय आणि नामांची साखळी</span></span>
+</div>
+<h1><span class="bl-en lang-en">Khaṇḍa 3 — The Universal Form, the Heart, and the Chain of Names</span><span class="bl-mr lang-mr">खंड 3 — विश्वरूप, हृदय आणि नामांची साखळी</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">तृतीयः खण्डः — विश्वरूपं हृदयस्थानं नामपरम्परा च</div>
+<p class="meta"><span class="bl-en lang-en">The devas' hymn continues, passing into exposition: the three worlds are Rudra's beginning, middle and head; the Ṛgvedic Soma verse is sung; the subtle Person swallows the graspable by the ungraspable; and in the heart, beyond the three mātrās, the chain of names climbs from Oṅkāra to Maheśvara · 8 sentences · The devas' hymn continues · 1 khaṇḍa</span><span class="bl-mr lang-mr">देवांचे स्तोत्र पुढे चालत विवरणात शिरते: तीन लोक रुद्राचे आदी, मध्य आणि मस्तक; ऋग्वेदातील सोममंत्र गायला जातो; सूक्ष्म पुरुष अग्राह्याने ग्राह्याला गिळतो; आणि हृदयात, तीन मात्रांपलीकडे, नामांची साखळी ओंकारापासून महेश्वरापर्यंत चढते · 8 वाक्ये · देवांचे स्तोत्र पुढे · 1 खंड</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The hymn continues in the second person, and maps the answer of khaṇḍa 1 onto a body: &#x27;Bhūḥ is your beginning, Bhuvaḥ your middle, Svaḥ your head. You are of universal form. You are brahman, the One; you are twofold and threefold; you are increase; you are peace; you are fullness&#x27; — increase, vṛddhis tvaṃ, being this library&#x27;s clearest correction of its primary text, read on the sentence&#x27;s own continuation (&#x27;you are peace, you are fullness&#x27;) and both printed commentaries. The pairs of opposites follow — the offered and the unoffered, the given and the ungiven, the all and the not-all, the universe and the non-universe, the done and the undone, the higher and the lower, and the final goal — all predicated of the one addressed. Into the hymn the text sets the Ṛgvedic Soma verse (RV 8.48.3): &#x27;We have drunk the Soma; we have become immortal; we have gone to the light; we have found the gods&#x27; — āganma, &#x27;we have gone&#x27;, as the itx and the Adyar lemma read it, with the Ṛgveda itself. Then the direction reverses: in front, in the east, rises the subtle Person, who is both Soma and Sūrya, and who swallows the graspable by means of the ungraspable, being by being, the gentle by the gentle, the subtle by the subtle, by his own splendour — &#x27;therefore to the Withdrawer, the Great Swallower, homage and homage again.&#x27; The khaṇḍa closes by coming home to the heart: all the deities are stationed in the heart, the breaths are established in the heart, and he who is ever in the heart is beyond the three mātrās of Om, his head to the north, his feet to the south — and the closing chain climbs by identities from the syllable to the Lord: Oṅkāra, Praṇava, the All-pervading, the Endless, the Tāra, the Subtle, the Bright, the Lightning-flash, the supreme Brahman, the One, Rudra, Īśāna, the Bhagavān Maheśvara.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>स्तुती द्वितीय पुरुषात पुढे जाते, आणि खंड 1 चे उत्तर एका शरीरावर मांडते: &#x27;भूः तुझा आरंभ, भुवः तुझा मध्य, स्वः तुझे शिर. तू विश्वरूप आहेस. तू ब्रह्म, एक; तू द्विधा व त्रिधा आहेस; तू वृद्धी आहेस; तू शांती आहेस; तू पूर्णता आहेस&#x27; — वृद्धी, vṛddhis tvaṃ, ही या ग्रंथागाराची प्रधान पाठाची सर्वांत स्पष्ट दुरुस्ती, वाक्याच्या स्वतःच्या पुढील भागावर (&#x27;तू शांती आहेस, तू पूर्णता आहेस&#x27;) व दोन्ही छापील टीकांवर वाचलेली. मग विरोधी जोड्या येतात — हुत व अहुत, दत्त व अदत्त, सर्व व असर्व, विश्व व अविश्व, कृत व अकृत, पर व अपर, आणि परम गती — सर्व ज्याला संबोधले आहे त्यालाच लावलेल्या. स्तुतीत ग्रंथ ऋग्वेदीय सोम-श्लोक ठेवतो (ऋग्वेद 8.48.3): &#x27;आम्ही सोम प्यालो; आम्ही अमर झालो; आम्ही ज्योतीकडे गेलो; आम्हाला देव सापडले&#x27; — āganma, &#x27;आम्ही गेलो&#x27;, जसे itx व अडयार प्रतिपद वाचतात, स्वतः ऋग्वेदासह. मग दिशा उलटते: समोर, पूर्वेत, सूक्ष्म पुरुष उगवतो, जो सोमही आहे व सूर्यही, आणि जो ग्राह्याला अग्राह्याने गिळतो, सत्तेला सत्तेने, सौम्याला सौम्याने, सूक्ष्माला सूक्ष्माने, स्वतःच्या तेजाने — &#x27;म्हणून उपसंहारकर्त्याला, महाग्रासाला, पुन्हा पुन्हा नमस्कार.&#x27; खंड हृदयाकडे घरी येऊन संपतो: सर्व देवता हृदयात स्थित आहेत, प्राण हृदयात स्थापित आहेत, आणि जो नेहमी हृदयात आहे तो ओंच्या तीन मात्रांच्या पलीकडे आहे, त्याचे शिर उत्तरेकडे, पाय दक्षिणेकडे — आणि शेवटची साखळी अभेदांनी अक्षरापासून प्रभूपर्यंत चढते: ओंकार, प्रणव, सर्वव्यापी, अनंत, तार, सूक्ष्म, शुक्ल, विद्युत्सदृश, परब्रह्म, एक, रुद्र, ईशान, भगवान महेश्वर.</p></div>
+<ul class="themes lang-en"><li>The cosmic body: Bhūḥ your beginning, Bhuvaḥ your middle, Svaḥ your head; you are of universal form, brahman, the One (3.1)</li><li>The pairs of opposites predicated of him: offered and unoffered, given and ungiven, all and not-all, done and undone, higher and lower, the final goal (3.1)</li><li>The Soma verse (RV 8.48.3): &#x27;We have drunk the Soma; we have become immortal; we have gone to the light; we have found the gods&#x27; (3.2–3)</li><li>The Great Swallower: the subtle Person swallows the graspable by the ungraspable, kind by kind, by his own splendour — to the Withdrawer, homage (3.5)</li><li>The heart: all deities and breaths stationed there; he is beyond the three mātrās, head to the north, feet to the south (3.6–7)</li><li>The chain of names: Oṅkāra → Praṇava → the All-pervading → the Endless → the Tāra → the Subtle → the Bright → the Lightning-flash → the supreme Brahman → the One → Rudra → Īśāna → Maheśvara (3.8)</li></ul><ul class="themes lang-mr"><li>विश्व-शरीर: भूः तुझा आरंभ, भुवः तुझा मध्य, स्वः तुझे शिर; तू विश्वरूप, ब्रह्म, एक आहेस (3.1)</li><li>विरोधी जोड्या त्यालाच लावलेल्या: हुत व अहुत, दत्त व अदत्त, सर्व व असर्व, कृत व अकृत, पर व अपर, परम गती (3.1)</li><li>सोम-श्लोक (ऋग्वेद 8.48.3): &#x27;आम्ही सोम प्यालो; आम्ही अमर झालो; आम्ही ज्योतीकडे गेलो; आम्हाला देव सापडले&#x27; (3.2–3)</li><li>महाग्रास: सूक्ष्म पुरुष ग्राह्याला अग्राह्याने गिळतो, जातीगणिक, स्वतःच्या तेजाने — उपसंहारकर्त्याला नमस्कार (3.5)</li><li>हृदय: सर्व देवता व प्राण तिथे स्थित; तो तीन मात्रांच्या पलीकडे, शिर उत्तरेकडे, पाय दक्षिणेकडे (3.6–7)</li><li>नावांची साखळी: ओंकार → प्रणव → सर्वव्यापी → अनंत → तार → सूक्ष्म → शुक्ल → विद्युत्सदृश → परब्रह्म → एक → रुद्र → ईशान → महेश्वर (3.8)</li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Form in this khaṇḍa</span><span class="bl-mr lang-mr">या खंडातील गद्य</span></h2><ul><li><a href="khanda-3.html"><span class="deva">गद्य</span> &middot; Prose (gadya) &middot; 1 khaṇḍa &middot; 8 sentences</a></li></ul><p class="meta"><a href="../chandas.html"><span class="bl-en lang-en">All forms in the Atharvaśīrṣa Upaniṣad →</span><span class="bl-mr lang-mr">अथर्वशीर्ष उपनिषदातील सर्व रूपे →</span></a></p></div>
+<h2><span class="bl-en lang-en">Khaṇḍas</span><span class="bl-mr lang-mr">खण्ड</span></h2>
+
+<a class="verse-link" href="khanda-3.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 3</span><span class="bl-mr lang-mr">खण्ड 3</span></span>
+  <span><span class="deva verse-first">भूस्ते आदिर्मध्यं भुवः स्वस्ते शीर्षं विश्वरूपोऽसि ब्रह्मैकस्त्वं द्विधा त्रिधा वृद्धिस्त्वं शान्तिस्त्वं पुष्टिस्त्वं हुतमहुतं दत्तमदत्तं सर्वमसर्वं विश्वमविश्वं कृतमकृतं परमपरं परायणं च त्वम् । अपाम सोमममृता अभूमागन्म ज्योतिरविदाम देवान् । किं नूनमस्मान्कृणवदरातिः किमु धूर्तिरमृतं मार्त्यस्य । सोमसूर्यपुरस्तात् सूक्ष्मः पुरुषः । सर्वं जगद्धितं वा एतदक्षरं प्राजापत्यं सूक्ष्मं सौम्यं पुरुषं ग्राह्यमग्राह्येण भावं भावेन सौम्यं सौम्येन सूक्ष्मं सूक्ष्मेण वायव्यं वायव्येन ग्रसति स्वेन तेजसा तस्मादुपसंहर्त्रे महाग्रासाय वै नमो नमः । हृदिस्था देवताः सर्वा हृदि प्राणाः प्रतिष्ठिताः । हृदि त्वमसि यो नित्यं तिस्रो मात्राः परस्तु सः । तस्योत्तरतः शिरो दक्षिणतः पादौ य उत्तरतः स ओङ्कारः य ओङ्कारः स प्रणवः यः प्रणवः स सर्वव्यापी यः सर्वव्यापी सोऽनन्तः योऽनन्तस्तत्तारं यत्तारं तत्सूक्ष्मं तच्छुक्लं यच्छुक्लं तद्वैद्युतं यद्वैद्युतं तत्परं ब्रह्म यत्परं ब्रह्म स एकः य एकः स रुद्रः य रुद्रः यो रुद्रः स ईशानः य ईशानः स भगवान् महेश्वरः ॥</span><br><span class="meta">8 sentences</span></span>
+</a>
+<div class="pagenav"><a href="../khanda-02/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous khaṇḍa</span><span class="bl-mr lang-mr">← मागील खण्ड</span></div><div><span class="bl-en lang-en">Khaṇḍa 2 — The Thirty-Two Salutations: 'Who Indeed Is Rudra — He Is the Bhagavān'</span><span class="bl-mr lang-mr">खंड 2 — बत्तीस नमस्कार: 'जो रुद्र तोच भगवान'</span></div></a><a class="next" href="../khanda-04/index.html"><div class="lbl"><span class="bl-en lang-en">Next khaṇḍa →</span><span class="bl-mr lang-mr">पुढील खण्ड →</span></div><div><span class="bl-en lang-en">Khaṇḍa 4 — The Niruktis: Oṅkāra, Praṇava, and the Names of the One</span><span class="bl-mr lang-mr">खंड 4 — निरुक्ती: ओंकार, प्रणव आणि एकाची नामे</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Atharvaśīrṣa Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">अथर्वशीर्ष उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'atharvasirsa-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

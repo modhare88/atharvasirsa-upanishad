@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khaṇḍa 6 — The Indwelling Rudra, the Head-Born Text, and the Cosmogony — Atharvaśīrṣa Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Atharvaśīrṣa Upaniṣad Study</span><span class="bl-mr lang-mr">अथर्वशीर्ष उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Atharvaśīrṣa</span><span class="bl-mr lang-mr">अथर्वशीर्ष</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Khaṇḍa 6 — The Indwelling Rudra, the Head-Born Text, and the Cosmogony</span><span class="bl-mr lang-mr">खंड 6 — अंतर्यामी रुद्र, शिरोग्रंथ आणि सृष्टिक्रम</span></span>
+</div>
+<h1><span class="bl-en lang-en">Khaṇḍa 6 — The Indwelling Rudra, the Head-Born Text, and the Cosmogony</span><span class="bl-mr lang-mr">खंड 6 — अंतर्यामी रुद्र, शिरोग्रंथ आणि सृष्टिक्रम</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">षष्ठः खण्डः — अन्तर्यामी रुद्रो ग्रन्थोत्पत्तिः सृष्टिक्रमश्च</div>
+<p class="meta"><span class="bl-en lang-en">The prayer for oneness with Rudra: Rudra in fire, in the waters, in herbs and trees, the maker of all worlds; Atharvan's worshipped head sends the text itself up from the brain; and the cosmogony unfolds — from the Imperishable, Time — closing with the waters-light-essence mantra, 'the supreme austerity' · 20 sentences · The exposition continues, unframed · 1 khaṇḍa</span><span class="bl-mr lang-mr">रुद्राशी एकत्वाची प्रार्थना: अग्नीत, जलात, औषधी-वनस्पतींत असलेला रुद्र, सर्व लोकांचा निर्माता; अथर्वनाचे पूजित मस्तक ग्रंथालाच मेंदूतून वर पाठवते; आणि सृष्टिक्रम उलगडतो — अक्षरापासून काळ — आणि जल-ज्योती-रस मंत्राने, 'परम तपा'ने, समारोप होतो · 20 वाक्ये · चौकटीशिवाय विवरण पुढे · 1 खंड</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The sixth khaṇḍa is the prayer for oneness with Rudra, and it begins where the first khaṇḍa began — with the indwelling: &#x27;The Rudra who is in the fire, who is within the waters, who has entered the herbs and the plants — who has fashioned these all worlds — to that Rudra be homage.&#x27; These opening verses, and the khaṇḍa&#x27;s last verse-group, are the only parts of it the Adyar edition glosses: its Vyākhyā reads them as a prayer that the oneness of Rudra and the Self be granted — &#x27;let homage be&#x27; means &#x27;let there be oneness&#x27;. Between them stands the khaṇḍa&#x27;s long unglossed middle, and it tells, first, how this very text was born: Atharvan, having worshipped his head — and his heart — sends the breath forth upward from the brain, above the head; that head of Atharvan is the gods&#x27; treasure-chamber, and the breath protects it — the head, the end, and the mind. (The breath&#x27;s name stands here as the itx gives it, avamānaḥ; both commentaries read pavamānaḥ, &#x27;the purifying&#x27; — the divergence is flagged on the page, not smoothed.) Then the widening: the worlds are guarded by no other; in him all this is woven warp and woof, and apart from him there is nothing else, nothing higher; nothing was before him and nothing will be beyond; and the thousand-footed, single-headed one pervades what he also rolls round and round. From there the cosmogony unfolds step by step: &#x27;From the Imperishable, Time is born; from Time, the Pervader is spoken of.&#x27; When Rudra lies coiled in like a serpent&#x27;s body, creatures are withdrawn; when he breathes out, darkness comes to be; from darkness the waters; in the waters, churned by a finger, the churned; foam; from foam an egg; from the egg Brahmā; from Brahmā wind; from wind the Oṅkāra; from the Oṅkāra the Sāvitrī; from the Sāvitrī the Gāyatrī; from the Gāyatrī the worlds — a chain in which the Veda itself is born midway, out of the same breath that made the worlds. The khaṇḍa closes by naming its own last mantra the supreme austerity: &#x27;The waters, the light, the essence, immortality, brahman — Bhūḥ, Bhuvaḥ, Svaḥ — Om, homage.&#x27; In the Adyar print this khaṇḍa stands after the phalaśruti, not before it; the site follows the itx order, and the transposition is declared on the pages of khaṇḍas 6 and 7.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सहावा खंड म्हणजे रुद्राशी ऐक्याची प्रार्थना, आणि त्याची सुरुवात पहिला खंड सुरू झाला तिथूनच होते — अंतर्यामित्वाने: &#x27;जो रुद्र अग्नीत आहे, जो जलात आहे, जो औषधी व वनस्पतींत शिरला आहे — ज्याने हे सर्व लोक घडवले — त्या रुद्राला नमस्कार असो.&#x27; हे आरंभीचे श्लोक, आणि खंडाचा शेवटचा श्लोक-गट, हे त्याचे एकमेव भाग ज्यांवर अडयार आवृत्ती टीका करते: तिची व्याख्या ती रुद्र व आत्मा यांचे ऐक्य मिळावे अशी प्रार्थना म्हणून वाचते — &#x27;नमस्कार असो&#x27; म्हणजे &#x27;ऐक्य असो&#x27;. त्यांच्यामध्ये खंडाचा दीर्घ अटीक मधला भाग उभा आहे, आणि तो प्रथम सांगतो की हा ग्रंथ स्वतः कसा जन्मला: अथर्वण, आपले शिर — व आपले हृदय — पूजून, प्राण मेंदूपासून वर, शिराच्या वर, पाठवतो; अथर्वणाचे ते शिर म्हणजे देवांचा कोश, आणि प्राण त्याचे रक्षण करतो — शिर, अंत, व मन. (प्राणाचे नाव येथे itx देतो तसे उभे आहे, avamānaḥ; दोन्ही टीका pavamānaḥ, &#x27;पावन करणारा&#x27;, वाचतात — भेद पानावर चिन्हांकित केला आहे, गुळगुळीत केलेला नाही.) मग रुंदावणी: लोकांचे रक्षण दुसरा कोणी करत नाही; त्याच्यात हे सर्व ताणा-बाणा विणलेले आहे, आणि त्याच्याशिवाय दुसरे काहीही नाही, काहीही वर नाही; त्याच्याआधी काहीही नव्हते व त्याच्यापलीकडे काहीही असणार नाही; आणि सहस्रपाद, एकशिर तो व्यापतो ज्याला तो पुन्हा पुन्हा फिरवतोही. तिथून सृष्टिक्रम टप्प्याटप्प्याने उलगडतो: &#x27;अक्षरापासून काळ जन्मतो; काळापासून व्यापक सांगितला जातो.&#x27; रुद्र सर्पाच्या शरीराप्रमाणे गुंडाळून पहुडतो तेव्हा प्राणी आत ओढले जातात; तो श्वास बाहेर सोडतो तेव्हा अंधार होतो; अंधारापासून जल; जलात, बोटाने घुसळलेल्या, घुसळलेले; फेस; फेसापासून अंडे; अंड्यापासून ब्रह्मा; ब्रह्मापासून वायू; वायूपासून ओंकार; ओंकारापासून सावित्री; सावित्रीपासून गायत्री; गायत्रीपासून लोक — अशी साखळी जिच्यात स्वतः वेद मध्येच जन्मतो, ज्या श्वासाने लोक बनवले त्याच श्वासातून. खंड आपल्या शेवटच्या मंत्राला परम तप म्हणून नाव देऊन संपतो: &#x27;आप, ज्योती, रस, अमृत, ब्रह्म — भूः, भुवः, स्वः — ओं, नमस्कार.&#x27; अडयार छपाईत हा खंड फलश्रुतीनंतर उभा आहे, तिच्याआधी नव्हे; स्थळ itx क्रम अनुसरते, आणि ते स्थानांतर खंड 6 व 7 च्या पानांवर सांगितले आहे.</p></div>
+<ul class="themes lang-en"><li>The indwelling Rudra: in fire, in the waters, in herbs, plants and trees, the maker of all the worlds — homage (6.1–2)</li><li>The birth of the text: Atharvan&#x27;s worshipped head sends it up from the brain; his head is the gods&#x27; treasure-chamber; the breath protects head, end and mind (6.7–10)</li><li>Nothing guards the worlds but him; all is woven in him warp and woof; nothing was before him, nothing beyond (6.11–14)</li><li>The cosmogony: from the Imperishable, Time; the coiled Rudra and the breath; darkness, waters, foam, the egg, Brahmā, wind, Oṅkāra, Sāvitrī, Gāyatrī, the worlds (6.15–19)</li><li>The close: &#x27;The waters, the light, the essence, immortality, brahman — Bhūḥ, Bhuvaḥ, Svaḥ — Om, homage&#x27; — the supreme austerity (6.20)</li><li>The declared gap: the Adyar Vyākhyā glosses only this khaṇḍa&#x27;s first and last verse-groups; the cosmogony stands without its gloss, as the edition transmits it</li></ul><ul class="themes lang-mr"><li>अंतर्यामी रुद्र: अग्नीत, जलात, औषधी, वनस्पती व वृक्षांत, सर्व लोकांचा कर्ता — नमस्कार (6.1–2)</li><li>ग्रंथाचा जन्म: अथर्वणाचे पूजलेले शिर ते मेंदूपासून वर पाठवते; त्याचे शिर देवांचा कोश आहे; प्राण शिर, अंत व मन यांचे रक्षण करतो (6.7–10)</li><li>त्याच्याशिवाय लोकांचे रक्षण कोणी करत नाही; सर्व त्याच्यात ताणा-बाणा विणलेले; त्याच्याआधी काहीही नाही, पलीकडे काहीही नाही (6.11–14)</li><li>सृष्टिक्रम: अक्षरापासून काळ; गुंडाळलेला रुद्र व श्वास; अंधार, जल, फेस, अंडे, ब्रह्मा, वायू, ओंकार, सावित्री, गायत्री, लोक (6.15–19)</li><li>शेवट: &#x27;आप, ज्योती, रस, अमृत, ब्रह्म — भूः, भुवः, स्वः — ओं, नमस्कार&#x27; — परम तप (6.20)</li><li>सांगितलेली पोकळी: अडयार व्याख्या या खंडाच्या फक्त पहिल्या व शेवटच्या श्लोक-गटांवरच टीका करते; सृष्टिक्रम तिच्या टीकेशिवाय उभा आहे, आवृत्ती वाहते तसा</li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Form in this khaṇḍa</span><span class="bl-mr lang-mr">या खंडातील गद्य</span></h2><ul><li><a href="khanda-6.html"><span class="deva">गद्य</span> &middot; Prose (gadya) &middot; 1 khaṇḍa &middot; 20 sentences</a></li></ul><p class="meta"><a href="../chandas.html"><span class="bl-en lang-en">All forms in the Atharvaśīrṣa Upaniṣad →</span><span class="bl-mr lang-mr">अथर्वशीर्ष उपनिषदातील सर्व रूपे →</span></a></p></div>
+<h2><span class="bl-en lang-en">Khaṇḍas</span><span class="bl-mr lang-mr">खण्ड</span></h2>
+
+<a class="verse-link" href="khanda-6.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 6</span><span class="bl-mr lang-mr">खण्ड 6</span></span>
+  <span><span class="deva verse-first">योऽग्नौ रुद्रो योऽप्स्वन्तर्य ओषधीर्वीरुध आविवेश । य इमा विश्वा भुवनानि चक्लृपे तस्मै रुद्राय नमोऽस्त्वग्नये । यो रुद्रोऽग्नौ यो रुद्रोऽप्स्वन्तर्यो ओषधीर्वीरुध आविवेश । यो रुद्र इमा विश्वा भुवनानि चक्लृपे तस्मै रुद्राय नमोनमः । यो रुद्रोऽप्सु यो रुद्र ओषधीषु यो रुद्रो वनस्पतिषु । येन रुद्रेण जगदूर्ध्वंधारितं पृथिवी द्विधा त्रिधा धर्ता धारिता नागा येऽन्तरिक्षे तस्मै रुद्राय वै नमोनमः । मूर्धानमस्य संसेव्याप्यथर्वा हृदयं च यत् । मस्तिष्कादूर्ध्वं प्रेरयत्यवमानोऽधिशीर्षतः । तद्वा अथर्वणः शिरो देवकोशः समुज्झितः । तत्प्राणोऽभिरक्षति शिरोऽन्तमथो मनः । न च दिवो देवजनेन गुप्ता न चान्तरिक्षाणि न च भूम इमाः । यस्मिन्निदं सर्वमोतप्रोतं तस्मादन्यन्न परं किञ्चनास्ति । न तस्मात्पूर्वं न परं तदस्ति न भूतं नोत भव्यं यदासीत् । सहस्रपादेकमूर्ध्ना व्याप्तं स एवेदमावरीवर्ति भूतम् । अक्षरात्संजायते कालः कालाद्व्यापक उच्यते । व्यापको हि भगवान्रुद्रो भोगायमनो यदा शेते रुद्रस्तदा संहार्यते प्रजाः । उच्छ्वासिते तमो भवति तमस आपोऽप्स्वङ्गुल्या मथिते मथितं शिशिरे शिशिरं मथ्यमानं फेनं भवति फेनादण्डं भवत्यण्डाद्ब्रह्मा भवति ब्रह्मणो वायुः वायोरोङ्कारः ओंकारात्सावित्री सावित्र्या गायत्री गायत्र्या लोका भवन्ति । अर्चयन्ति तपः सत्यं मधु क्षरन्ति यद्भुवम् । एतद्धि परमं तपः । आपोऽज्योती रसोऽमृतं ब्रह्म भूर्भुवः स्वरो नम इति ॥</span><br><span class="meta">20 sentences</span></span>
+</a>
+<div class="pagenav"><a href="../khanda-05/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous khaṇḍa</span><span class="bl-mr lang-mr">← मागील खण्ड</span></div><div><span class="bl-en lang-en">Khaṇḍa 5 — The One God, the Measures of Om, and the Pāśupata Vow</span><span class="bl-mr lang-mr">खंड 5 — एकच देव, ओम्‌च्या मात्रा आणि पाशुपत व्रत</span></div></a><a class="next" href="../khanda-07/index.html"><div class="lbl"><span class="bl-en lang-en">Next khaṇḍa →</span><span class="bl-mr lang-mr">पुढील खण्ड →</span></div><div><span class="bl-en lang-en">Khaṇḍa 7 — The Phalaśruti: The Fruit of Studying This Atharvaśiras</span><span class="bl-mr lang-mr">खंड 7 — फलश्रुती: या अथर्वशिरसाच्या अध्ययनाचे फळ</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Atharvaśīrṣa Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">अथर्वशीर्ष उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'atharvasirsa-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Khaṇḍa 7 — Atharvaśīrṣa Upaniṣad: “य इदमथर्वशिरो ब्राह्मणोऽधीते अश्रोत्रियः श्रोत्रियो भवति अनुपनीत उपनीतो भवति सोऽग्निपूतो भवति स…” — English and Marathi translation, word-by-word analysis and commentary. Atharvaśīrṣa Upaniṣad Study.">
+<title>Khaṇḍa 7 — Atharvaśīrṣa Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Atharvaśīrṣa Upaniṣad Study</span><span class="bl-mr lang-mr">अथर्वशीर्ष उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Atharvaśīrṣa</span><span class="bl-mr lang-mr">अथर्वशीर्ष</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html"><span class="bl-en lang-en">Khaṇḍa 7 — The Phalaśruti: The Fruit of Studying This Atharvaśiras</span><span class="bl-mr lang-mr">खंड 7 — फलश्रुती: या अथर्वशिरसाच्या अध्ययनाचे फळ</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Khaṇḍa 7</span><span class="bl-mr lang-mr">खण्ड 7</span></span>
+</div>
+<h1><span class="bl-en lang-en">Khaṇḍa 7</span><span class="bl-mr lang-mr">खण्ड 7</span></h1>
+<p class="meta"><span class="bl-en lang-en">सप्तमः खण्डः — अध्ययनफलश्रुतिः · Khaṇḍa 7 of 7</span><span class="bl-mr lang-mr">सप्तमः खण्डः — अध्ययनफलश्रुतिः · खण्ड 7 / 7</span></p>
+<div class="pillrow"><span class="speaker"><span class="lang-mr"><span class="deva">भगवान् अथर्वशिराः</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Bhagavān Atharvaśiras (named in the khaṇḍa itself: ity āha bhagavān atharvaśiraḥ)</span></span><span class="chandas"><span class="lang-mr">गद्य &mdash; 6 वाक्ये</span><span class="lang-sep"> &middot; </span><span class="lang-en">Form &middot; gadya (prose) &mdash; 6 sentences</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">य इदमथर्वशिरो ब्राह्मणोऽधीते अश्रोत्रियः श्रोत्रियो भवति अनुपनीत उपनीतो भवति सोऽग्निपूतो भवति स वायुपूतो भवति स सूर्यपूतो भवति स सोमपूतो भवति स सत्यपूतो भवति स सर्वेर्देवैर्ज्ञातो भवति स सर्वैर्वेदैरनुध्यातो भवति स सर्वेषु तीर्थेषु स्नातो भवति तेन सर्वैः क्रतुभिरिष्टं भवति गायत्र्याः षष्टिसहस्राणि जप्तानि भवन्ति इतिहासपुराणानां रुद्राणां शतसहस्राणि जप्तानि भवन्ति । प्रणवानामयुतं जप्तं भवति । स चक्षुषः पङ्क्तिं पुनाति । आ सप्तमात्पुरुषयुगान्पुनातीत्याह भगवानथर्वशिरः सकृज्जप्त्वैव शुचिः स पूतः कर्मण्यो भवति । द्वितीयं जप्त्वा गणाधिपत्यमवाप्नोति । तृतीयं जप्त्वैवमेवानुप्रविशत्यों सत्यमों सत्यमों सत्यम् ॥</div>
+  <div class="verse-iast">ya idamatharvaśiro brāhmaṇo&#x27;dhīte aśrotriyaḥ śrotriyo bhavati anupanīta upanīto bhavati so&#x27;gnipūto bhavati sa vāyupūto bhavati sa sūryapūto bhavati sa somapūto bhavati sa satyapūto bhavati sa sarverdevairjñāto bhavati sa sarvairvedairanudhyāto bhavati sa sarveṣu tīrtheṣu snāto bhavati tena sarvaiḥ kratubhiriṣṭaṃ bhavati gāyatryāḥ ṣaṣṭisahasrāṇi japtāni bhavanti itihāsapurāṇānāṃ rudrāṇāṃ śatasahasrāṇi japtāni bhavanti | praṇavānāmayutaṃ japtaṃ bhavati | sa cakṣuṣaḥ paṅktiṃ punāti | ā saptamātpuruṣayugānpunātītyāha bhagavānatharvaśiraḥ sakṛjjaptvaiva śuciḥ sa pūtaḥ karmaṇyo bhavati | dvitīyaṃ japtvā gaṇādhipatyamavāpnoti | tṛtīyaṃ japtvaivamevānupraviśatyoṃ satyamoṃ satyamoṃ satyam ||</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">7.1 यः इदम् अथर्व-शिरः ब्राह्मणः अधीते अश्रोत्रियः श्रोत्रियः भवति अनुपनीतः उपनीतः भवति सः अग्नि-पूतः भवति सः वायु-पूतः भवति सः सूर्य-पूतः भवति सः सोम-पूतः भवति सः सत्य-पूतः भवति सः सर्वैः देवैः ज्ञातः भवति सः सर्वैः वेदैः अनुध्यातः भवति सः सर्वेषु तीर्थेषु स्नातः भवति तेन सर्वैः क्रतुभिः इष्टम् भवति गायत्र्याः षष्टि-सहस्राणि जप्तानि भवन्ति इतिहास-पुराणानाम् रुद्राणाम् शत-सहस्राणि जप्तानि भवन्ति । 7.2 प्रणवानाम् अयुतम् जप्तम् भवति । 7.3 सः चक्षुषः पङ्क्तिम् पुनाति । 7.4 आ सप्तमात् पुरुष-युगान् पुनाति इति आह भगवान् अथर्व-शिरः सकृत् जप्त्वा एव शुचिः सः पूतः कर्मण्यः भवति । 7.5 द्वितीयम् जप्त्वा गण-अधिपत्यम् अवाप्नोति । 7.6 तृतीयम् जप्त्वा एवम् एव अनुप्रविशति ओं सत्यम् ओं सत्यम् ओं सत्यम् ॥</div><div class="vig-iast">7.1 yaḥ idam atharva-śiraḥ brāhmaṇaḥ adhīte aśrotriyaḥ śrotriyaḥ bhavati anupanītaḥ upanītaḥ bhavati saḥ agni-pūtaḥ bhavati saḥ vāyu-pūtaḥ bhavati saḥ sūrya-pūtaḥ bhavati saḥ soma-pūtaḥ bhavati saḥ satya-pūtaḥ bhavati saḥ sarvaiḥ devaiḥ jñātaḥ bhavati saḥ sarvaiḥ vedaiḥ anudhyātaḥ bhavati saḥ sarveṣu tīrtheṣu snātaḥ bhavati tena sarvaiḥ kratubhiḥ iṣṭam bhavati gāyatryāḥ ṣaṣṭi-sahasrāṇi japtāni bhavanti itihāsa-purāṇānām rudrāṇām śata-sahasrāṇi japtāni bhavanti | 7.2 praṇavānām ayutam japtam bhavati | 7.3 saḥ cakṣuṣaḥ paṅktim punāti | 7.4 ā saptamāt puruṣa-yugān punāti iti āha bhagavān atharva-śiraḥ sakṛt japtvā eva śuciḥ saḥ pūtaḥ karmaṇyaḥ bhavati | 7.5 dvitīyam japtvā gaṇa-adhipatyam avāpnoti | 7.6 tṛtīyam japtvā evam eva anupraviśati oṃ satyam oṃ satyam oṃ satyam ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">यः ब्राह्मणः इदम् अथर्व-शिरः अधीते । अश्रोत्रियः श्रोत्रियः भवति । अनुपनीतः उपनीतः भवति । सः अग्नि-पूतः भवति । सः वायु-पूतः भवति । सः सूर्य-पूतः भवति । सः सोम-पूतः भवति । सः सत्य-पूतः भवति । सः सर्वैः देवैः ज्ञातः भवति । सः सर्वैः वेदैः अनुध्यातः भवति । सः सर्वेषु तीर्थेषु स्नातः भवति । तेन सर्वैः क्रतुभिः इष्टम् भवति । गायत्र्याः षष्टि-सहस्राणि जप्तानि भवन्ति । इतिहास-पुराणानाम् रुद्राणाम् शत-सहस्राणि जप्तानि भवन्ति । प्रणवानाम् अयुतम् जप्तम् भवति । सः चक्षुषः पङ्क्तिम् पुनाति । आ सप्तमात् पुरुष-युगान् पुनाति इति भगवान् अथर्व-शिरः आह । सकृत् जप्त्वा एव शुचिः सः पूतः कर्मण्यः भवति । द्वितीयम् जप्त्वा गण-अधिपत्यम् अवाप्नोति । तृतीयम् जप्त्वा एवम् एव अनुप्रविशति । ओं सत्यम् ओं सत्यम् ओं सत्यम् ।</div><div class="vig-iast">yaḥ brāhmaṇaḥ idam atharva-śiraḥ adhīte | aśrotriyaḥ śrotriyaḥ bhavati | anupanītaḥ upanītaḥ bhavati | saḥ agni-pūtaḥ bhavati | saḥ vāyu-pūtaḥ bhavati | saḥ sūrya-pūtaḥ bhavati | saḥ soma-pūtaḥ bhavati | saḥ satya-pūtaḥ bhavati | saḥ sarvaiḥ devaiḥ jñātaḥ bhavati | saḥ sarvaiḥ vedaiḥ anudhyātaḥ bhavati | saḥ sarveṣu tīrtheṣu snātaḥ bhavati | tena sarvaiḥ kratubhiḥ iṣṭam bhavati | gāyatryāḥ ṣaṣṭi-sahasrāṇi japtāni bhavanti | itihāsa-purāṇānām rudrāṇām śata-sahasrāṇi japtāni bhavanti | praṇavānām ayutam japtam bhavati | saḥ cakṣuṣaḥ paṅktim punāti | ā saptamāt puruṣa-yugān punāti iti bhagavān atharva-śiraḥ āha | sakṛt japtvā eva śuciḥ saḥ pūtaḥ karmaṇyaḥ bhavati | dvitīyam japtvā gaṇa-adhipatyam avāpnoti | tṛtīyam japtvā evam eva anupraviśati | oṃ satyam oṃ satyam oṃ satyam |</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>The brāhmaṇa who studies this Atharvaśiras — if unlearned in the Veda, he becomes learned in the Veda; if uninitiated, he becomes initiated. He becomes purified by fire; he becomes purified by wind; he becomes purified by the sun; he becomes purified by the moon; he becomes purified by truth. He becomes known by all the gods; he becomes meditated on by all the Vedas; he becomes one who has bathed in all the sacred fords. By him, offering has been made with all the sacrifices; sixty thousand recitations of the Gāyatrī have been recited; a hundred thousand recitations of the Rudras, among the Itihāsas and Purāṇas, have been recited. Ten thousand recitations of the Praṇavas have been recited. He purifies the row of those within his sight. “Up to the seventh generation of men he purifies” — so says Bhagavān Atharvaśiras. Having recited it once, he becomes pure, purified, fit for sacred action. Having recited it a second time, he gains the lordship of the hosts. Having recited it a third time, he enters in just so: Om — Truth. Om — Truth. Om — Truth.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>जो ब्राह्मण या अथर्वशिरसाचे अध्ययन करतो — वेद न शिकलेला असेल तर तो वेदज्ञ होतो; उपनयन न झालेला असेल तर तो उपनीत होतो. तो अग्नीने पवित्र होतो; तो वायूने पवित्र होतो; तो सूर्याने पवित्र होतो; तो सोमाने पवित्र होतो; तो सत्याने पवित्र होतो. तो सर्व देवांना ज्ञात होतो; तो सर्व वेदांकडून ध्यानिला जातो; तो सर्व तीर्थांत स्नान केलेला होतो. त्याच्याकडून सर्व यज्ञांनी यजन झालेले असते; गायत्रीचे साठ हजार जप झालेले असतात; इतिहास-पुराणांतील रुद्रांचे शंभर हजार जप झालेले असतात. प्रणवांचे दहा हजार जप झालेले असतात. तो आपल्या दृष्टीच्या रांगेला पवित्र करतो. “सातव्या पिढीपर्यंतच्या पुरुषांना तो पवित्र करतो” — असे भगवान अथर्वशिरस म्हणतात. एकदा जप करून तो शुद्ध, पवित्र, कर्मासाठी योग्य होतो. दुसऱ्यांदा जप करून तो गणांचे आधिपत्य मिळवतो. तिसऱ्यांदा जप करून तो असाच आत प्रवेश करतो: ओं — सत्य. ओं — सत्य. ओं — सत्य.</p></div></div>
+</div>
+
+<h2>उपनिषद्ब्रह्मयोगिव्याख्या &middot; Upaniṣadbrahmayogin's Vyākhyā</h2>
+<div class="bhashya">
+  <div class="bhashya-label"><span class="bl-en lang-en">मूलम् · the commentary in Sanskrit</span><span class="bl-mr lang-mr">मूलम् · संस्कृत भाष्य</span></div>
+  <div class="deva"><p>ग्रन्थपठनतदर्थज्ञानफलम् पशुपाशविमोक्षाय योऽथर्वशिरसं ब्राह्मणोऽधीते सोऽग्निपूतो भवति स वायुपूतो भवति स आदित्यपूतो भवति स सोमपूतो भवति स सत्यपूतो भवति स सर्वपूतो भवति स सर्वेषु तीर्थेषु स्नातो भवति स सर्वेषु वेदेष्वधीतो भवति स सर्ववेदव्रतचर्यां चरितो भवति स सर्वैर्देवैर्ज्ञातो भवति स सर्वैर्यज्ञक्रतुभिरिष्टवान् भवति । तेनेतिहासपुराणानां रुद्राणां शतसहस्राणि जप्तानि भवन्ति । गायत्र्याः शतसहस्रं जप्तं भवति । प्रणवानामयुतं जप्तं भवति । स चक्षुषः पङ्क्तिं पुनाति दश पूर्वान् दशोत्तरानाचक्षुषः पङ्क्तिं पुनातीत्याह भगवानथर्वशिरोऽथर्वशिरः । सकृज्जप्त्वा शुचिः पूतः कर्मण्यो भवति । द्वितीयं जप्त्वा गाणापत्यमवाप्नोति । तृतीयं जप्त्वैवमेवानुप्रविशत्योम् सत्यम् ॥ ६८ ॥ एवं भावयितुमशक्तस्यापि पशुपाशविमोचनोपायग्रन्थपठनतदर्थज्ञानफलं चाह — पशुपाशेति । यः पशुपाशविमोचनार्थी ब्राह्मणोऽथर्वशिरसमुपनिषदम् अधीते तदर्थज्ञानं विनाऽपि ग्रन्थतः पठति सोऽयं मुमुक्षुरग्निवाय्वादित्यसोमसत्यवत् पूतः पवित्रो भवति । स सार्धत्रिकोटिमहातीर्थस्नातो भवति इत्यादि दिष्टं स्पष्टम् । प्रथमवारजपतः सर्वकर्मकृत् । द्वितीयवारजपस्तु गाणापत्यप्रापकः । केवलपाठतोऽर्थतो वा तृतीयवारजपस्तु तत्सायुज्यस्य कैवल्यस्य वा प्रापको भवति । यदाहाथर्वशिरो भगवान् तदेतदोम् सत्यं न हि तत्र संशयोऽस्तीत्यर्थः ॥ ६८ ॥</p><p>श्रीवासुदेवेन्द्रशिष्योपनिषद्ब्रह्मयोगिना लिखितं स्याद्विवरणमथर्वशिरसः स्फुटम् । अथर्वशिरसो व्याख्या षष्ट्यधित्रिंशतं[?] स्मृता ॥ इति श्रीमदीशाद्यष्टोत्तरशतोपनिषच्छास्त्रविवरणे द्वाविंशतिसङ्ख्यापूरकमथर्वशिरआख्योपनिषद्विवरणं सम्पूर्णम्</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>The Fruit of Reading the Text and of Knowing Its Meaning</p><p>“For the release of the beasts’ fetters, the Brāhmaṇa who studies the Atharvaśiras becomes purified by fire, becomes purified by wind, becomes purified by the sun, becomes purified by Soma, becomes purified by truth, becomes purified by all; he becomes one who has bathed in all the holy places; he becomes one who has studied in all the Vedas; he becomes one who has performed the observance of all the Vedic vows; he becomes one known by all the gods; he becomes one who has sacrificed with all the sacrifices and rites. By him, hundreds of thousands of the Rudra[-mantras] of the Itihāsas and Purāṇas are recited; a hundred thousand of the Gāyatrī is recited; ten thousand of the Praṇavas are recited. He purifies the line of sight — ten before, ten after — he purifies the line up to sight — thus says Bhagavān Atharvaśiras, Atharvaśiras. Having recited once, he becomes clean, pure, fit for rites. Having recited a second time, he attains lordship over the Gaṇas. Having recited a third time, he enters into That itself — Om, truth. ॥ 68 ॥ Even for one who is unable to contemplate thus, he states the fruit of reading the text — the means of release of the beasts’ fetters — and of knowing its meaning — “paśupāśa” (“the beasts’ fetters”): the Brāhmaṇa who desires the release of the beasts’ fetters, who studies — reads from the text even without knowledge of its meaning — the Upaniṣad Atharvaśiras: that seeker of liberation becomes purified, pure, like fire, wind, sun, Soma and truth. He becomes one who has bathed in the three and a half crores of great holy places — the rest that has been prescribed is clear. By the first recitation [he becomes] a doer of all rites. The second recitation leads to the attainment of lordship over the Gaṇas. The third recitation — by mere reading, or with the meaning — leads to the attainment of identity with him, or of isolation. What Bhagavān Atharvaśiras says — that is this: “Om, truth” — there is no doubt in that — this is the sense. ॥ 68 ॥</p><p>By the pupil of Śrī Vāsudevendra, the Upaniṣad-brahma-yogin, may this clear exposition of the Atharvaśiras be written.
+The commentary on the Atharvaśiras is remembered as ṣaṣṭyadhi-triṁśataṁ [?].</p><p>Thus ends, in the exposition of the śāstra of the hundred and eight Upaniṣads beginning with the Īśā, the exposition of the Upaniṣad named Atharvaśiras, which completes the number twenty-two.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ग्रंथ वाचण्याचे व त्याचा अर्थ जाणण्याचे फल</p><p>“पशूंच्या पाशांच्या मुक्तीसाठी, जो ब्राह्मण अथर्वशिरसाचा अभ्यास करतो तो अग्नीने पवित्र होतो, वायूने पवित्र होतो, सूर्याने पवित्र होतो, सोमाने पवित्र होतो, सत्याने पवित्र होतो, सर्वांनी पवित्र होतो; तो सर्व तीर्थांत स्नान केलेला होतो; तो सर्व वेदांत अभ्यास केलेला होतो; तो सर्व वेदव्रतांचे आचरण केलेला होतो; तो सर्व देवांना ज्ञात होतो; तो सर्व यज्ञक्रतूंनी यजन केलेला होतो. त्याच्याकडून इतिहास व पुराणांतील रुद्रांची शतसहस्रे जपली जातात; गायत्रीचे शतसहस्र जपले जाते; प्रणवांचे अयुत जपले जाते. तो दृष्टीची पंक्ती पवित्र करतो — दहा आधीचे, दहा नंतरचे — दृष्टीपर्यंतची पंक्ती पवित्र करतो — असे भगवान अथर्वशिरस, अथर्वशिरस, सांगतो. एकदा जपून तो शुद्ध, पवित्र, कर्म करण्यास योग्य होतो. दुसऱ्यांदा जपून तो गणांचे आधिपत्य प्राप्त करतो. तिसऱ्यांदा जपून तो त्यातच प्रवेश करतो — ॐ, सत्य. ॥ ६८ ॥ जो अशा प्रकारे चिंतन करण्यास असमर्थ आहे त्याच्यासाठीही तो ग्रंथ वाचण्याचे — पशुपाशांच्या मुक्तीचा उपाय — व त्याचा अर्थ जाणण्याचे फल सांगतो — “पशुपाश” (“पशूंचे पाश”): पशुपाशांच्या मुक्तीची इच्छा असलेला ब्राह्मण, जो अथर्वशिरस उपनिषदाचा अभ्यास करतो — तिचा अर्थ न जाणताही ग्रंथावरून वाचतो — तो मुमुक्षू अग्नी, वायु, सूर्य, सोम व सत्य यांच्याप्रमाणे पवित्र, शुद्ध होतो. तो साडेतीन कोटी महातीर्थांत स्नान केलेला होतो — सांगितलेले बाकीचे स्पष्ट आहे. पहिल्या जपाने [तो] सर्व कर्मे करणारा होतो. दुसरा जप गणांच्या आधिपत्याच्या प्राप्तीकडे नेतो. तिसरा जप — केवळ वाचनाने, किंवा अर्थासह — त्याच्याशी तादात्म्याच्या, किंवा कैवल्याच्या, प्राप्तीकडे नेतो. भगवान अथर्वशिरस जे सांगतो — ते हे: “ॐ, सत्य” — त्यात संशय नाही — असा अर्थ आहे. ॥ ६८ ॥</p><p>श्रीवासुदेवेंद्रांचे शिष्य, उपनिषद्ब्रह्मयोगी, यांनी अथर्वशिरसाचे हे स्पष्ट विवरण लिहिले जावो.
+अथर्वशिरसाची व्याख्या षष्ट्यधित्रिंशतं [?] अशी स्मरली जाते.</p><p>अशा प्रकारे, ईशेपासून सुरू होणाऱ्या एकशे आठ उपनिषदांच्या शास्त्राच्या विवरणात, बावीस ही संख्या पूर्ण करणारे, अथर्वशिरस नावाच्या उपनिषदाचे विवरण समाप्त झाले.</p></div></div>
+</div>
+<h2>नारायणभट्टदीपिका &middot; Nārāyaṇabhaṭṭa's Dīpikā</h2>
+<div class="bhashya">
+  <div class="bhashya-label"><span class="bl-en lang-en">मूलम् · the Dīpikā in Sanskrit</span><span class="bl-mr lang-mr">मूलम् · संस्कृत दीपिका</span></div>
+  <div class="deva"><p>सम्यगध्ययनफलमाह, य इदमथर्व्वशिर इति(१०पृ०) । &#x27;ब्राह्मणः&#x27; इति वचनात् उपनीतस्यापि क्षत्रियादेर्नाधिकार इति गम्यते, मुख्यत्वावबोधनाय वा ब्राह्मणग्रहणम् । अधीते इति, अर्थबोधपर्यन्तमध्ययनं(६) पाठमात्रस्य निन्दाश्रुतेः । न चाल्पायासेन कथं बहुयत्नसाध्यं फलं स्यादिति शङ्क्यं अल्पायासेनाप्यमृतादेर्महाद्धप्ति-जनकत्वादि-दर्शनात्, वस्तुशक्तेः पर्य्यनुयोगायोगात् ।
+अनधीतवेदोऽप्येतन्मात्राध्ययनेनैतादृशो भवतीत्याह, अश्रीत्रिय इति(१०पृ०) । &#x27;श्रोत्रियः&#x27; वेदमधीत्य तदर्थानुष्ठाता ; &#x27;अनुपनीतः, द्वितीयोपनयनादि-रहितः ; अग्निपूतः &#x27;अग्निना&#x27; हुतेन यथा पूतः, &#x27;वायुना&#x27; प्राणायामैर्यथा पूतः, &#x27;सूर्य्येण&#x27; उपस्थितेन यथा पूतः, &#x27;सोमेन&#x27; सोमयागेन(१) यथा पूतः, &#x27;सत्येन&#x27; सत्यभाषितेन यथा पूतः, &#x27;सर्व्वैः&#x27; धर्म्मसाधनैरनुष्ठितैर्यथा पूतः,(२) तथा अनेनेत्यर्थः । &#x27;वेदै&#x27; इति वेदानां देवतारूपेण चेतनत्वादनुध्यानं सम्भवति । &#x27;पुरुषयुगान्&#x27; पितृपक्षीयान् मातृपक्षीयांश्च(३) । सप्तमात् पुरुषादात्मानमभिव्याप्य पुनातीत्याह &#x27;भगवान्&#x27; अथर्व्वा ।
+सकृदादिपाठस्य फलमाह, अथर्व्वशिर इति (१०पृ०) । &#x27;एवमेव अनुप्रविशति&#x27; इति विशेषमपश्यन् सामान्यमेव प्रविशति, तच्च सामान्यरूपं ब्रह्मैव, मोक्षं यातीत्यर्थः । यद्वा, &#x27;एः&#x27; विष्णुः &#x27;वः&#x27; शिवः, तयोः समाहारः &#x27;एवं&#x27; हरि-हर-स्वरूपं, तदेव अनुप्रविशतीति ; &quot;एर्विष्णुर्वौ महेश्वर&quot; इति चैकाक्षरनिर्घण्टः । हरोपाख्या हरिप्राप्तिः, अविच्छेदैक-मूर्त्तित्वात्तयोरिति ।
+किं तत्सामान्यरूपं? यदनुप्रविशतीत्यपेक्षायामाह, सत्यमिति(१०पृ०) । ओङ्कारवाच्यं सत्यमित्यर्थः, हरि-हर-रूपमप्येतदुभयवाच्यं भवति, एकवाच्यं वा ओङ्कारवाच्यं सत्यमेव, साधनान्तरं विनैव अनुप्रविशतीति । द्विरुक्तिः समाप्त्यर्था ।</p><p>नारायणेन रचिता श्रुतिमात्रोपजीविना ।
+अस्पष्टपद-वाक्यानां दीपिकाथर्वमस्तके ॥
+इत्यथर्वशिर-उपनिषद्दीपिका समाप्ता ॥ १ ॥</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>He states the fruit of proper study — “ya idam atharvaśiraḥ” (p. 10). From the word “brāhmaṇaḥ”, it is understood that even an initiated Kṣatriya or another has no eligibility; or the mention of the Brāhmaṇa is to make known [his] primacy. “Adhīte” — study extending to the comprehension of the meaning, since there is a śruti that censures mere reading. Nor is it to be doubted how a fruit attainable by great effort could arise from slight effort: since even by slight effort nectar and the like are seen to produce great [effects], and since the power of a thing is not to be called in question.</p><p>Even one who has not studied the Veda becomes such by the mere study of this — he says — “aśrotriyaḥ” (p. 10). “Śrotriyaḥ” — one who has studied the Veda and practises its meaning; “anupanītaḥ” — without the second initiation and the rest. Purified by fire — “agninā” — as purified by the offered [fire]; “vāyunā” — as purified by the breath-regulations; “sūryeṇa” — as purified by the risen sun; “somena” — by the Soma sacrifice (1) — as purified; “satyena” — by spoken truth — as purified; “sarvaiḥ” — by all the performed means of dharma — as purified (2): so [is he purified] by this — this is the sense. “Vedaiḥ” — since the Vedas are conscious, in the form of deities, contemplation is possible. “Puruṣayugān” — those of the father’s side and those of the mother’s side (3). “He purifies, extending to the seventh man, himself” — so says “bhagavān” — Atharvan.</p><p>He states the fruit of reciting once and so on — “atharvaśiraḥ” (p. 10). “Evam eva anupraviśati” — not seeing a particular, he enters into the general itself; and that general form is Brahman alone: he goes to liberation — this is the sense. Or: “eḥ” — Viṣṇu; “vaḥ” — Śiva; the aggregate of the two is “evam” — the form of Hari-Hara; that itself he enters; and the lexicon of single syllables says: “E is Viṣṇu, Va is Maheśvara.” The attainment of Hari is spoken of as the attainment of Hara, since the two have an undivided, single form.</p><p>What is that general form which he enters? In expectation of this he says — “satyam” (p. 10). The truth denoted by the Oṅkāra — this is the sense. This truth, denoted by both in the form of Hari-Hara, or the truth denoted by the Oṅkāra alone as the one denoter — without any other means he enters [it]. The repetition is for the sake of conclusion.</p><p>Composed by Nārāyaṇa, who subsists on the śruti alone —
+the Dīpikā on the Atharva-mastaka, [elucidating] the unclear words and sentences.</p><p>Thus the Dīpikā on the Atharvaśiras Upaniṣad is complete. ॥ 1 ॥</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>तो योग्य अभ्यासाचे फल सांगतो — “य इदमथर्वशिरः” (पृ. 10). “ब्राह्मणः” या शब्दावरून, उपनयन झालेल्या क्षत्रियालाही किंवा इतरालाही अधिकार नाही असे समजते; अथवा ब्राह्मणाचा उल्लेख [त्याचे] प्राधान्य दाखवण्यासाठी आहे. “अधीते” — अर्थाच्या आकलनापर्यंतचा अभ्यास, कारण केवळ वाचनाची निंदा करणारी श्रुती आहे. अल्प प्रयत्नाने महान प्रयत्नाने साध्य होणारे फल कसे मिळेल अशी शंकाही घेऊ नये: कारण अल्प प्रयत्नानेही अमृत वगैरे महान [परिणाम] निर्माण करताना दिसतात, आणि वस्तूच्या शक्तीवर प्रश्न उपस्थित करता येत नाही.</p><p>वेदाचा अभ्यास न केलेलाही केवळ ह्याच्या अभ्यासाने तसा होतो — तो म्हणतो — “अश्रोत्रियः” (पृ. 10). “श्रोत्रियः” — ज्याने वेदाचा अभ्यास केला आहे व त्याच्या अर्थाचे आचरण करतो तो; “अनुपनीतः” — दुसरे उपनयन वगैरेंनी रहित. अग्नीने पवित्र — “अग्निना” — होम केलेल्या [अग्नीने] पवित्र झाल्याप्रमाणे; “वायुना” — प्राणायामांनी पवित्र झाल्याप्रमाणे; “सूर्येण” — उगवलेल्या सूर्याने पवित्र झाल्याप्रमाणे; “सोमेन” — सोमयागाने (1) — पवित्र झाल्याप्रमाणे; “सत्येन” — बोललेल्या सत्याने — पवित्र झाल्याप्रमाणे; “सर्वैः” — आचरलेल्या सर्व धर्मसाधनांनी — पवित्र झाल्याप्रमाणे (2): तसा [तो] ह्याने पवित्र होतो — असा अर्थ आहे. “वेदैः” — वेद देवतांच्या रूपाने चेतन असल्याने चिंतन शक्य आहे. “पुरुषयुगान्” — वडिलांच्या बाजूचे व आईच्या बाजूचे (3). “सातव्या पुरुषापर्यंत स्वतःला व्यापून तो पवित्र करतो” — असे “भगवान्” — अथर्वा — सांगतो.</p><p>तो एकदा वगैरे जपण्याचे फल सांगतो — “अथर्वशिरः” (पृ. 10). “एवमेव अनुप्रविशति” — विशेष न पाहता तो सामान्यातच प्रवेश करतो; आणि ते सामान्य रूप केवळ ब्रह्मच आहे: तो मोक्षाला जातो — असा अर्थ आहे. अथवा: “एः” — विष्णु; “वः” — शिव; दोघांचा समाहार “एवम्” — हरि-हर स्वरूप; त्यातच तो प्रवेश करतो; आणि एकाक्षरी निर्घण्ट सांगतो: “ए म्हणजे विष्णु, व म्हणजे महेश्वर.” हरीची प्राप्ती हराची प्राप्ती म्हणून सांगितली जाते, कारण दोघांचे अविच्छिन्न एकच रूप आहे.</p><p>तो ज्या सामान्य रूपात प्रवेश करतो ते कोणते? याची अपेक्षा ठेवून तो म्हणतो — “सत्यम्” (पृ. 10). ओंकाराने दर्शविले जाणारे सत्य — असा अर्थ आहे. हरि-हर रूपाने दोघांनी दर्शविले जाणारे हे सत्य, किंवा एकाच वाचकाने, केवळ ओंकाराने दर्शविले जाणारे सत्य — दुसऱ्या कोणत्याही साधनाशिवाय तो [त्यात] प्रवेश करतो. पुनरुक्ती समाप्तीसाठी आहे.</p><p>केवळ श्रुतीवर उपजीविका करणाऱ्या नारायणाने रचलेली —
+अस्पष्ट पदे व वाक्ये [स्पष्ट करणारी] अथर्वमस्तकावरील दीपिका.</p><p>अशा प्रकारे अथर्वशिरस-उपनिषदावरील दीपिका समाप्त झाली. ॥ १ ॥</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यः</span>
+    <span class="word-iast">yaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m. of yad, relative</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी yad चे, संबंधी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: ya</span><span class="bl-mr lang-mr">या खण्डात: ya</span></div>
+  <p class="word-meaning lang-en">who, the brāhmaṇa who</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इदम्</span>
+    <span class="word-iast">idam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. n. of idam</span><span class="bl-mr lang-mr">idam चे द्वितीया एकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: idamatharvaśiro</span><span class="bl-mr lang-mr">या खण्डात: idamatharvaśiro</span></div>
+  <p class="word-meaning lang-en">this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अथर्व</span>
+    <span class="word-iast">atharva</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">stem form in compound</span><span class="bl-mr lang-mr">प्रकृती रूप मध्ये समास</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: idamatharvaśiro</span><span class="bl-mr lang-mr">या खण्डात: idamatharvaśiro</span></div>
+  <p class="word-meaning lang-en">Atharvan (in atharva-śiras, this Upaniṣad&#x27;s name)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अथर्व (अथर्वशिरस मध्ये)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शिरः</span>
+    <span class="word-iast">śiraḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. n. of śiras (in compound)</span><span class="bl-mr lang-mr">śiras ('समास या पदात') चे द्वितीया एकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: idamatharvaśiro</span><span class="bl-mr lang-mr">या खण्डात: idamatharvaśiro</span></div>
+  <p class="word-meaning lang-en">the Head — the Atharvaśiras, &#x27;the Atharvan&#x27;s Head&#x27;</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिरस — अथर्वशिरस उपनिषद</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्राह्मणः</span>
+    <span class="word-iast">brāhmaṇaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m. of brāhmaṇa</span><span class="bl-mr lang-mr">brāhmaṇa चे प्रथमा एकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: brāhmaṇo&#x27;dhīte</span><span class="bl-mr lang-mr">या खण्डात: brāhmaṇo&#x27;dhīte</span></div>
+  <p class="word-meaning lang-en">a brāhmaṇa — the word is used because the initiated of other varṇas too are meant, or to show primacy, per the Dīpikā</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्राह्मण</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अधीते</span>
+    <span class="word-iast">adhīte</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pres. 3rd sg. of adhi-√i</span><span class="bl-mr lang-mr">adhi-√i चे वर्तमानकाळ तृतीय पुरुष एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: brāhmaṇo&#x27;dhīte</span><span class="bl-mr lang-mr">या खण्डात: brāhmaṇo&#x27;dhīte</span></div>
+  <p class="word-meaning lang-en">studies — study up to understanding the sense, for mere recitation is blamed by śruti, per the Dīpikā</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अध्ययन करतो — दीपिका: अर्थबोधापर्यंत</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अश्रोत्रियः</span>
+    <span class="word-iast">aśrotriyaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m. of aśrotriya</span><span class="bl-mr lang-mr">aśrotriya चे प्रथमा एकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: aśrotriyaḥ</span><span class="bl-mr lang-mr">या खण्डात: aśrotriyaḥ</span></div>
+  <p class="word-meaning lang-en">one unlearned in the Veda, who has not studied it</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेद न शिकलेला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रोत्रियः</span>
+    <span class="word-iast">śrotriyaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m. of śrotriya</span><span class="bl-mr lang-mr">śrotriya चे प्रथमा एकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: śrotriyo</span><span class="bl-mr lang-mr">या खण्डात: śrotriyo</span></div>
+  <p class="word-meaning lang-en">learned in the Veda — one who has studied the Veda and practises its sense, per the Dīpikā</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेदज्ञ, श्रोत्रिय</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भवति</span>
+    <span class="word-iast"><span class="bl-en lang-en">bhavati</span><span class="bl-mr lang-mr">bhavati</span></span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pres. 3rd sg. of √bhū</span><span class="bl-mr lang-mr">√bhū चे वर्तमानकाळ तृतीय पुरुष एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: bhavati</span><span class="bl-mr lang-mr">या खण्डात: bhavati</span></div>
+  <p class="word-meaning lang-en">becomes</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>होतो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुपनीतः</span>
+    <span class="word-iast">anupanītaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m. of anupanīta</span><span class="bl-mr lang-mr">anupanīta चे प्रथमा एकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: anupanīta</span><span class="bl-mr lang-mr">या खण्डात: anupanīta</span></div>
+  <p class="word-meaning lang-en">uninitiated, without the upanayana</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उपनयन न झालेला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उपनीतः</span>
+    <span class="word-iast">upanītaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m. of upanīta, ppp. of upa-√nī</span><span class="bl-mr lang-mr">upa-√nī चे प्रथमा एकवचन पुल्लिंगी upanīta चे, भूतकालवाचक कर्मणि कृदंत रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: upanīto</span><span class="bl-mr lang-mr">या खण्डात: upanīto</span></div>
+  <p class="word-meaning lang-en">initiated, brought near [to the teacher]</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उपनीत, उपनयन झालेला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सः</span>
+    <span class="word-iast">saḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m. of tad</span><span class="bl-mr lang-mr">tad चे प्रथमा एकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: so&#x27;gnipūto</span><span class="bl-mr lang-mr">या खण्डात: so&#x27;gnipūto</span></div>
+  <p class="word-meaning lang-en">he</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अग्नि</span>
+    <span class="word-iast">agni</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">stem form in compound</span><span class="bl-mr lang-mr">प्रकृती रूप मध्ये समास</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: so&#x27;gnipūto</span><span class="bl-mr lang-mr">या खण्डात: so&#x27;gnipūto</span></div>
+  <p class="word-meaning lang-en">fire (in agni-pūta, purified by fire — as by fire offered in oblation, per the Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अग्नी (अग्निपूत मध्ये)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पूतः</span>
+    <span class="word-iast">pūtaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m. of pūta, ppp. of √pū</span><span class="bl-mr lang-mr">√pū चे प्रथमा एकवचन पुल्लिंगी pūta चे, भूतकालवाचक कर्मणि कृदंत रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: so&#x27;gnipūto</span><span class="bl-mr lang-mr">या खण्डात: so&#x27;gnipūto</span></div>
+  <p class="word-meaning lang-en">purified</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पवित्र झालेला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वायु</span>
+    <span class="word-iast">vāyu</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">stem form in compound</span><span class="bl-mr lang-mr">प्रकृती रूप मध्ये समास</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: vāyupūto</span><span class="bl-mr lang-mr">या खण्डात: vāyupūto</span></div>
+  <p class="word-meaning lang-en">wind (in vāyu-pūta, purified by wind — as by prāṇāyāmas, per the Dīpikā). This whole clause was IMPORTED at the merge stage: A skips it (and the sun clause) by saut du même au même — every clause of the series ends pūto bhavati — while B and C, independent recensions, carry both clauses in the same position (merge ruling 4)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वायू (वायुपूत मध्ये) — हा संपूर्ण उपवाक्य विलीनीकरणात B व C वरून घेतला; A मध्ये नकल-चूक</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सूर्य</span>
+    <span class="word-iast">sūrya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">stem form in compound</span><span class="bl-mr lang-mr">प्रकृती रूप मध्ये समास</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: sūryapūto</span><span class="bl-mr lang-mr">या खण्डात: sūryapūto</span></div>
+  <p class="word-meaning lang-en">the sun (in sūrya-pūta, purified by the sun — as by the sun duly worshipped, per the Dīpikā). This clause too was IMPORTED at the merge stage, with the wind clause, from B and C against A&#x27;s eye-skip (merge ruling 4)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सूर्य (सूर्यपूत मध्ये) — हाही उपवाक्य विलीनीकरणात घेतला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सोम</span>
+    <span class="word-iast">soma</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">stem form in compound</span><span class="bl-mr lang-mr">प्रकृती रूप मध्ये समास</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: somapūto</span><span class="bl-mr lang-mr">या खण्डात: somapūto</span></div>
+  <p class="word-meaning lang-en">the moon; Soma (in soma-pūta, purified by Soma — as by the soma-sacrifice, per the Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सोम (सोमपूत मध्ये)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सत्य</span>
+    <span class="word-iast">satya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">stem form in compound</span><span class="bl-mr lang-mr">प्रकृती रूप मध्ये समास</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: satyapūto</span><span class="bl-mr lang-mr">या खण्डात: satyapūto</span></div>
+  <p class="word-meaning lang-en">truth (in satya-pūta, purified by truth — as by truth spoken, per the Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्य (सत्यपूत मध्ये)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वैः</span>
+    <span class="word-iast">sarvaiḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">instr. pl. of sarva</span><span class="bl-mr lang-mr">sarva चे तृतीया अनेकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: sarverdevairjñāto</span><span class="bl-mr lang-mr">या खण्डात: sarverdevairjñāto</span></div>
+  <p class="word-meaning lang-en">by all</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वांकडून</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">देवैः</span>
+    <span class="word-iast">devaiḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">instr. pl. m. of deva</span><span class="bl-mr lang-mr">deva चे तृतीया अनेकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: sarverdevairjñāto</span><span class="bl-mr lang-mr">या खण्डात: sarverdevairjñāto</span></div>
+  <p class="word-meaning lang-en">by the gods</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवांकडून</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ज्ञातः</span>
+    <span class="word-iast">jñātaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m. of jñāta, ppp. of √jñā</span><span class="bl-mr lang-mr">√jñā चे प्रथमा एकवचन पुल्लिंगी jñāta चे, भूतकालवाचक कर्मणि कृदंत रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: sarverdevairjñāto</span><span class="bl-mr lang-mr">या खण्डात: sarverdevairjñāto</span></div>
+  <p class="word-meaning lang-en">known</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञात</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वेदैः</span>
+    <span class="word-iast">vedaiḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">instr. pl. m. of veda</span><span class="bl-mr lang-mr">veda चे तृतीया अनेकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: sarvairvedairanudhyāto</span><span class="bl-mr lang-mr">या खण्डात: sarvairvedairanudhyāto</span></div>
+  <p class="word-meaning lang-en">by the Vedas — the Vedas, being conscious as deities, can meditate on him, per the Dīpikā</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेदांकडून</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुध्यातः</span>
+    <span class="word-iast">anudhyātaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m. of anudhyāta, ppp. of anu-√dhyai</span><span class="bl-mr lang-mr">anu-√dhyai चे प्रथमा एकवचन पुल्लिंगी anudhyāta चे, भूतकालवाचक कर्मणि कृदंत रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: sarvairvedairanudhyāto</span><span class="bl-mr lang-mr">या खण्डात: sarvairvedairanudhyāto</span></div>
+  <p class="word-meaning lang-en">meditated on, contemplated</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ध्यानिला गेलेला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वेषु</span>
+    <span class="word-iast">sarveṣu</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">loc. pl. of sarva</span><span class="bl-mr lang-mr">sarva चे सप्तमी अनेकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: sarveṣu</span><span class="bl-mr lang-mr">या खण्डात: sarveṣu</span></div>
+  <p class="word-meaning lang-en">in all</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वांमध्ये</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तीर्थेषु</span>
+    <span class="word-iast">tīrtheṣu</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">loc. pl. n. of tīrtha</span><span class="bl-mr lang-mr">tīrtha चे सप्तमी अनेकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: tīrtheṣu</span><span class="bl-mr lang-mr">या खण्डात: tīrtheṣu</span></div>
+  <p class="word-meaning lang-en">in the sacred fords — in three and a half crores of great tīrthas, per the Vyākhyā</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तीर्थांमध्ये</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्नातः</span>
+    <span class="word-iast">snātaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m. of snāta, ppp. of √snā</span><span class="bl-mr lang-mr">√snā चे प्रथमा एकवचन पुल्लिंगी snāta चे, भूतकालवाचक कर्मणि कृदंत रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: snāto</span><span class="bl-mr lang-mr">या खण्डात: snāto</span></div>
+  <p class="word-meaning lang-en">one who has bathed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्नान केलेला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तेन</span>
+    <span class="word-iast">tena</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">instr. sg. of tad</span><span class="bl-mr lang-mr">tad चे तृतीया एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: tena</span><span class="bl-mr lang-mr">या खण्डात: tena</span></div>
+  <p class="word-meaning lang-en">by him</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याच्याकडून</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">क्रतुभिः</span>
+    <span class="word-iast">kratubhiḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">instr. pl. m. of kratu</span><span class="bl-mr lang-mr">kratu चे तृतीया अनेकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: kratubhiriṣṭaṃ</span><span class="bl-mr lang-mr">या खण्डात: kratubhiriṣṭaṃ</span></div>
+  <p class="word-meaning lang-en">by the sacrifices</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यज्ञांनी</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इष्टम्</span>
+    <span class="word-iast">iṣṭam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. of iṣṭa, ppp. of √yaj</span><span class="bl-mr lang-mr">√yaj चे प्रथमा एकवचन नपुंसकलिंगी iṣṭa चे, भूतकालवाचक कर्मणि कृदंत रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: kratubhiriṣṭaṃ</span><span class="bl-mr lang-mr">या खण्डात: kratubhiriṣṭaṃ</span></div>
+  <p class="word-meaning lang-en">offered, sacrificed — it counts as offered</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यजन झालेले</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गायत्र्याः</span>
+    <span class="word-iast">gāyatryāḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">gen. sg. f. of gāyatrī</span><span class="bl-mr lang-mr">gāyatrī चे षष्ठी एकवचन स्त्रीलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: gāyatryāḥ</span><span class="bl-mr lang-mr">या खण्डात: gāyatryāḥ</span></div>
+  <p class="word-meaning lang-en">of the Gāyatrī</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गायत्रीचे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">षष्टि</span>
+    <span class="word-iast">ṣaṣṭi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">stem form in compound</span><span class="bl-mr lang-mr">प्रकृती रूप मध्ये समास</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: ṣaṣṭisahasrāṇi</span><span class="bl-mr lang-mr">या खण्डात: ṣaṣṭisahasrāṇi</span></div>
+  <p class="word-meaning lang-en">sixty (in ṣaṣṭi-sahasrāṇi, sixty thousand) — A&#x27;s number stands as received; the Vyākhyā&#x27;s recension reads a hundred thousand (śatasahasra) here (merge note)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>साठ (साठ हजार मध्ये) — A चा आकडा प्राप्त; व्याख्या परंपरा एक लाख म्हणते</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सहस्राणि</span>
+    <span class="word-iast">sahasrāṇi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. pl. n. of sahasra</span><span class="bl-mr lang-mr">sahasra चे प्रथमा अनेकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: ṣaṣṭisahasrāṇi</span><span class="bl-mr lang-mr">या खण्डात: ṣaṣṭisahasrāṇi</span></div>
+  <p class="word-meaning lang-en">thousands</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हजार</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जप्तानि</span>
+    <span class="word-iast">japtāni</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. pl. n. of japta, ppp. of √jap</span><span class="bl-mr lang-mr">√jap चे प्रथमा अनेकवचन नपुंसकलिंगी japta चे, भूतकालवाचक कर्मणि कृदंत रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: japtāni</span><span class="bl-mr lang-mr">या खण्डात: japtāni</span></div>
+  <p class="word-meaning lang-en">recited, murmured (counts as recited)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जपलेले</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भवन्ति</span>
+    <span class="word-iast">bhavanti</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pres. 3rd pl. of √bhū</span><span class="bl-mr lang-mr">√bhū चे वर्तमानकाळ तृतीय पुरुष अनेकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: bhavanti</span><span class="bl-mr lang-mr">या खण्डात: bhavanti</span></div>
+  <p class="word-meaning lang-en">come to be, are reckoned</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>होतात</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इतिहास</span>
+    <span class="word-iast">itihāsa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">stem form in compound</span><span class="bl-mr lang-mr">प्रकृती रूप मध्ये समास</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: itihāsapurāṇānāṃ</span><span class="bl-mr lang-mr">या खण्डात: itihāsapurāṇānāṃ</span></div>
+  <p class="word-meaning lang-en">epic history (in itihāsa-purāṇa)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इतिहास (इतिहास-पुराण मध्ये)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुराणानाम्</span>
+    <span class="word-iast">purāṇānām</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">gen. pl. n. of purāṇa</span><span class="bl-mr lang-mr">purāṇa चे षष्ठी अनेकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: itihāsapurāṇānāṃ</span><span class="bl-mr lang-mr">या खण्डात: itihāsapurāṇānāṃ</span></div>
+  <p class="word-meaning lang-en">of the Purāṇas</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुराणांच्या</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रुद्राणाम्</span>
+    <span class="word-iast">rudrāṇām</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">gen. pl. m. of rudra</span><span class="bl-mr lang-mr">rudra चे षष्ठी अनेकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: rudrāṇāṃ</span><span class="bl-mr lang-mr">या खण्डात: rudrāṇāṃ</span></div>
+  <p class="word-meaning lang-en">of the Rudras — the Rudra hymns (the Śatarudrīya cycle)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रुद्रांचे — रुद्रसूक्तांचे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शत</span>
+    <span class="word-iast">śata</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">stem form in compound</span><span class="bl-mr lang-mr">प्रकृती रूप मध्ये समास</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: śatasahasrāṇi</span><span class="bl-mr lang-mr">या खण्डात: śatasahasrāṇi</span></div>
+  <p class="word-meaning lang-en">hundred (in śata-sahasrāṇi, a hundred thousand)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शंभर (एक लाख मध्ये)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रणवानाम्</span>
+    <span class="word-iast">praṇavānām</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">gen. pl. m. of praṇava</span><span class="bl-mr lang-mr">praṇava चे षष्ठी अनेकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: praṇavānāmayutaṃ</span><span class="bl-mr lang-mr">या खण्डात: praṇavānāmayutaṃ</span></div>
+  <p class="word-meaning lang-en">of the Praṇavas, of the Oms</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रणवांचे, ओंकारांचे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अयुतम्</span>
+    <span class="word-iast">ayutam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. of ayuta</span><span class="bl-mr lang-mr">ayuta चे प्रथमा एकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: praṇavānāmayutaṃ</span><span class="bl-mr lang-mr">या खण्डात: praṇavānāmayutaṃ</span></div>
+  <p class="word-meaning lang-en">ten thousand</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दहा हजार</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जप्तम्</span>
+    <span class="word-iast">japtam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. of japta</span><span class="bl-mr lang-mr">japta चे प्रथमा एकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: japtaṃ</span><span class="bl-mr lang-mr">या खण्डात: japtaṃ</span></div>
+  <p class="word-meaning lang-en">recited</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जपलेले</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चक्षुषः</span>
+    <span class="word-iast">cakṣuṣaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">gen. sg. n. of cakṣus</span><span class="bl-mr lang-mr">cakṣus चे षष्ठी एकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: cakṣuṣaḥ</span><span class="bl-mr lang-mr">या खण्डात: cakṣuṣaḥ</span></div>
+  <p class="word-meaning lang-en">of the eye, of sight — the row within his sight, per the Dīpikā</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दृष्टीच्या</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पङ्क्तिम्</span>
+    <span class="word-iast">paṅktim</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. f. of paṅkti</span><span class="bl-mr lang-mr">paṅkti चे द्वितीया एकवचन स्त्रीलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: paṅktiṃ</span><span class="bl-mr lang-mr">या खण्डात: paṅktiṃ</span></div>
+  <p class="word-meaning lang-en">the row, the line of people</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रांगेला, पंक्तीला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुनाति</span>
+    <span class="word-iast">punāti</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pres. 3rd sg. of √pū</span><span class="bl-mr lang-mr">√pū चे वर्तमानकाळ तृतीय पुरुष एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: punāti</span><span class="bl-mr lang-mr">या खण्डात: punāti</span></div>
+  <p class="word-meaning lang-en">purifies</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पवित्र करतो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आ</span>
+    <span class="word-iast">ā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indecl., preposition</span><span class="bl-mr lang-mr">अव्यय, उपसर्ग</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: ā</span><span class="bl-mr lang-mr">या खण्डात: ā</span></div>
+  <p class="word-meaning lang-en">up to, as far as</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पर्यंत</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सप्तमात्</span>
+    <span class="word-iast">saptamāt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">abl. sg. m. of saptama</span><span class="bl-mr lang-mr">saptama चे पंचमी एकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: saptamātpuruṣayugānpunātītyāha</span><span class="bl-mr lang-mr">या खण्डात: saptamātpuruṣayugānpunātītyāha</span></div>
+  <p class="word-meaning lang-en">from the seventh, to the seventh</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सातव्यापर्यंत</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुरुष</span>
+    <span class="word-iast">puruṣa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">stem form in compound</span><span class="bl-mr lang-mr">प्रकृती रूप मध्ये समास</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: saptamātpuruṣayugānpunātītyāha</span><span class="bl-mr lang-mr">या खण्डात: saptamātpuruṣayugānpunātītyāha</span></div>
+  <p class="word-meaning lang-en">men, persons (in puruṣa-yuga, generations of men — on the father&#x27;s side and the mother&#x27;s, per the Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुरुष (पुरुषयुग मध्ये)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">युगान्</span>
+    <span class="word-iast">yugān</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. pl. m. of yuga (in compound form)</span><span class="bl-mr lang-mr">yuga ('मध्ये समास रूप') चे द्वितीया अनेकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: saptamātpuruṣayugānpunātītyāha</span><span class="bl-mr lang-mr">या खण्डात: saptamātpuruṣayugānpunātītyāha</span></div>
+  <p class="word-meaning lang-en">generations, ages</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पिढ्यांना</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इति</span>
+    <span class="word-iast">iti</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indecl., quotative particle</span><span class="bl-mr lang-mr">अव्यय, उद्धरणवाचक निपात</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: saptamātpuruṣayugānpunātītyāha</span><span class="bl-mr lang-mr">या खण्डात: saptamātpuruṣayugānpunātītyāha</span></div>
+  <p class="word-meaning lang-en">thus — closes the quotation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आह</span>
+    <span class="word-iast">āha</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">perf. 3rd sg. of √ah</span><span class="bl-mr lang-mr">√ah चे परोक्ष भूतकाळ तृतीय पुरुष एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: saptamātpuruṣayugānpunātītyāha</span><span class="bl-mr lang-mr">या खण्डात: saptamātpuruṣayugānpunātītyāha</span></div>
+  <p class="word-meaning lang-en">says, said</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>म्हणतात</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भगवान्</span>
+    <span class="word-iast">bhagavān</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m. of bhagavat</span><span class="bl-mr lang-mr">bhagavat चे प्रथमा एकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: bhagavānatharvaśiraḥ</span><span class="bl-mr lang-mr">या खण्डात: bhagavānatharvaśiraḥ</span></div>
+  <p class="word-meaning lang-en">Bhagavān — the speaker of this khaṇḍa, named in the text itself</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भगवान</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सकृत्</span>
+    <span class="word-iast">sakṛt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indecl., adverb</span><span class="bl-mr lang-mr">अव्यय, क्रियाविशेषण</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: sakṛjjaptvaiva</span><span class="bl-mr lang-mr">या खण्डात: sakṛjjaptvaiva</span></div>
+  <p class="word-meaning lang-en">once</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एकदा</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जप्त्वा</span>
+    <span class="word-iast">japtvā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">absolutive of √jap</span><span class="bl-mr lang-mr">√jap चे पूर्वकालवाचक धातुसाधित</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: sakṛjjaptvaiva</span><span class="bl-mr lang-mr">या खण्डात: sakṛjjaptvaiva</span></div>
+  <p class="word-meaning lang-en">having recited</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जप करून</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एव</span>
+    <span class="word-iast">eva</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indecl., emphatic particle</span><span class="bl-mr lang-mr">अव्यय, भारवाचक निपात</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: sakṛjjaptvaiva</span><span class="bl-mr lang-mr">या खण्डात: sakṛjjaptvaiva</span></div>
+  <p class="word-meaning lang-en">just, merely</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>च</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शुचिः</span>
+    <span class="word-iast">śuciḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m. of śuci</span><span class="bl-mr lang-mr">śuci चे प्रथमा एकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: śuciḥ</span><span class="bl-mr lang-mr">या खण्डात: śuciḥ</span></div>
+  <p class="word-meaning lang-en">pure, clean</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शुद्ध</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कर्मण्यः</span>
+    <span class="word-iast">karmaṇyaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m. of karmaṇya, as received</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी karmaṇya चे, म्हणून मिळालेले</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: karmaṇyo</span><span class="bl-mr lang-mr">या खण्डात: karmaṇyo</span></div>
+  <p class="word-meaning lang-en">fit for sacred action, able for the rites — as received</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्मासाठी योग्य — प्राप्त पाठ</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">द्वितीयम्</span>
+    <span class="word-iast">dvitīyam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. n. of dvitīya, adverbial</span><span class="bl-mr lang-mr">द्वितीया एकवचन नपुंसकलिंगी dvitīya चे, क्रियाविशेषणात्मक</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: dvitīyaṃ</span><span class="bl-mr lang-mr">या खण्डात: dvitīyaṃ</span></div>
+  <p class="word-meaning lang-en">a second time</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुसऱ्यांदा</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गण</span>
+    <span class="word-iast">gaṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">stem form in compound</span><span class="bl-mr lang-mr">प्रकृती रूप मध्ये समास</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: gaṇādhipatyamavāpnoti</span><span class="bl-mr lang-mr">या खण्डात: gaṇādhipatyamavāpnoti</span></div>
+  <p class="word-meaning lang-en">the hosts, the troops of attendants (in gaṇa-adhipatya, lordship of the hosts)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गण (गणाधिपत्य मध्ये)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अधिपत्यम्</span>
+    <span class="word-iast">adhipatyam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. n. of adhipatya</span><span class="bl-mr lang-mr">adhipatya चे द्वितीया एकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: gaṇādhipatyamavāpnoti</span><span class="bl-mr lang-mr">या खण्डात: gaṇādhipatyamavāpnoti</span></div>
+  <p class="word-meaning lang-en">lordship, overlordship</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आधिपत्य, स्वामित्व</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अवाप्नोति</span>
+    <span class="word-iast">avāpnoti</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pres. 3rd sg. of ava-√āp</span><span class="bl-mr lang-mr">ava-√āp चे वर्तमानकाळ तृतीय पुरुष एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: gaṇādhipatyamavāpnoti</span><span class="bl-mr lang-mr">या खण्डात: gaṇādhipatyamavāpnoti</span></div>
+  <p class="word-meaning lang-en">gains, obtains</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मिळवतो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तृतीयम्</span>
+    <span class="word-iast">tṛtīyam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. n. of tṛtīya, adverbial</span><span class="bl-mr lang-mr">द्वितीया एकवचन नपुंसकलिंगी tṛtīya चे, क्रियाविशेषणात्मक</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: tṛtīyaṃ</span><span class="bl-mr lang-mr">या खण्डात: tṛtīyaṃ</span></div>
+  <p class="word-meaning lang-en">a third time</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तिसऱ्यांदा</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एवम्</span>
+    <span class="word-iast">evam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indecl., adverb</span><span class="bl-mr lang-mr">अव्यय, क्रियाविशेषण</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: japtvaivamevānupraviśatyom</span><span class="bl-mr lang-mr">या खण्डात: japtvaivamevānupraviśatyom</span></div>
+  <p class="word-meaning lang-en">thus, in this very way — into the universal form, brahman itself, per the Dīpikā (which also reads evam as e-va, the Hari-Hara form)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असाच — दीपिका: विश्वरूपात, ब्रह्मातच</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुप्रविशति</span>
+    <span class="word-iast">anupraviśati</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pres. 3rd sg. of anu-pra-√viś</span><span class="bl-mr lang-mr">anu-pra-√viś चे वर्तमानकाळ तृतीय पुरुष एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: japtvaivamevānupraviśatyom</span><span class="bl-mr lang-mr">या खण्डात: japtvaivamevānupraviśatyom</span></div>
+  <p class="word-meaning lang-en">enters into, enters after — reaches release, per both commentaries</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत प्रवेश करतो — मोक्षाला जातो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ओं</span>
+    <span class="word-iast">oṃ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indecl., the sacred syllable</span><span class="bl-mr lang-mr">अव्यय, पवित्र अक्षर</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: japtvaivamevānupraviśatyom</span><span class="bl-mr lang-mr">या खण्डात: japtvaivamevānupraviśatyom</span></div>
+  <p class="word-meaning lang-en">Om — the Truth is what Om denotes, per the Dīpikā</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ओं</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सत्यम्</span>
+    <span class="word-iast">satyam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. of satya</span><span class="bl-mr lang-mr">satya चे प्रथमा एकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: satyamoṃ</span><span class="bl-mr lang-mr">या खण्डात: satyamoṃ</span></div>
+  <p class="word-meaning lang-en">Truth — the phrase oṃ satyam closes the text three times as received; the Vyākhyā&#x27;s recension closes with it once (merge note)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्य — &#x27;ओं सत्यम्&#x27; तिनदा, प्राप्त पाठ; व्याख्या परंपरेत एकदा</p>
+
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The seventh khaṇḍa is the fruit-declaration, and it is spoken by the text&#x27;s own seer: “so says Bhagavān Atharvaśiras.” Its promises are the tradition&#x27;s standard measure of a great text — the unlearned become learned, the uninitiated initiated; purification by fire, wind, sun, moon and truth is won by recitation alone; the recitations of Gāyatrī, of the Rudras and of the Praṇava are all reckoned as done; the reciter purifies everyone within his sight and seven generations of his line. The Dīpikā is careful about the means: study means study up to understanding the sense, for mere recitation is blamed by śruti; and the power of the thing itself is not to be argued with — even with little effort, great fruit is seen elsewhere too, as with nectar. The ladder of the last verses is the text&#x27;s own summary of itself: once — purity and fitness for action; twice — the lordship of the hosts; thrice — entry, “just so”, into what the triple close names: Om, the Truth — which the Dīpikā glosses as the universal form, brahman itself, and the Vyākhyā as release from the beast&#x27;s bonds, the fruit the whole Upaniṣad was composed to give.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सातवा खंड फलश्रुती आहे, आणि तो मजकुराच्या स्वतःच्या द्रष्ट्याने उच्चारलेला आहे: “असे भगवान अथर्वशिरस म्हणतात.” त्याची आश्वासने महान ग्रंथाचे परंपरागत माप आहेत — अशिक्षित शिक्षित होतात, अनुपनीत उपनीत होतात; अग्नी, वायू, सूर्य, सोम आणि सत्य यांनी होणारे पावित्र्य केवळ जपाने मिळते; गायत्रीचे, रुद्रांचे आणि प्रणवाचे जप सारे झाले असे गणले जाते; जपकर्ता आपल्या दृष्टीतील सर्वांना आणि आपल्या वंशाच्या सात पिढ्यांना पवित्र करतो. दीपिका साधनाबद्दल काळजी घेते: अध्ययन म्हणजे अर्थ समजेपर्यंतचे अध्ययन, कारण केवळ पाठाला श्रुती निंदते; आणि वस्तूची शक्ती वादाचा विषय नाही — थोड्या प्रयत्नानेही मोठे फळ इतरत्रही दिसते, अमृताप्रमाणे. शेवटच्या मंत्रांची शिडी ही मजकुराचा स्वतःचा सारांश आहे: एकदा — शुद्धी आणि कर्मयोग्यता; दुसऱ्यांदा — गणांचे आधिपत्य; तिसऱ्यांदा — “असाच” प्रवेश, ज्याचे नाव तिहेरी शेवट घेतो: ओं, सत्य — ज्याला दीपिका विश्वरूप, ब्रह्म स्वतः, असे भाष्य करते, आणि व्याख्या पशुपाशातून मुक्ती, ज्यासाठी संपूर्ण उपनिषद रचले गेले ते फळ, असे म्हणते.</p></div>
+
+
+<div class="recnote"><b><span class="bl-en lang-en">Textual note.</span><span class="bl-mr lang-mr">पाठविषयक टीप.</span></b> The phalaśruti. Its fourth sentence closes ity āha bhagavān atharvaśiraḥ — “thus said Bhagavān Atharvaśiras” — putting the fruit-declaration in the mouth of Bhagavān Atharvaśiras, the ṛṣi of the text&#x27;s name; the attribution is internal to this khaṇḍa and does not reframe the earlier khaṇḍas. In the Adyar print this khaṇḍa (segment 68) stands before khaṇḍa 6&#x27;s closing prayers — see khaṇḍa 6&#x27;s note; the site follows the itx order. The series colophon of the Vyākhyā — the 22nd vivaraṇa of the Īśādi-aṣṭottaraśata series, matching Muktikā no. 22 — is appended to this khaṇḍa&#x27;s Vyākhyā element; the grantha-count word of its verse is garbled in both Adyar witnesses and stands flagged [?] in the text as received. The Dīpikā&#x27;s colophon is appended to this khaṇḍa&#x27;s Dīpikā element. — Extent correction (1): s1 gains the two clauses sa somapūto bhavati sa satyapūto bhavati, which A lacks, after sa sūryapūto bhavati. The omission is ruled a saut du même au même in A&#x27;s transmission: the sentence is a series of parallel sa …pūto bhavati clauses, every one closing with the same words pūto bhavati, so an eye-skip from one bhavati to a later one deletes whole clauses mechanically; and the two clauses stand in the same position in B and in C — two independent witnesses of different recensions, whose agreement here cannot be copying, since C&#x27;s recension diverges from B&#x27;s throughout and reads ādityapūto for sūryapūto in this very sentence, where B agrees with A. This is the build&#x27;s one importation of extent, flagged as such. Within the same sentence A&#x27;s sūryapūto stands (B with A; C&#x27;s ādityapūto recorded, not imported). — Other points: s1 gāyatryāḥ ṣaṣṭisahasrāṇi stands, with the itihāsa-purāṇa-rudra śatasahasrāṇi following (B with A; C reverses the order and reads gāyatryāḥ śatasahasraṃ); at s3–s4 C appears to read a daśa pūrvān punāti daśottarān formulation (partly garbled in both OCR witnesses — probable, not certain) against A&#x27;s ā saptamāt puruṣayugān punāti — A stands; s5 gaṇādhipatyam avāpnoti stands (B āpnoti; C with A); s6 closes oṃ satyam thrice (C&#x27;s lemma, as transmitted in the OCR witnesses, closes with a single oṃ satyam — possibly compressed in transmission). The Vyākhyā segment itself (68) carries its recension&#x27;s readings — it lacks part of A&#x27;s opening series (aśrotriyaḥ śrotriyo bhavati etc.), reads ādityapūto and gāyatryāḥ śatasahasraṃ and gāṇāpatyaṃ, has the edition-only sa sarveṣu vedeṣv adhīto bhavati, and ends with a single oṃ satyam — all standing in the element as printed. A&#x27;s own colophon (outside the body) names no Veda — ity atharvaśiropaniṣat samāptā; B&#x27;s text closes ity atharvavede śiraupaniṣat samāptā. — The 1872 editor&#x27;s footnotes on this khaṇḍa&#x27;s Dīpikā pages (pp. 58–59) record manuscript variants (sigla क ख ग as printed): p. 58 — (6) ख, अर्थबोधपर्यन्तमध्येयम् । p. 59 — (1) क, सोमयाजेन । ख, सोमपानेन । p. 59 — (2) दीपिकायां &#x27;सर्व्वैर्धर्म्मसाधनैरनुष्ठितैर्यथा पूतः&#x27; इति दर्शनात् मूले &#x27;स सर्वपूतो भवति&#x27; इत्यतिरिक्तः पाठो विद्यते इत्यनुमीयते । p. 59 — (3) ख, पुरुषयुगात् पितृपक्षीयात् मातृपक्षीयाच्च ।</div>
+
+<div class="pagenav"><a href="../khanda-06/khanda-6.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Khaṇḍa 6</span><span class="bl-mr lang-mr">खण्ड 6</span></div></a><a class="next" href="index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Atharvaśīrṣa index</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Atharvaśīrṣa Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">अथर्वशीर्ष उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'atharvasirsa-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
